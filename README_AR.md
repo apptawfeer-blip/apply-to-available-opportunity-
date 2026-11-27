@@ -15,8 +15,8 @@
 
 ## ما يجب تغييره
 1. **الجهات:** أضفها بـ `python3 scripts/targets_tool.py import --country <X> --file <json>`؛ إن كانت دولاً/أنواعاً مختلفة عدّل `country_weights` في `config/sending_policy.json` و`hire_score`/`lang_for` في `scripts/pipeline.py` وقسم الجهات في CLAUDE.md.
-2. **المكتب:** انشر `output/desk/index.html` كـ Artifact جديد بقدرة `db`، وارفع له السير الأربع كأصول (`assets.json` يُملأ من جديد)، وضع رابطه بدل `BoV5qMq37yJHyVii75FZ53` في CLAUDE.md وSKILL.md و`setup/*.txt`.
-3. **اللوحة:** أنشئ لوحة جديدة من نوع Dashboard وضع رابطها بدل `K72UnkftTqSLYjh8jq43ZP`.
+2. **المكتب:** ✅ تم: https://claude.ai/artifact/8q7sXPJcpDeX8LRpePF4pE ("الوظائف المتاحة – التقديم")، والسير الأربع مرفوعة كأصول في `output/desk/assets.json`.
+3. **اللوحة:** ✅ تم: https://claude.ai/artifact/Q2yDxKGoApPUHGPA6fWi8J ("الوظائف المتاحة – المتابعة").
 4. **الريبو والفرع:** ✅ تم: `apptawfeer-blip/apply-to-available-opportunity-` و`claude/nice-hypatia-mjjvo6`.
 5. **المهام المجدولة:** من `setup/*.txt` في الجلسة الجديدة.
 

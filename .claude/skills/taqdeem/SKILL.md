@@ -8,7 +8,7 @@ description: روتين "تقديم" اليومي لعامر السعايدة �
 هذه المهارة تجمع كل ما بُني في هذا المستودع منذ البداية: قوائم الجهات، السير الأربع، السجلات، المسودات، الواتساب، اللوحة. اقرأ `CLAUDE.md` أولاً، فقواعده كلها سارية هنا.
 
 ## قواعد لا تُكسر
-1. **الإرسال التلقائي فقط لما وافق عليه المستخدم.** مكتب الإرسال: https://claude.ai/artifact/BoV5qMq37yJHyVii75FZ53
+1. **الإرسال التلقائي فقط لما وافق عليه المستخدم.** مكتب الإرسال: https://claude.ai/artifact/8q7sXPJcpDeX8LRpePF4pE
    - Claude يضع الرسائل في طابور المكتب بالحالة `ready`. المستخدم يراجع كل رسالة ويعدّلها ويضغط **"أضف لطابور الإرسال"** ← الحالة `approved`. هذه الضغطة هي الموافقة الصريحة على تلك الرسالة بعينها (المستلم + الموضوع + النص + اسم المرفق ظاهرة له في المكتب).
    - المهمة المجدولة كل ساعة (`trig_01LQ8qmiAfGi5ZWKD6sgGPMW`، الدقيقة 58، داخل هذه الجلسة) تُسلّم `approved` فقط إلى **مُرسِل SMTP على جهاز المستخدم** (الإيميل الثاني alsaydhamr77@gmail.com؛ انظر "وضع SMTP" أدناه)، ليلاً ونهاراً، حتى `daily_max` (30) في `config/settings` بالمكتب.
    - ممنوع إرسال أي رسالة ليست `approved`، أو تجاوز الحد اليومي، أو الإرسال وقت `paused: true`. الرد والتحويل محظوران في `.claude/settings.json`.
@@ -114,7 +114,7 @@ python3 scripts/pipeline.py desk-export --run <run> --start <آخر n في ال�
 ```
 > **تنبيه:** `desk-export` يمسح مجلد `output/desk/export` قبل الكتابة. إن كان هناك أكثر من تشغيل: صدّر كل تشغيل وانسخ ملفاته لمجلد مؤقت قبل التالي، ثم `git checkout -- output/desk/export` لاسترجاع الملفات القديمة وانسخ الجديدة فوقها. **قبل الرفع:** طبّق إصلاحات المراجع (`review_fixes.json`) على ملفات التصدير، واحذف المكرر، ثم `ArtifactData batch`.
 
-ثم اكتب الملفات إلى طابور المكتب: `ArtifactData batch` على `https://claude.ai/artifact/BoV5qMq37yJHyVii75FZ53` بإدخالات `{op:"set", collection:"queue", doc_id, file_path}` من `output/desk/export/_index.json` (حتى 50 في الدفعة). لمعرفة آخر `n`: `ArtifactData list collection=queue`.
+ثم اكتب الملفات إلى طابور المكتب: `ArtifactData batch` على `https://claude.ai/artifact/8q7sXPJcpDeX8LRpePF4pE` بإدخالات `{op:"set", collection:"queue", doc_id, file_path}` من `output/desk/export/_index.json` (حتى 50 في الدفعة). لمعرفة آخر `n`: `ArtifactData list collection=queue`.
 - الحصة اليومية والفواصل في وثيقة `config/settings` بالمكتب (`daily_max`, `gap_min`, `gap_max`, `window`) وتُحدَّث بـ `ArtifactData update` إن تغيّرت `config/sending_policy.json`.
 - السير مرفوعة كأصول في المكتب (`output/desk/assets.json`). بعد إعادة بناء السير (`build_cv.py`) ارفعها من جديد (`Artifact publish asset:true file_paths`) وحدّث الروابط في `assets.json` ثم أعد التصدير.
 - طريقة Gmail القديمة (`pipeline.py build` + `create_draft` + `record`) تبقى احتياطاً فقط إن طلبها المستخدم.

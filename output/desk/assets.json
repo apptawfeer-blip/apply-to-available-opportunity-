@@ -1,1 +1,10 @@
-{}
+{
+ "_desk": "https://claude.ai/artifact/8q7sXPJcpDeX8LRpePF4pE",
+ "cv": {
+  "Amer_AlSaaideh_CV_Arabic.pdf": "/_blob/41d5745ccdf8bd83f10596c1b0d7a42f",
+  "Amer_AlSaaideh_CV_Arabic_S.pdf": "/_blob/060c7d670428c0bda36d5bf63f0bd0f4",
+  "Amer_AlSaaideh_CV_English.pdf": "/_blob/21e90d0a0f0c1eef85eecf8f67e60d4e",
+  "Amer_AlSaaideh_CV_English_S.pdf": "/_blob/3a7cabf258226be16924eeca49cbdc62"
+ },
+ "cv_aliases": {}
+}
