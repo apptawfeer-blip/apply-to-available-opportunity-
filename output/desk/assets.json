@@ -6,5 +6,64 @@
   "Amer_AlSaaideh_CV_English.pdf": "/_blob/21e90d0a0f0c1eef85eecf8f67e60d4e",
   "Amer_AlSaaideh_CV_English_S.pdf": "/_blob/3a7cabf258226be16924eeca49cbdc62"
  },
- "cv_aliases": {}
+ "cv_aliases": {
+  "/_blob/12a809623c3c83fb2d07ba329905a392": "certificates/Mutah_MA_Special_Education_Certificate.pdf",
+  "/_blob/32858e4c2d391bd1d310b5e30652777b": "certificates/Mubtakiroun_Experience_Certificate_2023.pdf",
+  "/_blob/b424b26931a96301123063fcab9bef41": "certificates/AAU_Behavior_Modification_Skills_2025-07.pdf",
+  "/_blob/befd873cf36720e98d57b8702c2ff406": "certificates/AAU_People_of_Determination_Fieldwork_2024-06.pdf",
+  "/_blob/3ef0ccb8dff665c8a23f089e97102de8": "certificates/AAU_Protocols_People_of_Determination_2024-11.pdf",
+  "/_blob/be9f0198b5b8ea486d136ca92a8eee0f": "certificates/Petra_Behavior_Modification_Workshop_2024-2025.jpg"
+ },
+ "docs": {
+  "ma_certificate": {
+   "file": "certificates/Mutah_MA_Special_Education_Certificate.pdf",
+   "url": "/_blob/12a809623c3c83fb2d07ba329905a392",
+   "name": "شهادة الماجستير – جامعة مؤتة",
+   "send_name": "Mutah_MA_Special_Education_Certificate.pdf"
+  },
+  "experience_certificate": {
+   "file": "certificates/Mubtakiroun_Experience_Certificate_2023.pdf",
+   "url": "/_blob/32858e4c2d391bd1d310b5e30652777b",
+   "name": "شهادة خبرة – المبتكرون",
+   "send_name": "Mubtakiroun_Experience_Certificate_2023.pdf"
+  },
+  "aau_behavior_skills": {
+   "file": "certificates/AAU_Behavior_Modification_Skills_2025-07.pdf",
+   "url": "/_blob/b424b26931a96301123063fcab9bef41",
+   "name": "شهادة تدريب – عمّان الأهلية (تعديل السلوك)",
+   "send_name": "AAU_Behavior_Modification_Skills_2025-07.pdf"
+  },
+  "aau_fieldwork": {
+   "file": "certificates/AAU_People_of_Determination_Fieldwork_2024-06.pdf",
+   "url": "/_blob/befd873cf36720e98d57b8702c2ff406",
+   "name": "شهادة تدريب – عمّان الأهلية (العمل الميداني)",
+   "send_name": "AAU_People_of_Determination_Fieldwork_2024-06.pdf"
+  },
+  "aau_protocols": {
+   "file": "certificates/AAU_Protocols_People_of_Determination_2024-11.pdf",
+   "url": "/_blob/3ef0ccb8dff665c8a23f089e97102de8",
+   "name": "شهادة تدريب – عمّان الأهلية (البروتوكولات)",
+   "send_name": "AAU_Protocols_People_of_Determination_2024-11.pdf"
+  },
+  "petra_workshop": {
+   "file": "certificates/Petra_Behavior_Modification_Workshop_2024-2025.jpg",
+   "url": "/_blob/be9f0198b5b8ea486d136ca92a8eee0f",
+   "name": "شهادة ورشة – جامعة البتراء",
+   "send_name": "Petra_Behavior_Modification_Workshop_2024-2025.jpg"
+  }
+ },
+ "doc_groups": {
+  "certificates": [
+   "ma_certificate"
+  ],
+  "experience": [
+   "experience_certificate"
+  ],
+  "training": [
+   "aau_behavior_skills",
+   "aau_fieldwork",
+   "aau_protocols",
+   "petra_workshop"
+  ]
+ }
 }

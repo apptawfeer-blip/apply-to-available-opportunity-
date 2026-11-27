@@ -16,7 +16,7 @@
 ## ما يجب تغييره
 1. **الجهات:** أضفها بـ `python3 scripts/targets_tool.py import --country <X> --file <json>`؛ إن كانت دولاً/أنواعاً مختلفة عدّل `country_weights` في `config/sending_policy.json` و`hire_score`/`lang_for` في `scripts/pipeline.py` وقسم الجهات في CLAUDE.md.
 2. **المكتب:** ✅ تم: https://claude.ai/artifact/8q7sXPJcpDeX8LRpePF4pE ("الوظائف المتاحة – التقديم")، والسير الأربع مرفوعة كأصول في `output/desk/assets.json`.
-3. **اللوحة:** ✅ تم: https://claude.ai/artifact/Q2yDxKGoApPUHGPA6fWi8J ("الوظائف المتاحة – المتابعة").
+3. **اللوحة:** ✅ صارت تبويب "المتابعة" داخل صفحة "الوظائف المتاحة" (واجهة واحدة).
 4. **الريبو والفرع:** ✅ تم: `apptawfeer-blip/apply-to-available-opportunity-` و`claude/nice-hypatia-mjjvo6`.
 5. **المهام المجدولة:** من `setup/*.txt` في الجلسة الجديدة.
 
@@ -26,3 +26,6 @@
 ## التشغيل
 `pip install openpyxl reportlab arabic-reshaper python-bidi` ثم `python3 scripts/pipeline.py stats`.
 انظر `AGENTS_GUIDE_AR.md` لتقسيم الوكلاء.
+
+## الوظائف الشاغرة ومكاتب التوظيف (27/11)
+بحث يومي 11:00 بأربعة وكلاء (مواقع التوظيف + التواصل الاجتماعي) ورسائل للمكاتب بالمتبقي من الحد، وإعادة مراسلة المكاتب كل 6 أشهر. انظر `.claude/skills/wazaif/SKILL.md` و`scripts/jobs_tool.py`.

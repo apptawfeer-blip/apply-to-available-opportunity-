@@ -1,10 +1,9 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>الوظائف المتاحة – التقديم</title>
+<title>الوظائف المتاحة</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
 /* Sending desk: one calm card at a time, a soft countdown between sends. Sunrise palette shared with the dashboard. */
 :root{
-  --bg:#F6F8F7;--panel:#FFFFFF;--fg:#1E2B2A;--muted:#5E6E6C;--line:#DCE5E3;
+  --bg:#FFF7EC;--panel:#FFFFFF;--fg:#1E2B2A;--muted:#5E6E6C;--line:#DCE5E3;
   --sea:#2A9D8F;--sea-deep:#1D6F68;--sun:#E9A23B;--leaf:#3E9E6E;--coral:#D9634A;
   --soft-sea:#E3F2F0;--soft-sun:#FCF1DF;--soft-leaf:#E4F3EA;--soft-coral:#FBE7E2;
   --font:"Tajawal","Segoe UI",Tahoma,Arial,sans-serif;
@@ -17,14 +16,49 @@
   --bg:#111816;--panel:#18211F;--fg:#E7EFED;--muted:#9DB0AD;--line:#2B3835;
   --sea:#3FB5A6;--sea-deep:#2A8F83;--sun:#F0B45A;--leaf:#5CC08B;--coral:#EC8068;
   --soft-sea:#16302C;--soft-sun:#33281A;--soft-leaf:#1A3024;--soft-coral:#3A221D;color-scheme:dark}
-body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:15px;line-height:1.65}
+body{background:var(--bg);background-image:radial-gradient(circle at 0% 0%,var(--soft-sun) 0,transparent 40%),radial-gradient(circle at 100% 30%,var(--soft-sea) 0,transparent 45%),radial-gradient(circle at 20% 100%,var(--soft-coral) 0,transparent 40%);background-attachment:fixed;color:var(--fg);font-family:var(--font);font-size:15px;line-height:1.65}
+:root{--violet:#7C5CFF;--pink:#E2499B;--sky:#1E90E6;--soft-violet:#EEE9FF;--soft-pink:#FCE6F2;--soft-sky:#E3F1FC}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--violet:#9E85FF;--pink:#F07BB8;--sky:#5AB0F0;--soft-violet:#251E40;--soft-pink:#3A1C2D;--soft-sky:#14283A}}
+:root[data-theme="dark"]{--violet:#9E85FF;--pink:#F07BB8;--sky:#5AB0F0;--soft-violet:#251E40;--soft-pink:#3A1C2D;--soft-sky:#14283A}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:6px;overflow-x:auto;padding:8px;border-radius:16px;background:var(--panel);border:1px solid var(--line);box-shadow:0 6px 18px rgba(0,0,0,.06)}
+.tabs button{font:inherit;font-weight:700;font-size:.9rem;border:0;border-radius:12px;padding:8px 14px;cursor:pointer;white-space:nowrap;background:transparent;color:var(--muted);display:inline-flex;gap:6px;align-items:center}
+.tabs button i{font-style:normal;font-size:.75rem;border-radius:99px;padding:0 7px;background:var(--line);color:var(--fg)}
+.tabs button[aria-selected="true"]{color:#fff;background:var(--tc,var(--sea))}
+.tabs button[aria-selected="true"] i{background:rgba(255,255,255,.3);color:#fff}
+.tabs button:focus-visible{outline:3px solid var(--sun);outline-offset:1px}
+.tab-off{display:none!important}
+[hidden]{display:none!important}
+.panel[data-tab="home"]{border-top:5px solid var(--sea)} .panel[data-tab="review"]{border-top:5px solid var(--sun)} .panel[data-tab="jobs"]{border-top:5px solid var(--violet)}
+.panel[data-tab="replies"]{border-top:5px solid var(--pink)} .panel[data-tab="careers"]{border-top:5px solid var(--sky)} .panel[data-tab="messages"]{border-top:5px solid var(--leaf)}
+.dtiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.dtile{border-radius:16px;padding:12px 14px;background:var(--tbg);border:1px solid var(--line);min-width:0}
+.dtile .fl{font-size:.8rem;color:var(--muted)} .dtile b{display:block;font-size:1.7rem;line-height:1.2;font-variant-numeric:tabular-nums;color:var(--tc)}
+.dtile .sub{font-size:.78rem;color:var(--muted)}
+.dbars{display:flex;align-items:flex-end;gap:4px;height:120px;padding-top:6px;direction:ltr}
+.dbars div{flex:1;min-width:6px;border-radius:6px 6px 0 0;background:linear-gradient(0deg,var(--sky),var(--violet));position:relative}
+.dbars div span{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:.7rem;color:var(--muted)}
+.dax{display:flex;gap:4px;direction:ltr;font-size:.7rem;color:var(--muted)} .dax span{flex:1;text-align:center;min-width:6px;overflow:hidden}
+.cchip{display:inline-block;border-radius:99px;padding:1px 10px;font-weight:700;font-size:.85rem}
+.jcard{border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:8px;background:var(--panel);border-inline-start:5px solid var(--violet)}
+.jcard.done{opacity:.7;border-inline-start-color:var(--leaf)}
+.jh{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.jt{font-weight:700;font-size:1.05rem}
+.mchip{font-size:.78rem;font-weight:700;border-radius:99px;padding:2px 10px;color:#fff}
+.m-email{background:var(--sea)} .m-website{background:var(--sky)} .m-linkedin{background:#0A66C2} .m-app{background:var(--violet)} .m-whatsapp{background:var(--leaf)}
+.jcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.jcols>div{background:var(--bg);border-radius:12px;padding:10px 12px;min-width:0}
+.jcols ul{margin:4px 0 0;padding:0 18px 0 0;font-size:.9rem}
+.jcols li.ok::marker{content:"✓  ";color:var(--leaf)} .jcols li.miss::marker{content:"•  ";color:var(--coral)}
+.sugg{background:var(--soft-violet);border-radius:12px;padding:8px 12px;font-size:.92rem}
+.sugg b{color:var(--violet)}
+.inline-confirm{display:inline-flex;gap:6px;align-items:center;font-size:.85rem}
 .wrap{direction:rtl;max-width:860px;margin:0 auto;padding-block:20px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:16px}
 h1{font-size:1.6rem;margin:0;font-weight:700;text-wrap:balance}
 h2{font-size:1.1rem;margin:0}
 p{margin:0}
 .muted{color:var(--muted);font-size:.88rem}
 .num{font-variant-numeric:tabular-nums}
-.hero{border-radius:22px;padding:20px 22px;color:#fff;background:linear-gradient(235deg,#1D6F68 0%,#2A9D8F 55%,#E9A23B 100%);display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.hero{border-radius:22px;padding:20px 22px;color:#fff;background:linear-gradient(235deg,#1D6F68 0%,#2A9D8F 35%,#7C5CFF 70%,#E2499B 100%);display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
 .hero .muted{color:rgba(255,255,255,.88)}
 .stats{display:flex;gap:10px;flex-wrap:wrap}
 .chip{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);border-radius:14px;padding:8px 14px;text-align:center;min-width:92px}
@@ -111,21 +145,49 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
       <div class="chip"><b class="num" id="sApproved">0</b><span>في طابور الإرسال</span></div>
       <div class="chip"><b class="num" id="sLeft">0</b><span>بانتظار مراجعتك</span></div>
       <div class="chip"><b class="num" id="sReserve">0</b><span>بدائل جاهزة</span></div>
-      <a class="chip chip-rep" id="sRepChip" href="#repliesPanel"><b class="num" id="sReplies">0</b><span id="sRepLbl">ردود الجهات</span></a>
-      <a class="chip chip-rep" id="sNeedChip" href="#needPanel"><b class="num" id="sNeed">0</b><span>تحتاجك</span></a>
-      <a class="chip chip-rep" id="sCarChip" href="#careersPanel"><b class="num" id="sCareers">0</b><span id="sCarLbl">صفحات توظيف</span></a>
+      <a class="chip chip-rep" id="sRepChip" href="#replies"><b class="num" id="sReplies">0</b><span id="sRepLbl">ردود الجهات</span></a>
+      <a class="chip chip-rep" id="sNeedChip" href="#jobs"><b class="num" id="sNeed">0</b><span>تحتاجك</span></a>
+      <a class="chip chip-rep" id="sCarChip" href="#careers"><b class="num" id="sCareers">0</b><span id="sCarLbl">صفحات توظيف</span></a>
     </div>
   </section>
 
+  <nav class="tabs" role="tablist" aria-label="أقسام الصفحة">
+    <button type="button" role="tab" data-go="home" style="--tc:var(--sea)">المتابعة</button>
+    <button type="button" role="tab" data-go="review" style="--tc:var(--sun)">للمراجعة <i id="tbReview">0</i></button>
+    <button type="button" role="tab" data-go="jobs" style="--tc:var(--violet)">الوظائف الشاغرة <i id="tbJobs">0</i></button>
+    <button type="button" role="tab" data-go="replies" style="--tc:var(--pink)">الردود <i id="tbReplies">0</i></button>
+    <button type="button" role="tab" data-go="careers" style="--tc:var(--sky)">صفحات التوظيف</button>
+    <button type="button" role="tab" data-go="messages" style="--tc:var(--leaf)">كل الرسائل</button>
+  </nav>
+
   <div id="banner" class="note n-warn" hidden></div>
 
-  <section class="panel" id="jobsPanel" hidden>
-    <div class="meta"><h2>فرص عمل معلنة</h2><span class="st st-approved">أولوية</span><span class="st st-sent" id="jobsCount">0</span></div>
+  <section class="panel" data-tab="home" id="dashPanel">
+    <div class="meta"><h2>المتابعة</h2><span class="st st-sent" id="dAt">—</span></div>
+    <p id="dLede">أرقام الإرسال والوظائف والجهات المتبقية. تُحدَّث بعد كل جولة.</p>
+    <div class="dtiles">
+      <div class="dtile" style="--tbg:var(--soft-sea);--tc:var(--sea-deep)"><span class="fl">أُرسل اليوم</span><b id="dToday">0</b><span class="sub" id="dCap">من حد 30</span></div>
+      <div class="dtile" style="--tbg:var(--soft-violet);--tc:var(--violet)"><span class="fl">مجموع ما أُرسل</span><b id="dTotal">0</b><span class="sub">منذ البداية</span></div>
+      <div class="dtile" style="--tbg:var(--soft-leaf);--tc:var(--leaf)"><span class="fl">ردود الجهات</span><b id="dReplied">0</b><span class="sub">ردود وصلت</span></div>
+      <div class="dtile" style="--tbg:var(--soft-coral);--tc:var(--coral)"><span class="fl">إيميلات مرتدة</span><b id="dBounced">0</b><span class="sub">لم تصلها الرسالة</span></div>
+      <div class="dtile" style="--tbg:var(--soft-pink);--tc:var(--pink)"><span class="fl">وظائف شاغرة</span><b id="dJobs">0</b><span class="sub" id="dJobsSub">لم تقدّم عليها بعد</span></div>
+      <div class="dtile" style="--tbg:var(--soft-sun);--tc:#B7791F"><span class="fl">جهات لم نراسلها</span><b id="dRemain">0</b><span class="sub">في قوائم الدول</span></div>
+    </div>
+    <h2>الإرسال اليومي</h2>
+    <div id="dDaily"><p class="muted">لا إرسال بعد. سيظهر هنا عدد ما أُرسل كل يوم.</p></div>
+    <h2>الجهات المتبقية لكل دولة</h2>
+    <div class="tw"><table class="list"><thead><tr><th>الدولة</th><th>لم نراسلها</th><th>جاهزة بالإيميل</th><th>جاهزة بالواتساب</th></tr></thead><tbody id="dCountries"><tr><td colspan="4" class="muted">—</td></tr></tbody></table></div>
+    <h2>تنبيهات</h2>
+    <div class="replies" id="dAlerts"><p class="muted">لا تنبيهات الآن.</p></div>
+  </section>
+
+  <section class="panel" data-tab="jobs" id="jobsPanel">
+    <div class="meta"><h2>الوظائف الشاغرة</h2><span class="st st-approved">أولوية</span><span class="st st-sent" id="jobsCount">0</span></div>
     <p class="muted">وظائف معلنة تناسبك وجدتها (من الإعلانات وتنبيهات LinkedIn وصفحات التوظيف). افتح الرابط وقدّم، وانسخ نص الطلب الجاهز للصقه في خانة الرسالة أو Cover letter، ثم اضغط "قدّمت عبر الموقع".</p>
     <div class="replies" id="jobsList"></div>
   </section>
 
-  <section class="panel" id="autoPanel">
+  <section class="panel" data-tab="home" id="autoPanel">
     <div class="meta"><h2>الإرسال التلقائي</h2><span class="st" id="autoState">يعمل</span></div>
     <p class="muted" id="autoText">أرسل كل ساعة رسالة أو رسالتين من طابور الإرسال، حتى الحد اليومي، مع السيرة المناسبة لكل جهة.</p>
     <div class="facts">
@@ -138,7 +200,7 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
     <div class="actions"><button class="btn b-ghost" id="pauseBtn" type="button">إيقاف مؤقت</button></div>
   </section>
 
-  <section class="panel card" id="msgPanel" hidden>
+  <section class="panel card" data-tab="review" id="msgPanel" hidden>
     <div class="meta">
       <h2 id="mName"></h2>
       <span class="tag" id="mCountry"></span>
@@ -172,24 +234,24 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
     </div>
   </section>
 
-  <section class="panel" id="donePanel" hidden>
+  <section class="panel" data-tab="review" id="donePanel" hidden>
     <h2>راجعت كل الرسائل</h2>
     <p class="muted">لا توجد رسائل بانتظار مراجعتك. ما أضفته للطابور سيُرسل تلقائياً. لدفعة جديدة اطلب من Claude: تقديم ايميل</p>
   </section>
 
-  <section class="panel" id="repliesPanel">
+  <section class="panel" data-tab="replies" id="repliesPanel">
     <div class="meta"><h2>ردود الجهات</h2><span class="st st-sent" id="repCount">0</span><span class="st st-approved" id="repNew" hidden></span></div>
     <p class="muted" id="repInfo">أفحص بريدك كل ساعة بحثاً عن ردود من الجهات التي راسلتها، وأضعها هنا مع نص الرد ورابط المحادثة في Gmail.</p>
     <div class="replies" id="repList"><p class="muted">لا توجد ردود بعد. الردود تحتاج عادة من أيام إلى أسابيع، وستظهر هنا فور وصولها.</p></div>
   </section>
 
-  <section class="panel" id="needPanel">
+  <section class="panel" data-tab="jobs" id="needPanel">
     <div class="meta"><h2>تحتاجك أنت</h2><span class="st st-approved" id="needCount">0</span></div>
     <p class="muted">صفحات توظيف لم أستطع إكمالها لأنها تطلب شيئاً لا أملكه أو لا أفعله نيابة عنك: صورة الجواز، بيانات شخصية غير موجودة في السيرة، إنشاء حساب، أو "لست روبوتاً". كل جهة معها ما ينقصها بالضبط. ارجع لها متى شئت، وبعد التقديم اضغط "قدّمت عبر الموقع".</p>
     <div class="replies" id="needList"><p class="muted">جارٍ التحميل...</p></div>
   </section>
 
-  <section class="panel" id="careersPanel">
+  <section class="panel" data-tab="careers" id="careersPanel">
     <div class="meta"><h2>صفحات التوظيف</h2><span class="st st-sent" id="carCount">0</span><span class="st st-approved" id="carDone" hidden></span></div>
     <p class="muted">جهات لها صفحة توظيف على موقعها، مرتبة حسب احتمال التوظيف (قطر أولاً). افتح الرابط وقدّم عبر الموقع، ثم اضغط "قدّمت عبر الموقع" حتى أسجّلها. الملف نفسه في output/careers_pages.xlsx في المشروع.</p>
     <div class="actions"><button class="btn b-leaf" id="carAuto" type="button">قدّم عني (Claude + Chrome)</button><button class="btn b-sun" id="carNext" type="button">ابدأ التقديم على الجهة التالية</button></div>
@@ -199,13 +261,13 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
     <div class="replies" id="carList"><p class="muted">جارٍ التحميل...</p></div>
   </section>
 
-  <section class="panel" id="savedPanel">
+  <section class="panel" data-tab="messages" id="savedPanel">
     <div class="meta"><h2>المحفوظة للرجوع</h2><span class="st st-saved" id="savedCount">0</span></div>
     <p class="muted">الجهات التي ضغطت لها "احفظها في ملف الإكسل". لا تُرسل، وتبقى بكل معلوماتها (الإيميل، الموقع، النبذة، نص الرسالة). كما أحفظها أنا أيضاً في الملف output/saved_for_later.xlsx في المشروع.</p>
     <div class="actions"><button class="btn b-sun" id="xlsBtn" type="button">نزّل ملف الإكسل</button><button class="btn b-ghost" id="xlsAllBtn" type="button">نزّل كل الرسائل في إكسل</button></div>
   </section>
 
-  <section class="panel">
+  <section class="panel" data-tab="messages">
     <h2>الرسائل</h2>
     <p class="muted">مرتبة حسب موعد الإرسال المتوقع: طابور الإرسال أولاً (الأقرب فالأبعد)، ثم ما ينتظر مراجعتك، ثم الباقي، ثم آخر 20 رسالة أُرسلت.</p>
     <p class="muted" id="hiddenNote" hidden></p>
@@ -217,6 +279,21 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
 <script>
 (function () {
   const $ = (id) => document.getElementById(id);
+  // the viewer adds window.claude after this script's first run: wait for it (10 s), never call it bare
+  const use = async (name) => { for (let i = 0; i < 100 && !(window.claude && window.claude.use); i++) await new Promise((r) => setTimeout(r, 100));
+    try { return window.claude && window.claude.use ? await window.claude.use(name) : null; } catch (e) { return null; } };
+  // ---------- tabs ----------
+  const TABS = ["home", "review", "jobs", "replies", "careers", "messages"];
+  function showTab(t) {
+    if (!TABS.includes(t)) t = "home";
+    document.querySelectorAll("[data-tab]").forEach((el) => el.classList.toggle("tab-off", el.dataset.tab !== t));
+    document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.go === t ? "true" : "false"));
+    if (location.hash.slice(1) !== t) { try { history.replaceState(null, "", "#" + t); } catch (e) { location.hash = t; } }
+  }
+  document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => showTab(b.dataset.go)));
+  document.querySelectorAll('a[href^="#"]').forEach((a) => a.addEventListener("click", (ev) => { const t = a.getAttribute("href").slice(1); if (TABS.includes(t)) { ev.preventDefault(); showTab(t); } }));
+  window.addEventListener("hashchange", () => showTab(location.hash.slice(1)));
+  showTab(location.hash.slice(1) || "home");
   const S = { db: null, mcp: null, rows: [], cfg: { daily_max: 30, gap_min: 2, gap_max: 5, window: ["08:30", "14:00"] },
               current: null };
   const COUNTRY = { Jordan: "الأردن", Qatar: "قطر", Saudi: "السعودية", UAE: "الإمارات", Kuwait: "الكويت", Oman: "عُمان", Bahrain: "البحرين" };
@@ -237,7 +314,7 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
     $("sToday").textContent = sentToday(); $("sMax").textContent = S.cfg.daily_max;
     { const ok = S.rows.filter((r) => r.status === "sent").length, bad = S.rows.filter((r) => r.status === "failed").length;
       $("sOk").textContent = ok; $("sOkLbl").textContent = bad ? `وصلت بنجاح (${bad} ارتدّت)` : "وصلت بنجاح"; }
-    $("sApproved").textContent = approved().length; $("sLeft").textContent = pending().length;
+    $("sApproved").textContent = approved().length; $("sLeft").textContent = pending().length; $("tbReview").textContent = pending().length; if (S.dash) renderDash(S.dash);
     $("savedCount").textContent = S.rows.filter((r) => r.status === "saved").length;
     $("sReserve").textContent = S.rows.filter((r) => r.status === "reserve").length;
     queueMicrotask(renderFacts);
@@ -337,7 +414,7 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
     $("approveBtn").hidden = locked; $("skipBtn").hidden = locked || r.status !== "ready"; $("dropBtn").hidden = locked || r.status === "skipped"; $("saveBtn").hidden = locked || r.status === "saved";
     $("approveBtn").textContent = r.status === "approved" ? "احفظ التعديل (تبقى في الطابور)" : "أضف لطابور الإرسال";
     $("mName").textContent = r.name; $("mCountry").textContent = COUNTRY[r.country] || r.country; $("mType").textContent = r.type || "";
-    $("mPos").textContent = (r.priority ? "أولوية: رد على جهة · " : "") + (r.status === "ready" ? `بقي ${pending().length} للمراجعة` : "") + (r.status === "ready" ? "" : (LABEL[r.status] || r.status) + (r.sent_at ? " · " + r.sent_at.replace("T", " ") : ""));
+    $("mPos").textContent = (r.priority ? (r.job ? "أولوية: وظيفة معلنة · " : "أولوية: رد على جهة · ") : "") + (r.status === "ready" ? `بقي ${pending().length} للمراجعة` : "") + (r.status === "ready" ? "" : (LABEL[r.status] || r.status) + (r.sent_at ? " · " + r.sent_at.replace("T", " ") : ""));
     $("mTo").value = r.to; $("mSubject").value = r.subject;
     const ta = $("mBody"); ta.value = r.body; ta.dir = r.lang === "AR" ? "rtl" : "ltr"; $("mSubject").dir = ta.dir;
     $("mAtt").textContent = [r.send_name].concat(r.extra_send_names || []).join("  +  "); note(locked ? "هذه الرسالة أُرسلت، للعرض فقط." : r.status === "failed" ? "تعذّر إرسالها: " + (r.error || "خطأ غير معروف") : "", locked ? "n-ok" : "n-bad"); $("approveBtn").disabled = false;
@@ -402,49 +479,101 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
     try { if (c.note && navigator.clipboard) { await navigator.clipboard.writeText(c.note); copied = true; } } catch (e) {}
     let saved = false;
     try {
-      const dl = await claude.use("downloads");
+      const dl = await use("downloads");
       if (dl && c.cv_url) { const res = await fetch(c.cv_url); const blob = await res.blob(); await dl.save({ filename: c.send_name || "Amer_AlSaaideh_CV.pdf", data: blob }); saved = true; }
     } catch (e) { if (e && e.code === "cancelled") saved = false; }
     const cm = $("carMsg"); cm.hidden = false; cm.scrollIntoView({ block: "nearest" }); cm.textContent = (`فتحت صفحة التوظيف لـ ${c.name}.` + (saved ? " نزّلت السيرة " + c.send_name + "." : " لم أستطع تنزيل السيرة هنا، استخدم الملف من جهازك.") + (copied ? " ونسخت نص الطلب: الصقه في خانة الرسالة." : "") + " بعد ما تخلص اضغط \"قدّمت عبر الموقع\".");
   }
   // advertised vacancies (priority): own panel at the top with the job link, the ready cover text and a copy button
+  // advertised vacancies: method chip, deadline, requirements, documents (ready or missing), cover text, "apply together" and "applied"
+  const METHOD = { email: "بالإيميل", website: "عبر موقع الجهة", linkedin: "عبر LinkedIn", app: "عبر تطبيق", whatsapp: "بالواتساب" };
+  function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function link(url, text) { if (!/^https?:\/\//.test(url || "")) return null; const a = el("a", null, text); a.href = url; a.target = "_blank"; a.rel = "noopener"; return a; }
   function renderJobs(jobs, db) {
-    const panel = $("jobsPanel"), list = $("jobsList");
-    panel.hidden = !jobs.length; $("jobsCount").textContent = jobs.filter((c) => !c.applied).length + " لم تقدّم بعد";
+    const list = $("jobsList");
+    const emailJobs = S.rows.filter((r) => r.job && r.status !== "sent" && r.status !== "skipped");
+    const open = jobs.filter((c) => !c.applied).length;
+    $("jobsCount").textContent = open + " لم تقدّم بعد"; $("tbJobs").textContent = open + emailJobs.length;
+    $("dJobs").textContent = open + emailJobs.length; $("dJobsSub").textContent = `${open} عبر المواقع · ${emailJobs.length} بالإيميل للمراجعة`;
     list.replaceChildren();
-    jobs.slice().sort((a, b) => (a.applied ? 1 : 0) - (b.applied ? 1 : 0) || (a.rank || 0) - (b.rank || 0)).forEach((c) => {
-      const box = document.createElement("div"); box.className = "reply" + (c.applied ? "" : " new");
-      const h = document.createElement("div"); h.className = "rh";
-      const t = document.createElement("b"); t.textContent = `${c.name} · ${COUNTRY[c.country] || c.country || ""}${c.city ? " · " + c.city : ""}`;
-      const b = document.createElement("span"); b.className = "st " + (c.applied ? "st-sent" : "st-approved"); b.textContent = c.applied ? "✓ قدّمت" : "أولوية";
-      h.append(t, b); box.append(h);
-      if (c.web_note) { const wn = document.createElement("div"); wn.textContent = c.web_note; box.append(wn); }
-      if (/^https?:\/\//.test(c.url || "")) {
-        const row = document.createElement("div");
-        const lb0 = document.createElement("div"); lb0.className = "muted"; lb0.textContent = /linkedin\.com/.test(c.url) ? "رابط الوظيفة على LinkedIn:" : "رابط الوظيفة:";
-        const a = document.createElement("a"); a.href = c.url; a.target = "_blank"; a.rel = "noopener"; a.dir = "ltr";
-        a.textContent = c.url; a.style.wordBreak = "break-all"; a.style.display = "block"; a.style.textAlign = "left";
-        row.append(lb0, a); box.append(row);
+    if (emailJobs.length) {
+      const n = el("div", "note n-warn", `${emailJobs.length} وظيفة تقديمها بالإيميل: رسائلها جاهزة في تبويب "للمراجعة" وعليها "أولوية"، مع الوثائق المطلوبة مرفقة.`);
+      const b = el("button", "mini", "افتح للمراجعة"); b.type = "button"; b.addEventListener("click", () => showTab("review")); n.append(" ", b); list.append(n);
+    }
+    if (!jobs.length && !emailJobs.length) { list.append(el("p", "muted", "لا وظائف شاغرة بعد. البحث اليومي يعمل الساعة 11:00 صباحاً بتوقيت الأردن، وما يجده يظهر هنا.")); return; }
+    jobs.slice().sort((a, b) => (a.applied ? 1 : 0) - (b.applied ? 1 : 0) || String(a.deadline || "9").localeCompare(String(b.deadline || "9")) || (a.rank || 0) - (b.rank || 0)).forEach((c) => {
+      const box = el("div", "jcard" + (c.applied ? " done" : ""));
+      const h = el("div", "jh"); const t = el("div");
+      t.append(el("div", "jt", c.title || "وظيفة"), el("div", "muted", `${c.name || ""} · ${COUNTRY[c.country] || c.country || ""}${c.city ? " · " + c.city : ""}${c.source_site ? " · من " + c.source_site : ""}`));
+      const chips = el("div", "meta");
+      const m = c.apply_method || "website"; chips.append(el("span", "mchip m-" + m, METHOD[m] || m));
+      if (c.deadline) chips.append(el("span", "st st-approved", "آخر موعد " + c.deadline));
+      if (c.together_requested && !c.applied) chips.append(el("span", "st st-ready", "بانتظار جلسة التقديم معاً"));
+      if (c.applied) chips.append(el("span", "st st-sent", "✓ قدّمت " + String(c.applied_at || "").slice(0, 10)));
+      h.append(t, chips); box.append(h);
+      if (c.web_note) box.append(el("div", null, c.web_note));
+      const cols = el("div", "jcols");
+      if ((c.requirements || []).length) { const d = el("div"); d.append(el("b", null, "المتطلبات")); const ul = el("ul"); c.requirements.forEach((x) => ul.append(el("li", null, x))); d.append(ul); cols.append(d); }
+      const need = c.documents || [], ready = c.documents_ready || [];
+      if (need.length || ready.length) {
+        const d = el("div"); d.append(el("b", null, "الوثائق المطلوبة")); const ul = el("ul");
+        const hasCert = ready.some((r) => /certificate|شهادة/i.test(r)), hasExp = ready.some((r) => /experience|خبرة/i.test(r));
+        need.forEach((x) => { const t = String(x); const ok = /cv|resume|سيرة/i.test(t) || /cover|طلب|رسالة/i.test(t) || (hasCert && /degree|certificate|transcript|شهادة|مؤهل/i.test(t) && !/experience|خبرة/i.test(t)) || (hasExp && /experience|خبرة/i.test(t)); ul.append(el("li", ok ? "ok" : "miss", t + (ok ? "" : " – تحتاجك"))); });
+        d.append(ul);
+        if (ready.length) d.append(el("div", "muted", "جاهز للرفع: " + [c.send_name].concat(ready).filter(Boolean).join("، ")));
+        cols.append(d);
       }
+      if (cols.children.length) box.append(cols);
+      const jl = link(c.url, /linkedin\.com/.test(c.url || "") ? "افتح الإعلان على LinkedIn" : "افتح الإعلان"); if (jl) { jl.dir = "auto"; box.append(jl); }
+      if (c.contact) box.append(el("div", "muted", "التواصل: " + c.contact));
       if (c.note) {
-        const lb = document.createElement("div"); lb.className = "muted"; lb.textContent = "نص الطلب الجاهز (" + (c.send_name || "") + "):";
-        const tx = document.createElement("div"); tx.className = "rt"; tx.dir = c.lang === "AR" ? "rtl" : "ltr"; tx.style.textAlign = c.lang === "AR" ? "right" : "left"; tx.textContent = c.note; tx.style.maxHeight = "none";
-        box.append(lb, tx);
+        box.append(el("div", "muted", "نص الطلب الجاهز (" + (c.send_name || "") + "):"));
+        const tx = el("div", "rt", c.note); tx.dir = c.lang === "AR" ? "rtl" : "ltr"; tx.style.textAlign = c.lang === "AR" ? "right" : "left"; tx.style.maxHeight = "none"; box.append(tx);
       }
-      const act = document.createElement("div"); act.className = "actions";
+      const act = el("div", "actions");
       if (!c.applied) {
-        const go = document.createElement("button"); go.type = "button"; go.className = "btn b-sun"; go.textContent = "ابدأ التقديم (يفتح الرابط وينزّل السيرة)"; go.addEventListener("click", () => startApply(c)); act.append(go);
+        const tg = el("button", "btn b-main", c.together_requested ? "مطلوبة للتقديم معاً ✓" : "نقدّم معاً (Claude + Chrome)"); tg.type = "button";
+        tg.addEventListener("click", async () => {
+          try {
+            await db.doc("careers/" + c.id).update({ together_requested: !c.together_requested, together_at: new Date().toISOString().slice(0, 16) });
+            const left = (S.careers_all || []).filter((x) => x.priority && !x.applied && (x.id === c.id ? !c.together_requested : x.together_requested)).length;
+            await db.doc("config/web_apply").set({ requested: left > 0, requested_at: new Date().toISOString().slice(0, 16), status: left ? "waiting" : "done", count: left, jobs_only: true });
+          } catch (e) { banner("لم أستطع حفظ الطلب. أعد تحميل الصفحة.", "n-bad"); }
+        });
+        act.append(tg);
+        const go = el("button", "btn b-sun", "ابدأ بنفسي (يفتح الرابط وينزّل السيرة)"); go.type = "button"; go.addEventListener("click", () => startApply(c)); act.append(go);
       }
-      if (c.note) {
-        const cp = document.createElement("button"); cp.type = "button"; cp.className = "mini"; cp.textContent = "انسخ النص";
-        cp.addEventListener("click", async () => { try { await navigator.clipboard.writeText(c.note); cp.textContent = "تم النسخ ✓"; } catch (e) { cp.textContent = "انسخه يدوياً من الأعلى"; } });
-        act.append(cp);
-      }
-      const done = document.createElement("button"); done.type = "button"; done.className = "mini";
-      done.textContent = c.applied ? "تراجع (ضغطتها بالخطأ)" : "قدّمت عبر الموقع";
-      done.addEventListener("click", () => db.doc("careers/" + c.id).update(c.applied ? { applied: false, applied_at: "" } : { applied: true, applied_at: new Date().toISOString().slice(0, 16), applied_by: "user" }).catch(() => {}));
+      if (c.note) { const cp = el("button", "mini", "انسخ النص"); cp.type = "button"; cp.addEventListener("click", async () => { try { await navigator.clipboard.writeText(c.note); cp.textContent = "تم النسخ ✓"; } catch (e) { cp.textContent = "انسخه يدوياً من الأعلى"; } }); act.append(cp); }
+      const done = el("button", "mini", c.applied ? "تراجع (ضغطتها بالخطأ)" : "قدّمت ✓"); done.type = "button";
+      done.addEventListener("click", () => db.doc("careers/" + c.id).update(c.applied ? { applied: false, applied_at: "" } : { applied: true, applied_at: new Date().toISOString().slice(0, 16), applied_by: "user", together_requested: false }).catch(() => {}));
       act.append(done); box.append(act); list.append(box);
     });
+  }
+  // ---------- dashboard (dash/* docs written by Claude after each run) ----------
+  const fmt = (v) => { const n = Number(v); return Number.isFinite(n) ? n.toLocaleString("ar-EG") : "—"; };
+  const CC = ["var(--coral)", "var(--violet)", "var(--leaf)", "var(--sky)", "var(--sun)", "var(--pink)", "var(--sea)"];
+  function renderDash(D) {
+    const sm = (D.summary && D.summary.rows && D.summary.rows[0]) || null;
+    const sentToday = S.rows.filter((r) => r.status === "sent" && String(r.sent_at || "").slice(0, 10) === todayKey()).length;
+    $("dToday").textContent = fmt(Math.max(sentToday, sm ? Number(sm.today_email_sent) || 0 : 0)); $("dCap").textContent = "من حد " + fmt(S.cfg.daily_max || (sm && sm.ramp_cap) || 30);
+    const sentAll = S.rows.filter((r) => r.status === "sent").length;
+    $("dTotal").textContent = fmt(Math.max(sentAll, sm ? Number(sm.sent_total) || 0 : 0));
+    $("dReplied").textContent = fmt(Math.max(S.repCount || 0, sm ? Number(sm.replied) || 0 : 0));
+    $("dBounced").textContent = fmt(sm ? sm.bounced : 0); $("dRemain").textContent = fmt(sm ? sm.remaining_total : 0);
+    $("dAt").textContent = D.summary && D.summary.at ? "آخر تحديث " + D.summary.at : "لم يُحدَّث بعد";
+    const daily = (D.daily && D.daily.rows) || [];
+    const box = $("dDaily");
+    if (daily.length) {
+      box.replaceChildren(); const bars = el("div", "dbars"), ax = el("div", "dax"); const mx = Math.max(1, ...daily.map((r) => (Number(r.email_sent) || 0) + (Number(r.whatsapp_sent) || 0)));
+      daily.forEach((r) => { const v = (Number(r.email_sent) || 0) + (Number(r.whatsapp_sent) || 0); const b = el("div"); b.style.height = Math.max(3, 100 * v / mx) + "%"; b.title = r.date + ": " + v; b.append(el("span", null, v || "")); bars.append(b); ax.append(el("span", null, String(r.date).slice(8, 10) + "/" + String(r.date).slice(5, 7))); });
+      box.append(bars, ax);
+    }
+    const cs = (D.countries && D.countries.rows) || [];
+    if (cs.length) { const tb = $("dCountries"); tb.replaceChildren(); cs.forEach((r, i) => { const tr = el("tr"); const td = el("td"); const ch = el("span", "cchip", r.country); ch.style.background = `color-mix(in srgb, ${CC[i % 7]} 22%, var(--panel))`; td.append(ch); tr.append(td, el("td", "num", fmt(r.remaining)), el("td", "num", fmt(r.email_ready)), el("td", "num", fmt(r.whatsapp_ready))); tb.append(tr); }); }
+    const al = (D.alerts && D.alerts.rows) || [];
+    const ab = $("dAlerts"); if (al.length) { ab.replaceChildren(); al.forEach((a) => { const b = el("div", "note n-warn"); b.append(el("b", null, (a.kind || "تنبيه") + ": "), document.createTextNode(a.text || "")); if (a.need) b.append(el("div", "muted", "المطلوب منك: " + a.need)); ab.append(b); }); }
+    const reviewN = S.rows.filter((r) => r.status === "ready").length, q = S.rows.filter((r) => r.status === "approved").length;
+    $("dLede").textContent = sentAll === 0 && !q ? `لم تُرسل أي رسالة بعد. ${reviewN ? reviewN + " رسالة تنتظر مراجعتك." : "الرسائل الجديدة تظهر في تبويب للمراجعة."}` : `في الطابور ${fmt(q)} رسالة، و${fmt(reviewN)} تنتظر مراجعتك.`;
   }
   function renderNeeds(needs, db) {
     $("needCount").textContent = needs.length; $("sNeed").textContent = needs.length; $("sNeedChip").classList.toggle("has", needs.length > 0);
@@ -490,7 +619,7 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
     const ws = XLSX.utils.aoa_to_sheet(aoa); ws["!cols"] = COLS.map(([k]) => ({ wch: k === "body" || k === "about" ? 60 : k === "n" ? 5 : 22 }));
     const wb = XLSX.utils.book_new(); wb.Workbook = { Views: [{ RTL: true }] }; XLSX.utils.book_append_sheet(wb, ws, "الجهات");
     const data = XLSX.write(wb, { bookType: "xlsx", type: "array" });
-    const dl = await claude.use("downloads");
+    const dl = await use("downloads");
     if (!dl) { banner("التنزيل غير متاح هنا. الملف محفوظ في المشروع: output/saved_for_later.xlsx", "n-warn"); return; }
     try { await dl.save({ filename, data: new Blob([data], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" }) }); }
     catch (e) { if (e && e.code !== "cancelled") banner("تعذّر تنزيل الملف.", "n-bad"); }
@@ -504,14 +633,16 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
   // ---------- boot ----------
   renderStats();
   (async () => {
-    const db = await claude.use("db");
+    const db = await use("db");
     if (!db) { banner("لا أستطيع قراءة الطابور في هذا العرض. افتح الصفحة من claude.ai وأنت مسجّل الدخول.", "n-bad"); return; }
     S.db = db;
     db.doc("config/settings").onSnapshot((s) => { if (s.exists) { Object.assign(S.cfg, s.data()); renderStats(); } });
+    S.dash = {}; renderDash(S.dash);
+    db.collection("dash").onSnapshot((snap) => { const D = {}; snap.docs.forEach((d) => { D[d.id] = d.data(); }); S.dash = D; renderDash(D); }, () => {});
     db.collection("replies").onSnapshot((snap) => {
       const reps = snap.docs.map((d) => Object.assign({ id: d.id }, d.data())).sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
-      const list = $("repList"); $("repCount").textContent = reps.length;
-      $("sReplies").textContent = reps.length; const unread = reps.filter((r) => !r.read).length;
+      const list = $("repList"); $("repCount").textContent = reps.length; S.repCount = reps.length;
+      $("sReplies").textContent = reps.length; $("tbReplies").textContent = reps.filter((r) => !r.read).length; const unread = reps.filter((r) => !r.read).length;
       $("sRepChip").classList.toggle("has", unread > 0); $("sRepLbl").textContent = unread ? `ردود (${unread} جديد)` : "ردود الجهات";
       const fresh = reps.filter((r) => !r.read).length; const rn = $("repNew"); rn.hidden = !fresh; rn.textContent = fresh + " جديد";
       if (!reps.length) return;
@@ -527,7 +658,9 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
         const act = document.createElement("div"); act.className = "actions";
         if (/^https:\/\//.test(r.gmail_url || "")) { const a = document.createElement("a"); a.href = r.gmail_url; a.target = "_blank"; a.rel = "noopener"; a.textContent = "افتح المحادثة في Gmail وردّ عليها"; act.append(a); }
         if (!r.read) { const b = document.createElement("button"); b.type = "button"; b.className = "mini"; b.textContent = "قرأته"; b.addEventListener("click", () => db.doc("replies/" + r.id).update({ read: true }).catch(() => {})); act.append(b); }
-        box.append(h, sub, tx, act); list.append(box);
+        box.append(h, sub, tx);
+        if (r.suggestion) { const sg = document.createElement("div"); sg.className = "sugg"; const sb = document.createElement("b"); sb.textContent = "اقتراحي: "; sg.append(sb, document.createTextNode(r.suggestion)); box.append(sg); }
+        box.append(act); list.append(box);
       });
     }, () => {});
     db.doc("config/web_apply").onSnapshot((d) => {
@@ -541,7 +674,7 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
       S.careers_all = cs;
       renderJobs(cs.filter((c) => c.priority), db);
       const needs = cs.filter((c) => c.needs && !c.applied); renderNeeds(needs, db);
-      const list = $("carList"); S.careers = cs.filter((c) => !(c.needs && !c.applied)); $("carCount").textContent = S.careers.length;
+      const list = $("carList"); S.careers = cs.filter((c) => !c.priority && !(c.needs && !c.applied)); $("carCount").textContent = S.careers.length;
       const done = cs.filter((c) => c.applied).length;
       // counter: applied first, then what is waiting on an email approval and what needs the user
       const byEmail = cs.filter((c) => !c.applied && (c.email_only || c.queue_doc)).length;
@@ -566,7 +699,7 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
           ok.textContent = "✓ قدّمت " + String(c.applied_at || "").slice(0, 10).replace(/^(\d{4})-(\d\d)-(\d\d)$/, "$3/$2") + (c.applied_by === "claude" ? " (Claude)" : c.applied_by === "email" ? " (بالإيميل)" : "");
           act.append(ok);
           const u = document.createElement("button"); u.type = "button"; u.className = "mini"; u.textContent = "تراجع (ضغطتها بالخطأ)";
-          u.addEventListener("click", () => { if (confirm("إرجاع " + c.name + " إلى غير مقدَّم؟")) db.doc("careers/" + c.id).update({ applied: false, applied_at: "" }).catch(() => {}); });
+          u.addEventListener("click", () => { if (u.dataset.armed) { db.doc("careers/" + c.id).update({ applied: false, applied_at: "" }).catch(() => {}); } else { u.dataset.armed = "1"; u.textContent = "اضغط مرة ثانية للتأكيد"; setTimeout(() => { delete u.dataset.armed; u.textContent = "تراجع (ضغطتها بالخطأ)"; }, 4000); } });
           act.append(u);
         } else {
           const go = document.createElement("button"); go.type = "button"; go.className = "btn b-sun"; go.textContent = "ابدأ التقديم"; go.addEventListener("click", () => startApply(c)); act.append(go);
@@ -582,10 +715,8 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
       S.rows = snap.docs.map((d) => Object.assign({ id: d.id }, d.data()));
       // when the open message changes on the server (e.g. Claude rewrote it), show the new version unless the user is mid-edit
       if (S.current) { const old = S.current, fresh = S.rows.find((x) => x.id === old.id); const clean = $("mBody").value === old.body && $("mSubject").value === old.subject && $("mTo").value === old.to; S.current = fresh && (S.pinned || fresh.status === "ready") ? fresh : null; if (S.current && clean) { const p = S.pinned; nextMessage(S.current, true); S.pinned = p; } }
-      renderStats(); if (!S.current) nextMessage();
+      renderStats(); if (!S.current) nextMessage(); if (S.careers_all && S.db) renderJobs(S.careers_all.filter((c) => c.priority), S.db);
     }, () => banner("تعذّر تحميل الطابور. أعد تحميل الصفحة.", "n-bad"));
   })();
 })();
 </script>
-
-</body></html>

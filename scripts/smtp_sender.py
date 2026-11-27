@@ -15,7 +15,7 @@
 
 لا يرسل إلا ما وضعته السحابة في pending (رسائل approved بضغطة المستخدم في المكتب).
 """
-import argparse, datetime, email.utils, glob, imaplib, json, os, random, re, smtplib, subprocess, sys, time
+import argparse, datetime, email.utils, glob, imaplib, json, mimetypes, os, random, re, smtplib, subprocess, sys, time
 from email import policy
 from email.message import EmailMessage
 from email.parser import BytesParser
@@ -132,7 +132,8 @@ def build_msg(it, sender):
     for x in it.get("attachments", []):
         p = os.path.join(ROOT, x["path"])
         with open(p, "rb") as fh:
-            m.add_attachment(fh.read(), maintype="application", subtype="pdf", filename=x["filename"])
+            mt = (mimetypes.guess_type(x["filename"])[0] or mimetypes.guess_type(p)[0] or "application/octet-stream").split("/")
+            m.add_attachment(fh.read(), maintype=mt[0], subtype=mt[1], filename=x["filename"])
     return m
 
 

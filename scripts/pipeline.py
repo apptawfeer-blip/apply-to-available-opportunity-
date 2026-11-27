@@ -680,7 +680,7 @@ def verify_emails(a):
 
 def send_plan(a):
     """read a desk dump (ArtifactData list out_dir of 'queue' + 'config'), decide what to send NOW, write ready-to-send payloads"""
-    import drafts_tool, hashlib
+    import drafts_tool, hashlib, mimetypes
     docs = []
     for f in glob.glob(os.path.join(a.dir, "queue", "*.json")):
         d = json.load(open(f, encoding="utf-8")); d = d.get("data", d); d["_id"] = os.path.basename(f)[:-5]; docs.append(d)
@@ -713,7 +713,8 @@ def send_plan(a):
         atts = [{"content": f"sha256:{sha}:{cvf}", "filename": d["send_name"], "mimeType": "application/pdf"}]
         # optional extra CVs (e.g. English as well, when the organization replied in English)
         for u, nm in zip(d.get("extra_cv_urls") or [], d.get("extra_send_names") or []):
-            ef = os.path.join(ROOT, "cv", rev[u]); atts.append({"content": f"sha256:{hashlib.sha256(open(ef, 'rb').read()).hexdigest()}:{ef}", "filename": nm, "mimeType": "application/pdf"})
+            ef = os.path.join(ROOT, "cv", rev[u]); atts.append({"content": f"sha256:{hashlib.sha256(open(ef, 'rb').read()).hexdigest()}:{ef}", "filename": nm,
+                                                               "mimeType": mimetypes.guess_type(ef)[0] or "application/octet-stream"})
         out.append({"doc_id": d["_id"], "to": d["to"], "subject": d["subject"], "htmlBody": html_, "body": text,
                     "attachment": f"sha256:{sha}:{cvf}", "filename": d["send_name"], "attachments": atts, "old_draft_id": d.get("draft_id", ""),
                     "name": d["name"], "country": d["country"]})

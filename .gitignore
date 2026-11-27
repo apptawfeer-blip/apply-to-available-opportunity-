@@ -1,2 +1,4 @@
 __pycache__/
 output/runs/_sync/
+output/desk/export/
+output/desk/outbox/
