@@ -1,0 +1,24 @@
+{
+ "_note": "أُعيد إنشاؤه 27/11 (لم يكن في الملف المضغوط). عدّل النصوص كما تريد؛ أضف linkedin إن وُجد.",
+ "email": "alsaydhamr77@gmail.com",
+ "phone_display": "+962 78 018 9766",
+ "linkedin": "",
+ "ar": {
+  "name": "عامر عبد الجليل السعايدة",
+  "title": "أخصائي ومعلم تربية خاصة | منسق تعليم دامج",
+  "creds": "ماجستير التربية الخاصة (امتياز) – خبرة 5+ سنوات",
+  "avail_gulf": "جاهز للانتقال والعمل فوراً",
+  "avail_local": "متاح للعمل فوراً",
+  "li_text": "LinkedIn",
+  "lbl": {"phone": "الهاتف", "wa": "واتساب", "email": "الإيميل", "li": "لينكدإن"}
+ },
+ "en": {
+  "name": "Amer Abdeljalil AlSaaideh",
+  "title": "Special Education Specialist | Inclusive Education Coordinator",
+  "creds": "MA in Special Education (Excellent) – 5+ years of experience",
+  "avail_gulf": "Ready to relocate and start immediately",
+  "avail_local": "Available to start immediately",
+  "li_text": "LinkedIn",
+  "lbl": {"phone": "Phone", "wa": "WhatsApp", "email": "Email", "li": "LinkedIn"}
+ }
+}

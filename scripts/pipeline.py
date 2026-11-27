@@ -693,7 +693,10 @@ def send_plan(a):
     # the daily cap covers every email sent today, including ones sent outside the desk (other sessions, careers emails): use the ledger too
     led = sum(1 for e in load_ledger() if e.get("channel") == "email" and e.get("status") in ("sent", "bounced", "replied") and str(e.get("sent_date", ""))[:10] == t)
     sent_today = max(sent_today, led)
-    approved = sorted([d for d in docs if d.get("status") == "approved"], key=lambda d: (0 if d.get("priority") else 1, str(d.get("approved_at", "")), d.get("n", 0)))
+    # SMTP mode (user 27/11): approved messages already handed to the local SMTP sender carry smtp_queued_at;
+    # they count toward today's cap and are never planned twice
+    sent_today += sum(1 for d in docs if d.get("status") == "approved" and str(d.get("smtp_queued_at", ""))[:10] == t)
+    approved = sorted([d for d in docs if d.get("status") == "approved" and not d.get("smtp_queued_at")], key=lambda d: (0 if d.get("priority") else 1, str(d.get("approved_at", "")), d.get("n", 0)))
     remaining = max(0, daily_max - sent_today); runs_left = max(1, 24 - now.hour)
     per_run = 2 if daily_max <= 48 else 3   # 50+/day needs up to 3 per hourly round (still 2-5 min apart)
     # spread the day's quota evenly until the last round (user 27/11): send round(remaining / rounds left), halves rounded down,

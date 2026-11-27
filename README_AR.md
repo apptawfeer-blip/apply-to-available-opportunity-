@@ -17,11 +17,11 @@
 1. **الجهات:** أضفها بـ `python3 scripts/targets_tool.py import --country <X> --file <json>`؛ إن كانت دولاً/أنواعاً مختلفة عدّل `country_weights` في `config/sending_policy.json` و`hire_score`/`lang_for` في `scripts/pipeline.py` وقسم الجهات في CLAUDE.md.
 2. **المكتب:** انشر `output/desk/index.html` كـ Artifact جديد بقدرة `db`، وارفع له السير الأربع كأصول (`assets.json` يُملأ من جديد)، وضع رابطه بدل `BoV5qMq37yJHyVii75FZ53` في CLAUDE.md وSKILL.md و`setup/*.txt`.
 3. **اللوحة:** أنشئ لوحة جديدة من نوع Dashboard وضع رابطها بدل `K72UnkftTqSLYjh8jq43ZP`.
-4. **الريبو والفرع:** بدل `apptawfeer-blip/Job-application-11` و`claude/job-application-profile-nj3oqj`.
+4. **الريبو والفرع:** ✅ تم: `apptawfeer-blip/apply-to-available-opportunity-` و`claude/nice-hypatia-mjjvo6`.
 5. **المهام المجدولة:** من `setup/*.txt` في الجلسة الجديدة.
 
-## تنبيه Gmail
-إن أرسل الوكيلان من نفس الإيميل amer.abdeljalil77@gmail.com فالحد اليومي الآمن مشترك: اجعل مجموع الاثنين ≤ 30 الآن (مثلاً 15 + 15) عبر `email.ramp` في `config/sending_policy.json`.
+## الإيميل (تحديث 27/11)
+الإرسال من إيميل ثانٍ **alsaydhamr77@gmail.com** عبر SMTP من جهاز المستخدم (`scripts/smtp_sender.py`)، والسير الأربع والتوقيع محدّثة به. الإعداد في `docs/smtp_setup_AR.md`. حد الإرسال اليومي مستقل عن الوكيل الأول.
 
 ## التشغيل
 `pip install openpyxl reportlab arabic-reshaper python-bidi` ثم `python3 scripts/pipeline.py stats`.

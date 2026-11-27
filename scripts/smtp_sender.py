@@ -1,0 +1,238 @@
+# -*- coding: utf-8 -*-
+"""إرسال الإيميلات المعتمدة عبر SMTP من جهاز المستخدم (البيئة السحابية لا تسمح بـ SMTP).
+
+التدفق:
+  (السحابة، كل ساعة)  pipeline.py send-plan  ->  smtp_sender.py queue   -> output/outbox/pending/*.json  -> git push
+  (جهاز المستخدم)     smtp_sender.py send    -> SMTP -> output/outbox/sent|failed/*.json             -> git push
+  (جهاز المستخدم)     smtp_sender.py inbox   -> IMAP -> output/outbox/inbox/*.json (ردود + ارتدادات) -> git push
+  (السحابة)           smtp_sender.py collect -> ما أُرسل/فشل/وصل ولم يُزامَن بعد مع المكتب
+                      smtp_sender.py mark-synced --ids ...
+
+بيانات الدخول على جهاز المستخدم فقط (لا تُرفع أبداً إلى GitHub):
+  متغيرات البيئة SMTP_USER و SMTP_PASSWORD (كلمة مرور تطبيق Gmail من 16 حرفاً)،
+  أو ملف ~/.amer_smtp.json  {"user": "...", "password": "..."}
+اختياري: SMTP_HOST (smtp.gmail.com) SMTP_PORT (587) IMAP_HOST (imap.gmail.com) SMTP_FROM_NAME.
+
+لا يرسل إلا ما وضعته السحابة في pending (رسائل approved بضغطة المستخدم في المكتب).
+"""
+import argparse, datetime, email.utils, glob, imaplib, json, os, random, re, smtplib, subprocess, sys, time
+from email import policy
+from email.message import EmailMessage
+from email.parser import BytesParser
+from zoneinfo import ZoneInfo
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, "output", "outbox")
+PENDING, SENT, FAILED, INBOX = (os.path.join(OUT, d) for d in ("pending", "sent", "failed", "inbox"))
+TZ = ZoneInfo("Asia/Amman")
+# Gmail / SMTP replies that mean "stop sending for now" (daily limit, suspicious activity, auth)
+STOP_RE = re.compile(r"5\.4\.5|4\.7\.0|limit|suspicious|rate|too many|temporar|try again later", re.I)
+
+
+def now():
+    return datetime.datetime.now(TZ).strftime("%Y-%m-%d %H:%M")
+
+
+def jload(p):
+    return json.load(open(p, encoding="utf-8"))
+
+
+def jdump(obj, p):
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    json.dump(obj, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+def git(*args, check=True):
+    return subprocess.run(["git", "-C", ROOT, *args], check=check, capture_output=True, text=True)
+
+
+def git_sync(msg):
+    """commit output/outbox and push, pulling (rebase) when the remote moved meanwhile"""
+    git("add", "-A", "output/outbox")
+    if git("diff", "--cached", "--quiet", check=False).returncode == 0:
+        return
+    git("commit", "-m", msg)
+    br = git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
+    for i in range(4):
+        if git("push", "-u", "origin", br, check=False).returncode == 0:
+            return
+        git("pull", "--rebase", "origin", br, check=False)
+        time.sleep(2 ** i * 2)
+    print("تحذير: تعذر الرفع إلى GitHub، سيُعاد في التشغيل القادم", file=sys.stderr)
+
+
+def creds():
+    u, p = os.environ.get("SMTP_USER"), os.environ.get("SMTP_PASSWORD")
+    f = os.path.expanduser("~/.amer_smtp.json")
+    if (not u or not p) and os.path.exists(f):
+        c = jload(f); u, p = u or c.get("user"), p or c.get("password")
+    if not u or not p:
+        sys.exit("بيانات الدخول ناقصة: ضع SMTP_USER و SMTP_PASSWORD أو ملف ~/.amer_smtp.json")
+    return u, p.replace(" ", "")
+
+
+def smtp_login():
+    u, p = creds()
+    s = smtplib.SMTP(os.environ.get("SMTP_HOST", "smtp.gmail.com"), int(os.environ.get("SMTP_PORT", "587")), timeout=60)
+    s.starttls(); s.login(u, p)
+    return s, u
+
+
+def rel(path):
+    """repo-relative path from an absolute cloud path or a 'sha256:<hex>:<path>' attachment reference"""
+    m = re.match(r"sha256:[0-9a-f]{64}:(.+)$", path)
+    if m: path = m.group(1)
+    path = path.replace("\\", "/")
+    i = path.find("/cv/")
+    return path[i + 1:] if i >= 0 else path
+
+
+# ---------------------------------------------------------------- cloud side
+def queue(a):
+    """plan.json (from pipeline.py send-plan) -> one pending file per message"""
+    plan = jload(a.plan); n = 0
+    for it in plan.get("items", []):
+        did = it["doc_id"]
+        if any(os.path.exists(os.path.join(d, did + ".json")) for d in (PENDING, SENT)):
+            continue
+        jdump({"doc_id": did, "to": it["to"], "subject": it["subject"], "htmlBody": it["htmlBody"], "body": it["body"],
+               "attachments": [{"path": rel(x["content"]), "filename": x["filename"]} for x in it.get("attachments", [])],
+               "name": it.get("name", ""), "country": it.get("country", ""), "queued_at": now(),
+               "gap_minutes": plan.get("gap_minutes", [2, 5])}, os.path.join(PENDING, did + ".json"))
+        n += 1; print("QUEUED", did, it["to"])
+    print(json.dumps({"queued": n, "pending_total": len(glob.glob(os.path.join(PENDING, "*.json")))}, ensure_ascii=False))
+
+
+def collect(a):
+    """sent / failed / inbox records the desk has not been told about yet"""
+    res = {}
+    for k, d in (("sent", SENT), ("failed", FAILED), ("inbox", INBOX)):
+        res[k] = [r for r in (jload(f) for f in sorted(glob.glob(os.path.join(d, "*.json")))) if not r.get("synced")]
+    res["pending"] = [os.path.basename(f)[:-5] for f in glob.glob(os.path.join(PENDING, "*.json"))]
+    print(json.dumps(res, ensure_ascii=False, indent=1))
+
+
+def mark_synced(a):
+    ids = set(a.ids); n = 0
+    for d in (SENT, FAILED, INBOX):
+        for f in glob.glob(os.path.join(d, "*.json")):
+            if os.path.basename(f)[:-5] in ids:
+                r = jload(f); r["synced"] = now(); jdump(r, f); n += 1
+    print("synced", n)
+
+
+# ---------------------------------------------------------------- user's machine
+def build_msg(it, sender):
+    m = EmailMessage(policy=policy.SMTP)
+    m["From"] = email.utils.formataddr((os.environ.get("SMTP_FROM_NAME", "Amer AlSaaideh"), sender))
+    m["To"] = it["to"]; m["Subject"] = it["subject"]
+    m["Date"] = email.utils.formatdate(localtime=True)
+    m["Message-ID"] = email.utils.make_msgid(domain=sender.split("@")[-1])
+    m.set_content(it["body"]); m.add_alternative(it["htmlBody"], subtype="html")
+    for x in it.get("attachments", []):
+        p = os.path.join(ROOT, x["path"])
+        with open(p, "rb") as fh:
+            m.add_attachment(fh.read(), maintype="application", subtype="pdf", filename=x["filename"])
+    return m
+
+
+def send(a):
+    if not a.no_git: git("pull", "--rebase", "--autostash", check=False)
+    files = sorted(glob.glob(os.path.join(PENDING, "*.json")), key=lambda f: jload(f).get("queued_at", ""))
+    if not files:
+        print("لا شيء للإرسال"); return
+    if a.dry_run:
+        for f in files:
+            it = jload(f); print("DRY", it["to"], "|", it["subject"], "|", [x["filename"] for x in it["attachments"]])
+        return
+    s, sender = smtp_login(); sent = 0
+    try:
+        for i, f in enumerate(files):
+            it = jload(f); did = it["doc_id"]
+            if os.path.exists(os.path.join(SENT, did + ".json")):
+                os.remove(f); continue
+            if i and not a.no_wait:
+                g = it.get("gap_minutes", [2, 5]); time.sleep(random.uniform(g[0], g[1]) * 60)
+            try:
+                m = build_msg(it, sender)
+                try:
+                    s.send_message(m)
+                except smtplib.SMTPServerDisconnected:   # idle connection dropped during the gap: reconnect once
+                    s, sender = smtp_login(); s.send_message(m)
+                rec = {k: it[k] for k in ("doc_id", "to", "subject", "name", "country", "queued_at")}
+                rec.update(sent_at=now(), message_id=m["Message-ID"], from_addr=sender)
+                jdump(rec, os.path.join(SENT, did + ".json")); os.remove(f); sent += 1
+                print("SENT", did, it["to"])
+            except Exception as e:
+                err = f"{type(e).__name__}: {e}"
+                if STOP_RE.search(err):
+                    print("توقف: خطأ حد إرسال/نشاط مشبوه من الخادم، تبقى الرسائل في pending:", err, file=sys.stderr)
+                    jdump({"doc_id": did, "to": it["to"], "error": err, "at": now(), "kind": "limit", "kept_pending": True},
+                          os.path.join(FAILED, f"limit_{datetime.datetime.now(TZ):%Y%m%d%H%M}.json"))
+                    break
+                jdump({"doc_id": did, "to": it["to"], "subject": it["subject"], "name": it.get("name", ""), "error": err, "at": now()},
+                      os.path.join(FAILED, did + ".json")); os.remove(f)
+                print("FAILED", did, err, file=sys.stderr)
+    finally:
+        try: s.quit()
+        except Exception: pass
+    if not a.no_git: git_sync(f"smtp: أُرسل {sent} – {now()}")
+
+
+def _text(msg):
+    part = msg.get_body(preferencelist=("plain", "html"))
+    t = part.get_content() if part else ""
+    if part is not None and part.get_content_type() == "text/html":
+        t = re.sub(r"<[^>]+>", " ", t)
+    return re.sub(r"\s+", " ", t).strip()[:3000]
+
+
+def inbox(a):
+    """bounces and replies from organizations we emailed (last N days), via IMAP"""
+    if not a.no_git: git("pull", "--rebase", "--autostash", check=False)
+    u, p = creds()
+    sent_to = {jload(f)["to"].lower() for f in glob.glob(os.path.join(SENT, "*.json"))}
+    domains = {t.split("@")[-1] for t in sent_to}
+    im = imaplib.IMAP4_SSL(os.environ.get("IMAP_HOST", "imap.gmail.com")); im.login(u, p); im.select("INBOX", readonly=True)
+    since = (datetime.date.today() - datetime.timedelta(days=a.days)).strftime("%d-%b-%Y")
+    _, data = im.uid("search", None, "SINCE", since); n = 0
+    for uid in data[0].split():
+        fn = os.path.join(INBOX, uid.decode() + ".json")
+        if os.path.exists(fn): continue
+        _, raw = im.uid("fetch", uid, "(BODY.PEEK[])")
+        msg = BytesParser(policy=policy.default).parsebytes(raw[0][1])
+        frm = email.utils.parseaddr(str(msg.get("From", "")))[1].lower(); subj = str(msg.get("Subject", ""))
+        bounce = bool(re.match(r"(mailer-daemon|postmaster)@", frm)) or re.search(r"undeliver|delivery status|failure notice", subj, re.I)
+        if not bounce and frm not in sent_to and frm.split("@")[-1] not in domains:
+            continue
+        jdump({"uid": uid.decode(), "kind": "bounce" if bounce else "reply", "from": frm, "date": str(msg.get("Date", "")),
+               "subject": subj, "message_id": str(msg.get("Message-ID", "")), "in_reply_to": str(msg.get("In-Reply-To", "")),
+               "text": _text(msg)}, fn); n += 1
+        print("INBOX", "bounce" if bounce else "reply", frm, subj[:60])
+    im.logout()
+    if not a.no_git: git_sync(f"smtp: صندوق الوارد {n} جديد – {now()}")
+
+
+def test(a):
+    s, sender = smtp_login(); print("SMTP OK:", sender)
+    if a.to:
+        it = {"to": a.to, "subject": "اختبار الإرسال – SMTP test", "body": "رسالة اختبار.", "htmlBody": "<p>رسالة اختبار.</p>", "attachments": []}
+        s.send_message(build_msg(it, sender)); print("أُرسلت رسالة اختبار إلى", a.to)
+    s.quit()
+    u, p = creds(); im = imaplib.IMAP4_SSL(os.environ.get("IMAP_HOST", "imap.gmail.com")); im.login(u, p); im.logout(); print("IMAP OK")
+
+
+def main():
+    ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest="cmd", required=True)
+    x = sp.add_parser("queue"); x.add_argument("--plan", default=os.path.join(ROOT, "output", "desk", "outbox", "plan.json"))
+    sp.add_parser("collect")
+    x = sp.add_parser("mark-synced"); x.add_argument("--ids", nargs="+", required=True)
+    x = sp.add_parser("send"); x.add_argument("--dry-run", action="store_true"); x.add_argument("--no-wait", action="store_true"); x.add_argument("--no-git", action="store_true")
+    x = sp.add_parser("inbox"); x.add_argument("--days", type=int, default=3); x.add_argument("--no-git", action="store_true")
+    x = sp.add_parser("test"); x.add_argument("--to")
+    a = ap.parse_args()
+    {"queue": queue, "collect": collect, "mark-synced": mark_synced, "send": send, "inbox": inbox, "test": test}[a.cmd](a)
+
+
+if __name__ == "__main__":
+    main()
