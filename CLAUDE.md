@@ -151,7 +151,7 @@ I'd like to apply for a <role> position with you. My CV is attached. Thank you.
 
 - **الواجهة الوحيدة:** https://claude.ai/artifact/8q7sXPJcpDeX8LRpePF4pE ("الوظائف المتاحة")، وفيها التبويبات: المتابعة | للمراجعة | الوظائف الشاغرة | الردود | صفحات التوظيف | كل الرسائل.
   - تبويب المتابعة يقرأ `dash/*` من قاعدة الصفحة (`jobs_tool.py dash-export`)، ويحلّ محل اللوحة المنفصلة Q2yDx… التي بقيت للرجوع فقط.
-- **بحث يومي الساعة 11:00 بتوقيت الأردن** (`setup/4_jobs_morning.txt`، التفاصيل في `.claude/skills/wazaif/SKILL.md`):
+- **بحث يومي الساعة 11:00 بتوقيت الأردن** (`setup/4_jobs_morning.txt`، المهمة `trig_01L1kjR8c2L7ax183xUKQnqr`، التفاصيل في `.claude/skills/wazaif/SKILL.md`):
   - 4 وكلاء بحث بالتوازي: 3 لمواقع التوظيف (`output/jobs/job_sites.xlsx`) و1 لفيسبوك وX وإنستغرام وتيك توك.
   - كل الوكلاء يستخدمون **كل** الكلمات في `config/job_keywords.json`، إضافة إلى طرقهم الخاصة.
   - **الوكيل الرئيسي وحده** يحذف المكرر (`jobs_tool.py dedup`)، بالمقارنة مع `output/jobs/jobs_seen.json` والدفتر والمكتب.
@@ -171,7 +171,7 @@ I'd like to apply for a <role> position with you. My CV is attached. Thank you.
 
 ## 5) طرق الإرسال
 
-- **الإيميل:** عبر **مكتب الإرسال** https://claude.ai/artifact/8q7sXPJcpDeX8LRpePF4pE . Claude يجهّز الرسائل في طابور المكتب (`ready`). المستخدم يراجع ويعدّل ويضغط "أضف لطابور الإرسال" (`approved`). مهمة مجدولة كل ساعة (`trig_01LQ8qmiAfGi5ZWKD6sgGPMW`) تُسلّم المعتمد إلى **مُرسِل SMTP على جهاز المستخدم** (`scripts/smtp_sender.py`، الإيميل alsaydhamr77@gmail.com، الإعداد في `docs/smtp_setup_AR.md`) الذي يرسله مع السيرة، ليلاً ونهاراً، ضمن الحد اليومي المتدرّج (30 الآن ← حتى 75).
+- **الإيميل:** عبر **مكتب الإرسال** https://claude.ai/artifact/8q7sXPJcpDeX8LRpePF4pE . Claude يجهّز الرسائل في طابور المكتب (`ready`). المستخدم يراجع ويعدّل ويضغط "أضف لطابور الإرسال" (`approved`). مهمة مجدولة كل ساعة (`trig_01QkTTdJQtrBHzeAH2zSm6Fu`) تُسلّم المعتمد إلى **مُرسِل SMTP على جهاز المستخدم** (`scripts/smtp_sender.py`، الإيميل alsaydhamr77@gmail.com، الإعداد في `docs/smtp_setup_AR.md`) الذي يرسله مع السيرة، ليلاً ونهاراً، ضمن الحد اليومي المتدرّج (30 الآن ← حتى 75).
 - **الواتساب:** لا يُجهَّز إلا بطلب المستخدم، ولا يُرسل إلا بعد موافقته على كل رسالة (`pending_approval` ← يوافق ← `ready`). المستخدم يرسل بنفسه عبر إضافة Chrome خاصة به. دوري: تجهيز النص + الرقم بصيغة دولية (مثل 9627XXXXXXXX) + تحديد ملف السيرة. **لا أسجّل في الإكسل إلا بعد أن يؤكد المستخدم أن الرسالة أُرسلت.**
 
 ---
