@@ -217,7 +217,7 @@ def _office_rows():
         n_, country, imp, org, em, trust = (list(r) + [None] * 6)[:6]
         if not em or "@" not in str(em): continue
         em = re.sub(r"\s*\(.*?\)\s*", "", str(em)).strip().lower(); raw_trust = str(trust or "")
-        if "قديم" in str(r) or "غير ذات صلة" in str(imp or "") or norm(org) in cancelled: continue
+        if "قديم" in str(r) or "غير ذات صلة" in str(imp or "") or str(imp or "").strip() == "مرجع" or norm(org) in cancelled: continue
         if not raw_trust.startswith("مؤكد"): continue
         info = full.get(norm(org), {})
         out.append({"org": org, "country": AR2EN.get(country, country), "importance": imp or "", "rank": IMPORTANCE.get(imp, 9), "to": em,
@@ -232,8 +232,10 @@ def offices(a):
     queued = {str(x.get("to", "")).strip().lower() for x in desk_docs(a.desk, "queue") if x.get("status") not in ("sent", "skipped", "failed")}
     today = P.today(); after = int(OFF_POLICY.get("resend_after_days", 182))
     rows = _office_rows(); first, again = [], []
+    seen = set()
     for o in rows:
-        if o["to"] in queued: continue
+        if o["to"] in queued or o["to"] in seen: continue  # same inbox listed under several countries -> one message only
+        seen.add(o["to"])
         last = log.get(o["to"], {}).get("last_sent")
         if not last and o["to"] not in led: first.append(dict(o, reminder=False))
         elif last and (today - datetime.date.fromisoformat(last[:10])).days >= after: again.append(dict(o, reminder=True, last_sent=last))
@@ -244,23 +246,51 @@ def offices(a):
     print(json.dumps({"selected": len(pick), "first_contact_left": len(first), "reminders_due": len(again), "total_confirmed": len(rows)}, ensure_ascii=False))
 
 
+INTL_OFFICE = re.compile(r"seekteachers|edvectus|teach\s*away|international school|\bIB\b", re.I)
+
+
+def _office_kind(o):
+    """(intl, school): international agencies/schools get English; a school listed among the offices gets the NoPhD CV."""
+    txt = " ".join(str(o.get(k) or "") for k in ("org", "website", "type"))
+    school = any(w in str(o.get("type") or "") for w in ("مدرسة", "جامعة", "كلية")) or re.search(r"\bschool|universit|college", txt, re.I) is not None
+    return o["country"] == "International" or bool(INTL_OFFICE.search(txt)), school
+
+
+def _office_name(o, lang):
+    parts = [p.strip() for p in str(o["org"]).split("/") if p.strip()]
+    if lang == "AR":
+        name = next((p for p in parts if re.search(r"[\u0600-\u06FF]", re.sub(r"\(.*?\)", "", p))), parts[0])
+    else:
+        name = next((p for p in reversed(parts) if not re.search(r"[\u0600-\u06FF]", re.sub(r"\(.*?\)", "", p))), parts[-1])
+    return re.sub(r"\s*\(.*?\)\s*", " ", name).strip()
+
+
 def _office_template(o):
-    intl = o["country"] == "International"
+    intl, school = _office_kind(o)
     if intl:
+        name = _office_name(o, "EN")
+        if school:
+            subj = "Application – Special Education / Learning Support Teacher | Amer AlSaaideh"
+            body = ("Dear " + name + " Hiring Team,\n\n"
+                    "I am Amer Abdeljalil, a special education specialist with an MA in Special Education (Excellent) and over five years of experience "
+                    "in inclusive education, resource rooms, IEPs and teacher training. I worked in Qatar and lectured at Yarmouk University.\n\n"
+                    "I am applying for a Special Education or Learning Support Teacher position at " + name + ". "
+                    "My CV is attached in English and Arabic.")
+            return "EN", subj, body
         subj = ("Updated CV – " if o["reminder"] else "CV – ") + "Special Education Specialist | Amer AlSaaideh"
-        body = ("Dear " + o["org"].split("/")[-1].strip() + " Team,\n\n"
+        body = ("Dear " + name + " Team,\n\n"
                 + ("I sent you my CV some months ago and I am sharing my updated CV in case you have a suitable opening.\n\n" if o["reminder"] else "")
                 + "I am Amer Abdeljalil, a special education specialist with an MA in Special Education (Excellent) and over five years of experience "
                   "in inclusive education, resource rooms, IEPs and teacher training. I worked in Qatar and lectured at Yarmouk University.\n\n"
-                  "I would be grateful if you consider me for special education, inclusion or learning support roles with your client schools and centres in the Gulf. "
+                  "I would be grateful if you would consider me for special education, inclusion or learning support roles in the Gulf or Jordan. "
                   "My CV is attached in English and Arabic.")
         return "EN", subj, body
     subj = ("تحديث السيرة الذاتية – " if o["reminder"] else "سيرة ذاتية – ") + "أخصائي تربية خاصة | عامر السعايدة"
-    body = ("السادة " + o["org"].split("/")[0].strip() + " المحترمين،\nتحية طيبة، وبعد،\n\n"
+    body = ("السادة " + _office_name(o, "AR") + " المحترمين،\nتحية طيبة، وبعد،\n\n"
             + ("أرسلت لكم سيرتي الذاتية قبل أشهر، وأرفق لكم النسخة المحدّثة لعلها تناسب إحدى الفرص لديكم.\n\n" if o["reminder"] else "")
             + "أنا عامر عبد الجليل، أخصائي تربية خاصة، أحمل ماجستير التربية الخاصة بتقدير امتياز، ولدي خبرة تزيد على خمس سنوات في التعليم الدامج "
               "وغرف المصادر وإعداد الخطط التربوية الفردية وتدريب المعلمين. عملت في قطر، ودرّست في جامعة اليرموك.\n\n"
-              "أرجو النظر في ترشيحي لوظائف التربية الخاصة أو التعليم الدامج أو غرف المصادر لدى المدارس والمراكز التي تتعاملون معها في الأردن والخليج. "
+              "أرجو النظر في ترشيحي لوظائف التربية الخاصة أو التعليم الدامج أو غرف المصادر في الأردن أو الخليج. "
               "مرفق سيرتي الذاتية بالعربية والإنجليزية.")
     return "AR", subj, body
 
@@ -272,12 +302,13 @@ def office_export(a):
     for o in sel:
         lang, subj, body = _office_template(o)
         t = texts.get(o["id"], {}); lang = t.get("lang", lang)
-        other = "EN" if lang == "AR" else "AR"; ou, on = _cv(other, "Full")
+        cv = "NoPhD" if _office_kind(o)[1] else "Full"
+        other = "EN" if lang == "AR" else "AR"; ou, on = _cv(other, cv)
         n += 1
         d = _queue_doc(n, run, dict(o, subject=t.get("subject", subj), body=t.get("body", body), about=o.get("type", ""),
                                     facts=[x for x in (o.get("city"), o.get("importance") and "الأهمية: " + o["importance"], o.get("trust")) if x],
                                     about_url=("https://" + o["website"]) if o.get("website") and not o["website"].startswith("http") else o.get("website", "")),
-                       lang, "Full", "مكتب توظيف", False, [ou], [on])
+                       lang, cv, "مكتب توظيف", False, [ou], [on])
         d["reminder"] = bool(o.get("reminder")); d["office"] = True
         rows.append(("queue", f"off-{run}-{o['id']:02d}", d))
     _write_export(rows, "offices")
