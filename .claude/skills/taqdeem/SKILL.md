@@ -19,7 +19,7 @@ description: روتين "تقديم" اليومي لعامر السعايدة �
 6. **مهارة humanizer إلزامية** (`humanizer:humanizer`) على كل رسالة وإيميل قبل المراجعة.
 7. **الحصة اليومية** من `config/sending_policy.json`. إن طلب المستخدم أكثر من `remaining_today` أو كان `backlog_days ≥ 3` ← نبّهه واقترح العدد المناسب، ولا تتجاوز إلا بموافقة صريحة.
 8. **كل تعثر** (خطأ أو موافقة ناقصة) ← `python3 scripts/issues_tool.py add ...` فوراً، ويُعرض في الملخص.
-9. **commit + push** بعد كل تشغيل على الفرع `claude/job-application-profile-nj3oqj`.
+9. **commit + push** بعد كل تشغيل على الفرع `claude/nice-hypatia-mjjvo6`.
 
 ## الأوامر
 
@@ -40,7 +40,7 @@ description: روتين "تقديم" اليومي لعامر السعايدة �
 
 ### Helper-0: التحقق المسبق
 ```
-git pull --ff-only origin claude/job-application-profile-nj3oqj
+git pull --ff-only origin claude/nice-hypatia-mjjvo6
 ```
 - المكتب: `ArtifactData list collection=queue out_dir=output/runs/_sync/desk` ← `pipeline.py sync-desk --dir output/runs/_sync/desk` (يسجّل ما ضغط عليه المستخدم "أرسلتها").
 - إيميل (تحقق إضافي): ابحث في Gmail `in:sent newer_than:14d` ← احفظ `[{to,date,subject}]` في `output/runs/_sync/sent.json` ← `pipeline.py sync-sent --file ...`
@@ -159,7 +159,7 @@ python3 scripts/pipeline.py wa-queue --run <run>
 python3 scripts/pipeline.py mark --run <run>
 python3 scripts/pipeline.py stats
 python3 scripts/targets_tool.py stats
-git add -A && git commit -m "تقديم <channel> <N> – <run>" && git push -u origin claude/job-application-profile-nj3oqj
+git add -A && git commit -m "تقديم <channel> <N> – <run>" && git push -u origin claude/nice-hypatia-mjjvo6
 ```
 ثم أعد نشر اللوحة (Artifact) من `output/dashboard/index.html` إلى نفس الرابط المحفوظ في `output/dashboard/artifact_url.txt`.
 

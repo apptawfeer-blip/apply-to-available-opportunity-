@@ -2,7 +2,7 @@
 التوقيت: CRON_TZ=Asia/Amman 58 * * * *   (داخل نفس الجلسة)
 
 جولة الإرسال التلقائي (كل ساعة). اتبع قسمي "الإرسال التلقائي" و"متابعة الردود" في .claude/skills/taqdeem/SKILL.md بالترتيب:
-1. git pull للفرع claude/job-application-profile-nj3oqj.
+1. git pull للفرع claude/nice-hypatia-mjjvo6.
 2. احذف output/runs/_sync/desk ثم اقرأ طابور المكتب https://claude.ai/artifact/BoV5qMq37yJHyVii75FZ53 : ArtifactData list collection=queue (limit 1000) و get config/settings، كلاهما بـ out_dir=output/runs/_sync/desk.
 3. تعلّم من التعديلات (مهمة دائمة): python3 scripts/pipeline.py desk-edits --dir output/runs/_sync/desk. إن ظهرت تعديلات جديدة وفيها نمط واضح، أضفه قاعدة مع مثال قبل/بعد في قسم "أسلوب عامر" في SKILL.md.
 4. python3 scripts/pipeline.py send-plan --dir output/runs/_sync/desk. الحد اليومي متدرّج (ramp في الناتج: 30←40←50←60←75). إن كان ramp.cap ≠ daily_max في config/settings حدّث config/settings {daily_max: ramp.cap}. إن ظهر ramp.changed_now أخبر المستخدم بسطر. إن كان send_now=0 أو paused (المستخدم ضغط إيقاف) ← لا ترسل شيئاً وانتقل للخطوة 6.

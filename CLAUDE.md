@@ -16,7 +16,7 @@
 3. **التسجيل بعد كل إرسال فعلي فقط:**
    `python3 scripts/log_tool.py add --name ... --country ... --method Email|WhatsApp --email ... --phone ... --lang AR|EN --cv Full|NoPhD --type ... --city ... --subject ... --source ...`
    إذا أُرسل للجهة نفسها بالطريقة الأخرى لاحقاً، الأداة تحدّث الصف إلى `Both` تلقائياً.
-   بعدها: `git add -A && git commit` ثم `git push -u origin claude/job-application-profile-nj3oqj`.
+   بعدها: `git add -A && git commit` ثم `git push -u origin claude/nice-hypatia-mjjvo6`.
 4. **لا تخترع معلومات:** لا تذكر في أي رسالة شيئاً غير موجود في السيرة. لا تخترع إيميلاً أو رقماً لأي جهة.
 5. **اسأل ولا تختصر:** عند نقص أي معلومة (اسم الجهة، الوظيفة، اللغة، الرقم، الإيميل، المدينة) اسأل المستخدم بدل التخمين.
 6. **لا تذكر الدكتوراه عند التقديم للمدارس والجامعات** (لا في نص الرسالة ولا في السيرة المرفقة ← استخدم نسخة `NoPhD`).
@@ -213,5 +213,5 @@ I'd like to apply for a <role> position with you. My CV is attached. Thank you.
 
 ## 8) Git
 
-- الفرع: `claude/job-application-profile-nj3oqj`.
+- الفرع: `claude/nice-hypatia-mjjvo6`.
 - commit + push بعد كل تحديث للسجل أو ملفات الجهات أو السيرة (الجلسة مؤقتة، وما لا يُرفع يضيع).
