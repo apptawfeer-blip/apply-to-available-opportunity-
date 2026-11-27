@@ -1,8 +1,10 @@
-الاسم: وظائف بحث بالحساب (يشغّله المستخدم من تطبيق Claude على جهازه، مع Claude in Chrome)
+الاسم: وظائف بحث بالحساب (يشغّله المستخدم يومياً قبل 11:00 من Claude على جهازه، مع Claude in Chrome)
 
-افتح مستودع apptawfeer-blip/apply-to-available-opportunity- على الفرع claude/nice-hypatia-mjjvo6 (git pull) ونفّذ قسم "وظائف بحث بالحساب" في .claude/skills/wazaif/SKILL.md:
-1. اقرأ مهارة chrome-browser. افتح كل موقع حسابه موجود في output/jobs/job_sites.xlsx + LinkedIn + مجموعات وظائف فيسبوك، كل واحد في تبويب جديد.
-2. ابحث بكل الكلمات في config/job_keywords.json مع دول الخليج والأردن، إعلانات آخر 14 يوماً فقط.
-3. إن طلب موقع تسجيل دخول أو CAPTCHA: توقف واطلب مني، ثم تابع.
-4. اكتب output/runs/<التاريخ>_jobs/found_chrome.json و coverage_chrome.json، ثم commit + push. لا تقدّم على أي وظيفة الآن.
-5. شغّل jobs_tool.py dedup ثم الكتابة والمراجعة والتصدير إلى صفحة "الوظائف المتاحة" كما في المهارة.
+المستودع apptawfeer-blip/apply-to-available-opportunity- على الفرع claude/nice-hypatia-mjjvo6 (في C:\Users\YUSRY\Documents\amer-new-targets). ابدأ بـ git pull.
+1. اقرأ مهارة chrome-browser. افتح في Chrome المواقع التي سجّلت فيها الدخول (output/jobs/login_checklist.xlsx): LinkedIn, Indeed, GulfTalent, Naukrigulf, Akhtaboot, TES, GEMS Careers, Qatar Foundation, Facebook (مجموعات الوظائف), Instagram, X.
+2. ابحث بكل الكلمات في config/job_keywords.json مع قطر/الإمارات/السعودية/الكويت/عُمان/البحرين/الأردن. إعلانات آخر 14 يوماً فقط. لا تخترع شيئاً؛ لكل وظيفة رابطها.
+3. إن طلب موقع كلمة مرور أو CAPTCHA: توقف واطلب مني، ثم تابع.
+4. اكتب النتائج في output/jobs/chrome_inbox/<YYYY-MM-DD>.json (تاريخ اليوم) كقائمة JSON، كل عنصر:
+   {title, org, country, city, url, source_site, apply_method (email|website|linkedin|app|whatsapp), apply_email, contact, deadline, posted, requirements:[], documents:[], description, fit}
+5. git add output/jobs/chrome_inbox && git commit -m "chrome search <date>" && git push.
+لا تقدّم على أي وظيفة ولا تغيّر إعدادات الحسابات. جولة 11:00 في السحابة تدمجها وتحذف المكرر وتكتب الرسائل وتضعها في صفحة "الوظائف المتاحة".

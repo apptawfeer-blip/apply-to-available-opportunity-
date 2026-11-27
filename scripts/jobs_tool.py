@@ -100,6 +100,15 @@ def all_keywords():
 
 def dedup(a):
     found = []
+    # Chrome search on the user's computer (logged-in sites) drops its results in output/jobs/chrome_inbox/<YYYY-MM-DD>.json
+    # before 11:00; files not yet merged are copied into this run as found_chrome_<date>.json, then moved to chrome_inbox/done/
+    inbox = os.path.join(JOBS, "chrome_inbox")
+    for f in sorted(glob.glob(os.path.join(inbox, "*.json"))):
+        dst = os.path.join(a.run, "found_chrome_" + os.path.basename(f))
+        if not os.path.exists(dst):
+            jd(jl(f, []), dst)
+        if not a.dry_run:
+            os.makedirs(os.path.join(inbox, "done"), exist_ok=True); os.replace(f, os.path.join(inbox, "done", os.path.basename(f)))
     for f in sorted(glob.glob(os.path.join(a.run, "found_*.json"))):
         for j in jl(f, []) or []:
             if isinstance(j, dict) and j.get("title") and (j.get("url") or j.get("apply_email")):
