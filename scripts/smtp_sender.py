@@ -37,7 +37,7 @@ def now():
 
 
 def jload(p):
-    return json.load(open(p, encoding="utf-8"))
+    return json.load(open(p, encoding="utf-8-sig"))  # utf-8-sig: PowerShell 5 writes a BOM
 
 
 def jdump(obj, p):

@@ -10,7 +10,7 @@ py -3 --version || (echo Python is missing. Installing it... & winget install -e
 py -3 -m pip install --quiet --upgrade tzdata
 echo [3/5] Saving your Gmail app password on THIS computer only (file %USERPROFILE%\.amer_smtp.json, never uploaded)...
 if exist "%USERPROFILE%\.amer_smtp.json" (echo Already saved. Delete that file to change it.) else (
-  powershell -NoProfile -ExecutionPolicy Bypass -Command "$p = Read-Host 'Paste the 16-letter Gmail app password for alsaydhamr77@gmail.com' -AsSecureString; $t=[Runtime.InteropServices.Marshal]::PtrToStringAuto([Runtime.InteropServices.Marshal]::SecureStringToBSTR($p)); @{user='alsaydhamr77@gmail.com'; password=($t -replace ' ','')} | ConvertTo-Json | Set-Content -Encoding UTF8 \"$env:USERPROFILE\.amer_smtp.json\"; Write-Host 'Saved.'"
+  powershell -NoProfile -ExecutionPolicy Bypass -Command "$p = Read-Host 'Paste the 16-letter Gmail app password for alsaydhamr77@gmail.com' -AsSecureString; $t=[Runtime.InteropServices.Marshal]::PtrToStringAuto([Runtime.InteropServices.Marshal]::SecureStringToBSTR($p)); @{user='alsaydhamr77@gmail.com'; password=($t -replace ' ','')} | ConvertTo-Json | Out-File -Encoding ascii \"$env:USERPROFILE\.amer_smtp.json\"; Write-Host 'Saved.'"
 )
 echo [4/5] Testing Gmail SMTP and IMAP (sends one test email to yourself)...
 py -3 scripts\smtp_sender.py test --to alsaydhamr77@gmail.com
