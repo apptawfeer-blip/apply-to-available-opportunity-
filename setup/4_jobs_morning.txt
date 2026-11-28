@@ -1,9 +1,10 @@
 الاسم: البحث اليومي عن الوظائف
-التوقيت: CRON_TZ=Asia/Amman 0 11 * * *   (داخل نفس الجلسة لأنها تحمل ArtifactData)
+التوقيت: CRON_TZ=Asia/Amman 0 11 * * *   (جلسة العامل: trig_01MqNFCETnbFHjgFSC6RmJxr)
 
 نفّذ "وظائف بحث" كاملاً حسب .claude/skills/wazaif/SKILL.md لمستودع apptawfeer-blip/apply-to-available-opportunity- على الفرع claude/nice-hypatia-mjjvo6:
 0. git pull، pipeline.py quota/ramp، نسخة من المكتب https://claude.ai/artifact/8q7sXPJcpDeX8LRpePF4pE (queue, careers, config) في output/runs/_sync/desk، ثم jobs_tool.py sites --run output/runs/<stamp>_jobs.
 1. أربعة وكلاء بحث بالتوازي (3 لمواقع التوظيف + 1 لفيسبوك/X/إنستغرام/تيك توك)، كلهم بكل الكلمات في config/job_keywords.json، يكتبون found_N.json و coverage_N.json ويسلّمون للوكيل الرئيسي.
+1ب. نتائج Chrome من output/jobs/chrome_inbox/<اليوم>.json تُضم إن وُجدت. إن لم توجد أو فشل بحث Chrome: لا تتوقف، أكمل كل الخطوات، واذكر ذلك للمستخدم بسطر في الملخص.
 2. الوكيل الرئيسي وحده: jobs_tool.py dedup (بلا تكرار، وتغطية كاملة للكلمات) + فلترة الملاءمة.
 3. وكيل كاتب: رسالة لكل وظيفة (إيميل للتقديم بالإيميل، نص طلب للموقع/LinkedIn/تطبيق) حسب CLAUDE.md وأسلوب عامر في taqdeem/SKILL.md + humanizer، مع الوثائق المطلوبة المتوفرة.
 4. مراجع مستقل ← PASS فقط.

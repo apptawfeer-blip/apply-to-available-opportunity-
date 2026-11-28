@@ -167,6 +167,7 @@ I'd like to apply for a <role> position with you. My CV is attached. Thank you.
   - **بعد الانتهاء من كل المكاتب** يُعاد إرسال السيرتين لكل مكتب **كل 6 أشهر** للتذكير (`offices.resend_after_days: 182`، والسجل في `output/jobs/offices_log.json`).
   - لا رسوم توظيف، ولا جواز أو شهادات أصلية قبل عقد.
 - **بحث Chrome التلقائي (بطلب المستخدم 28/11):** يومياً 10:05 على جهاز المستخدم (مهمة Windows "Amer Chrome Job Search" ← `scripts/run_chrome_jobs.ps1`، النص `setup/6_chrome_jobs_auto.txt`). يبحث بحساباته في LinkedIn وIndeed وGulfTalent وNaukrigulf وفيسبوك وباقي المواقع، قراءة فقط، ويتخطى ما يطلب دخولاً. النتائج في `output/jobs/chrome_inbox/<اليوم>.json` (+ `status/<اليوم>.json`) ويضمها `dedup` في بحث 11:00.
+  - **إن لم ينجح بحث Chrome (بطلب المستخدم 28/11):** لا ملف لليوم في `output/jobs/chrome_inbox/` أو حالته فشل ← لا تتوقف ولا تنتظر: أكمل البحث اليومي كاملاً بما يتوفر، واذكر ذلك للمستخدم بسطر واحد في الملخص (مع السبب إن عُرف من `status/<اليوم>.json`).
 - **الجواز والهوية والصورة لا تُرفق أبداً تلقائياً.**
 - **الردود:** وكيل الردود يكتب لكل رد `suggestion` (ماذا تفعل) يظهر تحت الرد في تبويب الردود، ويخبر المستخدم فوراً، ولا يرد نيابة عنه.
 
