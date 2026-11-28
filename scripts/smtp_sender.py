@@ -221,7 +221,8 @@ def inbox(a):
     if not a.no_git: git("pull", "--rebase", "--autostash", check=False)
     u, p = creds()
     sent_to = {jload(f)["to"].lower() for f in glob.glob(os.path.join(SENT, "*.json"))}
-    domains = {t.split("@")[-1] for t in sent_to}
+    FREE = {"gmail.com", "googlemail.com", "yahoo.com", "hotmail.com", "outlook.com", "live.com", "icloud.com", "aol.com", "msn.com", "yahoo.co.uk"}
+    domains = {t.split("@")[-1] for t in sent_to} - FREE   # never match replies by a free-mail domain
     im = imaplib.IMAP4_SSL(os.environ.get("IMAP_HOST", "imap.gmail.com")); im.login(u, p); im.select("INBOX", readonly=True)
     since = (datetime.date.today() - datetime.timedelta(days=a.days)).strftime("%d-%b-%Y")
     _, data = im.uid("search", None, "SINCE", since); n = 0
@@ -232,7 +233,7 @@ def inbox(a):
         msg = BytesParser(policy=policy.default).parsebytes(raw[0][1])
         frm = email.utils.parseaddr(str(msg.get("From", "")))[1].lower(); subj = str(msg.get("Subject", ""))
         bounce = bool(re.match(r"(mailer-daemon|postmaster)@", frm)) or re.search(r"undeliver|delivery status|failure notice", subj, re.I)
-        if not bounce and frm not in sent_to and frm.split("@")[-1] not in domains:
+        if frm == u.lower() or (not bounce and frm not in sent_to and frm.split("@")[-1] not in domains):
             continue
         jdump({"uid": uid.decode(), "kind": "bounce" if bounce else "reply", "from": frm, "date": str(msg.get("Date", "")),
                "subject": subj, "message_id": str(msg.get("Message-ID", "")), "in_reply_to": str(msg.get("In-Reply-To", "")),
