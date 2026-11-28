@@ -1,5 +1,5 @@
 الاسم: الإرسال التلقائي من مكتب الإرسال
-التوقيت: CRON_TZ=Asia/Amman 58 * * * *   (جلسة جديدة كل مرة: trig_01MGdvDLsGGWKvhTT277TYFc)
+التوقيت: CRON_TZ=Asia/Amman 58 * * * *   (جلسة العامل: trig_01PQZ254hpfeKRvzTia77wuE)
 
 جولة الإرسال التلقائي (كل ساعة). اتبع قسمي "الإرسال التلقائي" و"متابعة الردود" في .claude/skills/taqdeem/SKILL.md بالترتيب:
 1. git pull للفرع claude/nice-hypatia-mjjvo6.
