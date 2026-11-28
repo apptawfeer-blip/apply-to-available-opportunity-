@@ -1,0 +1,32 @@
+[
+ {
+  "org": "Edvectus",
+  "country": "UAE",
+  "importance": "عالية",
+  "rank": 1,
+  "to": "leadership@edvectus.com",
+  "trust": "مؤكد (مصدر رسمي/موقع المكتب)",
+  "type": "وكالة مفضلة لدى الوزارة – حكومي ودولي",
+  "website": "edvectus.com",
+  "city": "",
+  "notes": "IELTS 6 أكاديمي/6.5 عام؛ تفضّل جنسيات غربية",
+  "method": "تسجيل أونلاين أو إيميل (سيرة + صورة + نموذج)",
+  "reminder": false,
+  "id": 1
+ },
+ {
+  "org": "جامعة فهد بن سلطان",
+  "country": "Saudi",
+  "importance": "منخفضة جداً",
+  "rank": 9,
+  "to": "hr@fbsu.edu.sa",
+  "trust": "مؤكد (مصدر رسمي/موقع المكتب)",
+  "type": "أكاديمي",
+  "website": "",
+  "city": "",
+  "notes": "الإعلان يشترط أن يكون المتقدم سعودياً",
+  "method": "إيميل",
+  "reminder": false,
+  "id": 2
+ }
+]

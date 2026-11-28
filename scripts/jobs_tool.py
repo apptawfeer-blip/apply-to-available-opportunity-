@@ -278,7 +278,7 @@ INTL_OFFICE = re.compile(r"seekteachers|edvectus|teach\s*away|international scho
 def _office_kind(o):
     """(intl, school): international agencies/schools get English; a school listed among the offices gets the NoPhD CV."""
     txt = " ".join(str(o.get(k) or "") for k in ("org", "website", "type"))
-    school = any(w in str(o.get("type") or "") for w in ("مدرسة", "جامعة", "كلية")) or re.search(r"\bschool|universit|college", txt, re.I) is not None
+    school = any(w in str(o.get(k) or "") for k in ("type", "org") for w in ("مدرسة", "مدارس", "جامعة", "كلية", "أكاديمية")) or re.search(r"\.edu\b|\.sch\b", str(o.get("to") or "")) is not None or re.search(r"\bschool|universit|college", txt, re.I) is not None
     return o["country"] == "International" or bool(INTL_OFFICE.search(txt)), school
 
 
