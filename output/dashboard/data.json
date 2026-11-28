@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-28 18:36",
+ "generated": "2026-11-28 20:37",
  "quota": {
   "email": {
    "allowed": 30,
    "week": 1,
-   "used": 3
+   "used": 8
   },
   "whatsapp": {
    "allowed": 10,
@@ -13,20 +13,20 @@
   }
  },
  "today": {
-  "email_drafted": 3,
-  "email_sent": 3,
+  "email_drafted": 9,
+  "email_sent": 9,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 3,
+  "email_sent": 9,
   "whatsapp_sent": 0
  },
  "totals": {
   "drafted": 0,
   "queued": 0,
-  "sent": 3,
-  "replied": 0,
+  "sent": 8,
+  "replied": 1,
   "bounced": 0
  },
  "remaining": {
@@ -73,8 +73,8 @@
  "daily": [
   {
    "date": "2026-11-28",
-   "email_prepared": 3,
-   "email_sent": 3,
+   "email_prepared": 9,
+   "email_sent": 9,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
@@ -82,7 +82,28 @@
  "pending": {
   "drafts_waiting_send": 0,
   "whatsapp_ready": 0,
-  "replies": []
+  "replies": [
+   {
+    "date": "2026-11-28",
+    "run": "2026-11-27-2032-jobs",
+    "channel": "email",
+    "status": "replied",
+    "country": "Qatar",
+    "row": null,
+    "name": "SeekTeachers (قطر)",
+    "email": "zayd@seekteachers.com",
+    "phone": "",
+    "subject": "CV – Special Education Specialist | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "Full",
+    "type": "مكتب توظيف",
+    "send_day": 0,
+    "sent_date": "2026-11-28",
+    "reply_date": "Sat, 28 No",
+    "reply_subject": "Left SeekTeachers Re: CV – Special Education Specialist | Amer AlSaaideh"
+   }
+  ]
  },
  "alerts": [],
  "open_issues": []

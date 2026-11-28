@@ -260,6 +260,7 @@ def wa_queue(a):
 
 # ---------------- mark ----------------
 def set_col14(country, row, value):
+    if not row: return  # office and job messages have no row in the country files
     p = targets_tool.path(country); wb = load_workbook(p); ws = wb["الجهات"]; ws.cell(row, 14).value = value; wb.save(p)
 
 
@@ -975,7 +976,7 @@ def replies_export(a):
                "subject": r.get("subject", ""), "text": str(r.get("text", ""))[:4000], "queue_id": d["_id"], "name": d.get("name"),
                "country": d.get("country"), "sent_at": d.get("sent_at", ""),
                "gmail_url": f"https://mail.google.com/mail/u/0/#all/{r.get('thread_id')}", "read": False}
-        did = "r-" + str(r.get("message_id") or r.get("thread_id"))
+        did = "r-" + re.sub(r"[^A-Za-z0-9_.~:@+-]", "", str(r.get("message_id") or r.get("thread_id")))[:120]
         fp = os.path.join(out_dir, did + ".json"); json.dump(doc, open(fp, "w", encoding="utf-8"), ensure_ascii=False)
         idx.append({"doc_id": did, "file_path": fp, "queue_id": d["_id"]}); matched.append({"from": d.get("to"), "date": doc["date"], "subject": doc["subject"]})
     json.dump(idx, open(os.path.join(out_dir, "_index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
