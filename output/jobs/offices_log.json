@@ -1,0 +1,19 @@
+{
+ "marketing@gulfskilled.com": {
+  "org": "Gulf Jordanian Skilled",
+  "count": 1,
+  "sent": [
+   "2026-11-28"
+  ],
+  "last_sent": "2026-11-28"
+ },
+ "info@alwabel.net": {
+  "org": "AL-WABEL",
+  "count": 1,
+  "sent": [
+   "2026-11-28"
+  ],
+  "last_sent": "2026-11-28",
+  "bounced": true
+ }
+}
