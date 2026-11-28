@@ -41,6 +41,7 @@ description: روتين "الوظائف المتاحة" اليومي لعامر 
 - `python3 scripts/pipeline.py quota --channel email` و`ramp --no-update`.
 - نسخة من المكتب: `ArtifactData list` لكل من `queue` و`careers` و`config` (limit 1000) بـ `out_dir=output/runs/_sync/desk` بعد حذف المجلد القديم.
 - `python3 scripts/jobs_tool.py sites --run $RUN` ← `sites_1.json` و`sites_2.json` و`sites_3.json` (مواقع التوظيف) و`sites_4.json` (التواصل الاجتماعي)، وكلها تحمل الكلمات المفتاحية.
+- **نتائج بحث Chrome التلقائي (10:05 على جهاز المستخدم):** إن وُجد `output/jobs/chrome_inbox/<اليوم>/found_chrome.json` فانسخه مع `coverage_chrome.json` إلى `$RUN`، فيدخل `dedup` مع نتائج الوكلاء. واقرأ `login_needed.json` و`summary.md` من نفس المجلد وأخبر المستخدم بسطر بالمواقع التي تخطاها. إن لم يوجد المجلد فتابع بلا Chrome واذكر ذلك في سطر.
 
 ### 1) أربعة وكلاء بحث بالتوازي (Agent tool، رسالة واحدة بأربع استدعاءات)
 أعطِ كل وكيل:
@@ -160,6 +161,11 @@ description: روتين "الوظائف المتاحة" اليومي لعامر 
   - تغيير إعدادات حساب المستخدم.
   - حفظ أي كلمة مرور.
 - النص الجاهز للتشغيل: `setup/5_jobs_logged_in.txt`.
+- **التشغيل التلقائي اليومي (بطلب المستخدم 28/11):** مهمة Windows "Amer Chrome Job Search" يومياً 10:05 بتوقيت الأردن ← `scripts/run_chrome_jobs.ps1` ← `claude -p --chrome` بالنص `setup/6_chrome_jobs_auto.txt`.
+  - يفتح Chrome على Profile 18 (alsaydhamr77@gmail.com، فيه إضافة Claude). يقرأ فقط، ولا يقدّم ولا يراسل.
+  - أي موقع يطلب دخولاً أو CAPTCHA يُتخطّى ويُسجَّل في `login_needed.json` (بقرار المستخدم: تجاهل ما لا يصل إليه).
+  - يكتب في `output/jobs/chrome_inbox/<اليوم>/` ويرفعه، والبحث السحابي 11:00 يضمّه في الخطوة 0.
+  - السجلات على الجهاز: `%LOCALAPPDATA%\amer-chrome-jobs\logs`.
 
 ## "تقديم ويب": التقديم معاً عبر Chrome
 - **المتطلبات:** جلسة Claude على جهاز المستخدم مع Claude in Chrome (اقرأ مهارة `anthropic-skills:chrome-browser` أولاً)، أو جهاز مربوط بهذه الجلسة.

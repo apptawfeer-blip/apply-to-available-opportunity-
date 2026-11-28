@@ -1,0 +1,22 @@
+الاسم: بحث Chrome التلقائي (يعمل وحده يومياً 10:05 بتوقيت الأردن على جهاز المستخدم، قبل البحث السحابي 11:00)
+التشغيل: Windows Task Scheduler ← scripts/run_chrome_jobs.ps1 ← claude -p --chrome بهذا النص.
+
+أنت تعمل وحدك بلا مستخدم أمامك. لا تسأل أحداً، ولا تنتظر رداً.
+
+1. اقرأ CLAUDE.md، ثم قسم "وظائف بحث بالحساب" في .claude/skills/wazaif/SKILL.md، ثم مهارة anthropic-skills:chrome-browser. حمّل أدوات mcp__claude-in-chrome__* بطلب ToolSearch واحد.
+2. المجلد: output/jobs/chrome_inbox/<اليوم YYYY-MM-DD>/ (أنشئه).
+3. ابدأ بـ tabs_context_mcp، ثم افتح كل موقع في تبويب جديد، وأغلق تبويباتك في النهاية. لا تلمس تبويبات المستخدم.
+4. المواقع بالترتيب (الأهم: ما لا يصل إليه البحث السحابي):
+   LinkedIn Jobs، Indeed، GulfTalent، Naukrigulf، مجموعات وظائف فيسبوك التي الحساب عضو فيها، ثم Bayt وAkhtaboot وTES وTeach Away وSeek Teachers وTaaleem وGEMS وSEK Qatar.
+5. لكل موقع: ابحث بالمسميات في config/job_keywords.json (titles_en وtitles_ar وready_searches) مع الدول السبع، إعلانات آخر 14 يوماً فقط. اجمع الكلمات في بحث واحد حين يسمح الموقع (مثل "SEN Teacher" Qatar). افتح الإعلان المناسب لتقرأ التفاصيل.
+6. أي موقع يطلب تسجيل دخول أو CAPTCHA أو إذناً، أو لا يستجيب بعد محاولتين ← تخطَّه فوراً وسجّله في login_needed.json مع السبب. لا تكتب أي كلمة مرور، ولا تنشئ حساباً، ولا تغيّر إعدادات.
+7. ممنوع منعاً باتاً: التقديم على أي وظيفة، الضغط على Apply/Easy Apply/Submit/Send، مراسلة أحد، أي إعجاب أو تعليق أو متابعة. قراءة فقط.
+8. ممنوع اختراع وظيفة أو إيميل. كل وظيفة لها رابط الإعلان نفسه. لا تدرج وظيفة تشترط جنسية أو رخصة لا يملكها عامر (ضعها في rejected.json مع السبب).
+9. المخرجات في مجلد اليوم:
+   - found_chrome.json: قائمة، كل عنصر {title, org, country (Qatar|UAE|Saudi|Kuwait|Oman|Bahrain|Jordan), city, url, source_site, apply_method (email|website|linkedin|app|whatsapp), apply_email, contact, deadline (YYYY-MM-DD), posted, requirements:[...], documents:[...], description (≤400 حرف), fit}
+   - coverage_chrome.json: كل كلمة مفتاحية بحثت بها فعلاً، حرفياً كما في الملف.
+   - login_needed.json و rejected.json.
+   - summary.md: سطر لكل موقع (كم وجدت / تخطيت ولماذا).
+   اكتب found_chrome.json تدريجياً بعد كل موقع حتى لا يضيع شيء إن انقطع التشغيل.
+10. الوقت: توقف عن البحث بعد 45 دقيقة واكتب ما وجدت.
+11. في النهاية: git pull --rebase ثم git add output/jobs/chrome_inbox ثم git commit -m "Chrome job search <اليوم>" ثم git push -u origin claude/nice-hypatia-mjjvo6. لا تُضف أي ملف خارج output/jobs/chrome_inbox.
