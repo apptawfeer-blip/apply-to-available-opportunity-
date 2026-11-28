@@ -16,6 +16,7 @@ echo [4/5] Testing Gmail SMTP and IMAP (sends one test email to yourself)...
 py -3 scripts\smtp_sender.py test --to alsaydhamr77@gmail.com
 echo [5/5] Scheduling the hourly send at minute 10 of every hour...
 schtasks /Create /F /TN "Amer SMTP Send" /TR "\"%USERPROFILE%\Documents\amer-new-targets\setup\windows\smtp_hourly.bat\"" /SC HOURLY /ST 00:10
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$t=Get-ScheduledTask -TaskName 'Amer SMTP Send'; $t.Settings.WakeToRun=$true; $t.Settings.StartWhenAvailable=$true; $t.Settings.DisallowStartIfOnBatteries=$false; Set-ScheduledTask -InputObject $t | Out-Null"
 echo.
 echo Done. Check your inbox for the test email. Log: %USERPROFILE%\Documents\amer_smtp.log
 pause
