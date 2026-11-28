@@ -151,7 +151,7 @@ I'd like to apply for a <role> position with you. My CV is attached. Thank you.
 
 - **الواجهة الوحيدة:** https://claude.ai/artifact/8q7sXPJcpDeX8LRpePF4pE ("الوظائف المتاحة")، وفيها التبويبات: المتابعة | للمراجعة | الوظائف الشاغرة | الردود | صفحات التوظيف | كل الرسائل.
   - تبويب المتابعة يقرأ `dash/*` من قاعدة الصفحة (`jobs_tool.py dash-export`)، وهو اللوحة الوحيدة (حُذفت اللوحة المنفصلة 28/11).
-- **بحث يومي الساعة 11:00 بتوقيت الأردن** (`setup/4_jobs_morning.txt`، المهمة `trig_01L1kjR8c2L7ax183xUKQnqr`، التفاصيل في `.claude/skills/wazaif/SKILL.md`):
+- **بحث يومي الساعة 11:00 بتوقيت الأردن** (`setup/4_jobs_morning.txt`، المهمة `trig_01JsikcpKxHJCGnQe8GNUzJd`، التفاصيل في `.claude/skills/wazaif/SKILL.md`):
   - 4 وكلاء بحث بالتوازي: 3 لمواقع التوظيف (`output/jobs/job_sites.xlsx`) و1 لفيسبوك وX وإنستغرام وتيك توك.
   - كل الوكلاء يستخدمون **كل** الكلمات في `config/job_keywords.json`، إضافة إلى طرقهم الخاصة.
   - **الوكيل الرئيسي وحده** يحذف المكرر (`jobs_tool.py dedup`)، بالمقارنة مع `output/jobs/jobs_seen.json` والدفتر والمكتب.
