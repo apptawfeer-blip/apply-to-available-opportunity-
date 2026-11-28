@@ -340,6 +340,42 @@ def office_export(a):
     _write_export(rows, "offices")
 
 
+EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+
+
+def find_emails(a):
+    """candidate replacement addresses for a bounced message: public pages of the org (website + contact pages), same org only"""
+    import urllib.request
+    seen, out = set(), []
+    base = a.website if a.website.startswith("http") else "https://" + a.website
+    for path in ["", "/contact", "/contact-us", "/contactus", "/en/contact", "/careers", "/about"]:
+        url = base.rstrip("/") + path
+        try:
+            html = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=15).read().decode("utf-8", "replace")
+        except Exception:
+            continue
+        for e in EMAIL_RE.findall(html):
+            e = e.lower().strip(".")
+            if e in seen or e == a.bounced.lower() or e.endswith((".png", ".jpg", ".gif", ".webp")): continue
+            seen.add(e); out.append({"email": e, "source": url})
+    print(json.dumps(out, ensure_ascii=False, indent=1))
+
+
+def resend(a):
+    """bounced queue doc -> new 'ready' doc to another address of the same org (user must approve it again)"""
+    d = jl(a.doc); d = d.get("data", d)
+    old_to = d.get("to", "")
+    led = {str(e.get("email", "")).strip().lower() for e in P.load_ledger()}
+    if a.to.lower() in led or a.to.lower() == old_to.lower():
+        sys.exit(f"{a.to} already contacted or same as bounced address")
+    nd = {k: v for k, v in d.items() if k not in ("status", "sent_at", "approved_at", "smtp_queued_at", "error", "message_id", "edited")}
+    nd.update(to=a.to, status="ready", priority=True, sent_at="", edited=False, resend_of=os.path.basename(a.doc)[:-5],
+              warn=f"بديل عن الإيميل المرتد {old_to}. المصدر: {a.source}. راجعها واعتمدها من جديد.")
+    out = os.path.join(EXP, f"queue__{os.path.basename(a.doc)[:-5]}-r{a.n}.json")
+    jd(nd, out); jd([{"collection": "queue", "doc_id": os.path.basename(out)[7:-5], "file_path": out}], os.path.join(EXP, "_index.json"))
+    print(json.dumps({"new_doc": os.path.basename(out)[7:-5], "to": a.to, "file": out}, ensure_ascii=False))
+
+
 def mark_offices(a):
     log = jl(OFFLOG, {}); n = 0
     for x in desk_docs(a.desk, "queue"):
@@ -365,10 +401,12 @@ def main():
     x = sp.add_parser("offices"); x.add_argument("--run", required=True); x.add_argument("--count", type=int, required=True); x.add_argument("--desk")
     x = sp.add_parser("office-export"); x.add_argument("--run", required=True); x.add_argument("--desk")
     x = sp.add_parser("mark-offices"); x.add_argument("--desk", required=True)
+    x = sp.add_parser("find-emails"); x.add_argument("--website", required=True); x.add_argument("--bounced", required=True)
+    x = sp.add_parser("resend"); x.add_argument("--doc", required=True, help="desk dump json of the bounced queue doc"); x.add_argument("--to", required=True); x.add_argument("--source", required=True); x.add_argument("--n", default="1")
     sp.add_parser("dash-export")
     a = ap.parse_args()
     {"sites": sites, "dedup": dedup, "export": export, "offices": offices, "office-export": office_export,
-     "mark-offices": mark_offices, "dash-export": dash_export}[a.cmd](a)
+     "mark-offices": mark_offices, "dash-export": dash_export, "find-emails": find_emails, "resend": resend}[a.cmd](a)
 
 
 if __name__ == "__main__":
