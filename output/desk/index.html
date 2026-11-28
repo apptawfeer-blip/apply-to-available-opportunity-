@@ -196,7 +196,7 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
       <div><span class="fl">ينتهي الطابور تقريباً</span><b id="fEnd">—</b><span class="muted" id="fEndN"></span></div>
       <div><span class="fl">تعذّر إرسالها / ارتدّت</span><b id="fFail">0</b><span class="muted">تظهر بالأحمر في القائمة</span></div>
     </div>
-    <p class="muted">المواعيد بتوقيت الأردن. الجولات عند الدقيقة 58 من كل ساعة، وقد تتأخر دقائق قليلة. الرسالة الثانية في الجولة تخرج بعد 2–5 دقائق من الأولى.</p>
+    <p class="muted">المواعيد بتوقيت الأردن. أسلّم الرسائل المعتمدة عند الدقيقة 58، وجهازك يرسلها عند الدقيقة 10 من الساعة التالية (يجب أن يكون شغّالاً أو نائماً). الرسالة الثانية في الجولة تخرج بعد 2–5 دقائق من الأولى.</p>
     <div class="actions"><button class="btn b-ghost" id="pauseBtn" type="button">إيقاف مؤقت</button></div>
   </section>
 
@@ -352,6 +352,7 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
       tr.insertCell().append(s);
       const when = tr.insertCell(); when.className = "when";
       if (r.status === "sent" && r.sent_at) when.textContent = "أُرسلت " + fmtStamp(r.sent_at);
+      else if (r.status === "approved" && r.smtp_queued_at) when.textContent = "سُلّمت لجهازك، تُرسل عند الدقيقة 10";
       else if (r.status === "approved") when.textContent = S.paused ? "متوقف مؤقتاً" : (sched[r.id] ? "متوقع: " + sched[r.id] : "—");
       else if (r.status === "saved" && r.saved_at) when.textContent = "حُفظت " + fmtStamp(r.saved_at);
       else if (r.status === "ready") when.textContent = "بعد موافقتك";
@@ -375,26 +376,28 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
   function amman(ms) { const p = {}; AFMT.formatToParts(new Date(ms)).forEach((x) => { p[x.type] = x.value; }); return { day: `${p.year}-${p.month}-${p.day}`, h: +p.hour % 24, mi: +p.minute, hm: `${p.hour}:${p.minute}`, wd: WD[p.weekday] || p.weekday, dm: `${+p.day}/${+p.month}` }; }
   function dayLabel(a) { const t = amman(Date.now()), tm = amman(Date.now() + 864e5); return a.day === t.day ? "اليوم" : a.day === tm.day ? "غداً" : `${a.wd} ${a.dm}`; }
   function fmtStamp(s) { const d = String(s).replace(" ", "T"); const t = amman(Date.now()); const day = d.slice(0, 10), hm = d.slice(11, 16); const lbl = day === t.day ? "اليوم" : day === amman(Date.now() - 864e5).day ? "أمس" : `${+day.slice(8, 10)}/${+day.slice(5, 7)}`; return `${lbl} ${hm}`; }
+  const SEND_DELAY = 12 * 60000;   // cloud hands over at :58, the computer sends at :10
   function schedule() {
     const out = {}; S.endAt = null; S.nextRun = null; const now = Date.now(), a0 = amman(now);
     let run = now + (((58 - a0.mi) + 60) % 60 || 60) * 60000; if (a0.mi < 58) run = now + (58 - a0.mi) * 60000;
     S.nextRun = run;
-    const q = approved().slice().sort((x, y) => (y.priority ? 1 : 0) - (x.priority ? 1 : 0) || String(x.approved_at || "").localeCompare(String(y.approved_at || "")) || x.n - y.n);
+    const q = approved().filter((r) => !r.smtp_queued_at).slice().sort((x, y) => (y.priority ? 1 : 0) - (x.priority ? 1 : 0) || String(x.approved_at || "").localeCompare(String(y.approved_at || "")) || x.n - y.n);
     if (S.cfg.paused || !q.length) return out;
-    const sentBy = {}; S.rows.forEach((r) => { if (r.status === "sent" && r.sent_at) { const d = String(r.sent_at).slice(0, 10); sentBy[d] = (sentBy[d] || 0) + 1; } });
+    const sentBy = {}; S.rows.forEach((r) => { const t = r.status === "sent" ? r.sent_at : (r.status === "approved" ? r.smtp_queued_at : ""); if (t) { const d = String(t).slice(0, 10); sentBy[d] = (sentBy[d] || 0) + 1; } });
     let i = 0, guard = 0;
     while (i < q.length && guard++ < 24 * 60) {
       const a = amman(run), max = +S.cfg.daily_max || 30, rem = Math.max(0, max - (sentBy[a.day] || 0)), runsLeft = Math.max(1, 24 - a.h);
       const k = rem ? Math.min(max > 48 ? 3 : 2, q.length - i, rem, Math.floor(rem / runsLeft + 0.5 - 1e-9)) : 0;
-      for (let j = 0; j < k; j++) { const at = run + j * 3.5 * 60000, b = amman(at); out[q[i].id] = `${dayLabel(b)} ${j ? "حوالي " : ""}${b.hm}`; S.endAt = at; i++; }
+      for (let j = 0; j < k; j++) { const at = run + SEND_DELAY + j * 3.5 * 60000, b = amman(at); out[q[i].id] = `${dayLabel(b)} ${j ? "حوالي " : ""}${b.hm}`; S.endAt = at; i++; }
       sentBy[a.day] = (sentBy[a.day] || 0) + k; run += 3600000;
     }
     return out;
   }
   function renderFacts() {
     const paused = !!S.cfg.paused, nr = S.nextRun ? amman(S.nextRun) : null;
-    $("fNext").textContent = paused ? "متوقف" : nr ? `${dayLabel(nr)} ${nr.hm}` : "—";
-    const mins = S.nextRun ? Math.max(0, Math.round((S.nextRun - Date.now()) / 60000)) : 0;
+    const ns = S.nextRun ? amman(S.nextRun + SEND_DELAY) : null;
+    $("fNext").textContent = paused ? "متوقف" : ns ? `${dayLabel(ns)} ${ns.hm}` : "—";
+    const mins = S.nextRun ? Math.max(0, Math.round((S.nextRun + SEND_DELAY - Date.now()) / 60000)) : 0;
     $("fNextIn").textContent = paused ? "اضغط استئناف الإرسال" : approved().length ? `بعد ${mins} دقيقة` : "لا شيء في الطابور";
     const sent = S.rows.filter((r) => r.status === "sent" && r.sent_at).sort((x, y) => String(y.sent_at).localeCompare(String(x.sent_at)));
     $("fLast").textContent = sent[0] ? fmtStamp(sent[0].sent_at) : "لم يُرسل شيء بعد"; $("fLastName").textContent = sent[0] ? sent[0].name : "";
