@@ -491,6 +491,8 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
   function link(url, text) { if (!/^https?:\/\//.test(url || "")) return null; const a = el("a", null, text); a.href = url; a.target = "_blank"; a.rel = "noopener"; return a; }
   function renderJobs(jobs, db) {
     const list = $("jobsList");
+    // hidden by the user: applied directly elsewhere, or not interested
+    const hidden = jobs.filter((c) => c.excluded); jobs = jobs.filter((c) => !c.excluded);
     const emailJobs = S.rows.filter((r) => r.job && r.status !== "sent" && r.status !== "skipped");
     const open = jobs.filter((c) => !c.applied).length;
     $("jobsCount").textContent = open + " لم تقدّم بعد"; $("tbJobs").textContent = open + emailJobs.length;
@@ -499,6 +501,19 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
     if (emailJobs.length) {
       const n = el("div", "note n-warn", `${emailJobs.length} وظيفة تقديمها بالإيميل: رسائلها جاهزة في تبويب "للمراجعة" وعليها "أولوية"، مع الوثائق المطلوبة مرفقة.`);
       const b = el("button", "mini", "افتح للمراجعة"); b.type = "button"; b.addEventListener("click", () => showTab("review")); n.append(" ", b); list.append(n);
+    }
+    if (hidden.length) {
+      const hb = el("div", "meta"); const t = el("span", "muted", `${hidden.length} وظيفة مخفية (قدّمت عليها بنفسك أو استبعدتها)`);
+      const tg = el("button", "mini", S.showHidden ? "أخفِ المخفية" : "أظهرها"); tg.type = "button";
+      tg.addEventListener("click", () => { S.showHidden = !S.showHidden; renderJobs(S.careers_all.filter((c) => c.priority), db); });
+      hb.append(t, tg); list.append(hb);
+      if (S.showHidden) hidden.forEach((c) => {
+        const box = el("div", "jcard done"); const h = el("div", "jh");
+        h.append(el("div", "jt", (c.title || "وظيفة") + " · " + (c.name || "")), el("span", "st st-saved", c.applied_by === "user_direct" ? "قدّمت عليها بنفسك" : "مستبعدة"));
+        const back = el("button", "mini", "أرجعها للقائمة"); back.type = "button";
+        back.addEventListener("click", () => db.doc("careers/" + c.id).update({ excluded: false, excluded_at: "" }).catch(() => banner("لم أستطع الحفظ. أعد تحميل الصفحة.", "n-bad")));
+        box.append(h, back); list.append(box);
+      });
     }
     if (!jobs.length && !emailJobs.length) { list.append(el("p", "muted", "لا وظائف شاغرة بعد. البحث اليومي يعمل الساعة 11:00 صباحاً بتوقيت الأردن، وما يجده يظهر هنا.")); return; }
     jobs.slice().sort((a, b) => (a.applied ? 1 : 0) - (b.applied ? 1 : 0) || String(a.deadline || "9").localeCompare(String(b.deadline || "9")) || (a.rank || 0) - (b.rank || 0)).forEach((c) => {
@@ -546,7 +561,17 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
       if (c.note) { const cp = el("button", "mini", "انسخ النص"); cp.type = "button"; cp.addEventListener("click", async () => { try { await navigator.clipboard.writeText(c.note); cp.textContent = "تم النسخ ✓"; } catch (e) { cp.textContent = "انسخه يدوياً من الأعلى"; } }); act.append(cp); }
       const done = el("button", "mini", c.applied ? "تراجع (ضغطتها بالخطأ)" : "قدّمت ✓"); done.type = "button";
       done.addEventListener("click", () => db.doc("careers/" + c.id).update(c.applied ? { applied: false, applied_at: "" } : { applied: true, applied_at: new Date().toISOString().slice(0, 16), applied_by: "user", together_requested: false }).catch(() => {}));
-      act.append(done); box.append(act); list.append(box);
+      act.append(done);
+      // two-click confirm (the artifact frame has no confirm() dialog)
+      const armed = (btn, label, fn) => { btn.type = "button"; btn.addEventListener("click", () => {
+        if (btn.dataset.armed) { fn(); return; } btn.dataset.armed = "1"; const old = btn.textContent; btn.textContent = "اضغط مرة ثانية للتأكيد";
+        setTimeout(() => { delete btn.dataset.armed; btn.textContent = old; }, 4000); }); return btn; };
+      const now = () => new Date().toISOString().slice(0, 16);
+      if (!c.applied) act.append(armed(el("button", "mini", "قدّمت عليها بنفسي – أخفِها"), "", () =>
+        db.doc("careers/" + c.id).update({ applied: true, applied_at: now(), applied_by: "user_direct", excluded: true, excluded_at: now(), together_requested: false }).catch(() => banner("لم أستطع الحفظ. أعد تحميل الصفحة.", "n-bad"))));
+      act.append(armed(el("button", "mini", "استبعدها"), "", () =>
+        db.doc("careers/" + c.id).update({ excluded: true, excluded_at: now(), together_requested: false }).catch(() => banner("لم أستطع الحفظ. أعد تحميل الصفحة.", "n-bad"))));
+      box.append(act); list.append(box);
     });
   }
   // ---------- dashboard (dash/* docs written by Claude after each run) ----------

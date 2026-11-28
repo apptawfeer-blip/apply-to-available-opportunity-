@@ -59,7 +59,43 @@
   "t:al rabeeh|whole sendco from january 2027|uae": "2026-11-27",
   "u:uk.jooble.org/jdp/-336792895480234458": "2026-11-27",
   "u:inteachers.net/school/bisr": "2026-11-27",
-  "t:british riyadh bisr|support for learning teacher senior al hamra campus august 2027|saudi": "2026-11-27"
+  "t:british riyadh bisr|support for learning teacher senior al hamra campus august 2027|saudi": "2026-11-27",
+  "li:4494243222": "2026-11-28",
+  "t2:middle learning support teacher|uae|nexreq": "2026-11-28",
+  "u:linkedin.com/jobs/view/4494243222": "2026-11-28",
+  "t:nexreq recruiter for a|middle learning support teacher|uae": "2026-11-28",
+  "t:liwa education|inclusion teacher liwa al qattara|uae": "2026-11-28",
+  "u:teachaway.com/teaching-jobs-abroad/inclusion-teacher-liwa-international-school-al-qattara": "2026-11-28",
+  "t2:inclusion teacher liwa al qattara|uae|liwa": "2026-11-28",
+  "t2:teacher inclusion immediate start alrayana charter|uae|aldar": "2026-11-28",
+  "t:aldar education|teacher inclusion immediate start alrayana charter|uae": "2026-11-28",
+  "u:bayt.com/en/uae/jobs/teacher-inclusion-immediate-start-alrayana-charter-school-75501184": "2026-11-28",
+  "t:aldar education|teacher inclusion aldar education august 2027|uae": "2026-11-28",
+  "u:bayt.com/en/uae/jobs/teacher-inclusion-aldar-education-august-2027-75501116": "2026-11-28",
+  "t2:teacher inclusion aldar education august 2027|uae|aldar": "2026-11-28",
+  "t:aldar education|teacher inclusion yasmina british academy ay 27 28|uae": "2026-11-28",
+  "u:bayt.com/en/uae/jobs/teacher-inclusion-yasmina-british-academy-ay-27-28-75501129": "2026-11-28",
+  "t2:teacher inclusion yasmina british academy ay 27 28|uae|aldar": "2026-11-28",
+  "t2:fs year 1 mainstream inclusion send teacher august 2027|uae|gems": "2026-11-28",
+  "u:bayt.com/en/uae/jobs/fs-year-1-mainstream-inclusion-send-teacher-august-2027-75496494": "2026-11-28",
+  "t:gems metropole motor city|fs year 1 mainstream inclusion send teacher august 2027|uae": "2026-11-28",
+  "t:gems metropole motor city|years 1 3 alternative provision teacher august 2027|uae": "2026-11-28",
+  "t2:years 1 3 alternative provision teacher august 2027|uae|gems": "2026-11-28",
+  "u:bayt.com/en/uae/jobs/years-1-3-alternative-provision-teacher-august-2027-75496493": "2026-11-28",
+  "t2:aba therapist aba therapist shadow teacher|jordan|playschool": "2026-11-28",
+  "t:playschool|aba therapist aba therapist shadow teacher|jordan": "2026-11-28",
+  "li:4493087973": "2026-11-28",
+  "u:jo.linkedin.com/jobs/view/aba-therapist-aba-therapist-shadow-teacher-4493087973": "2026-11-28",
+  "u:ae.linkedin.com/jobs/view/sen-teacher-at-gems-education-4495030043": "2026-11-28",
+  "t2:sen teacher|uae|gems": "2026-11-28",
+  "t:gems education|sen teacher|uae": "2026-11-28",
+  "li:4495030043": "2026-11-28",
+  "t:taaleem|learning support assistant inclusion|uae": "2026-11-28",
+  "t2:learning support assistant inclusion|uae|taaleem": "2026-11-28",
+  "u:careers.taaleem.ae/en/job-application": "2026-11-28",
+  "t:hrinvest recruiter private client|senior aba therapist|kuwait": "2026-11-28",
+  "u:bayt.com/en/kuwait/jobs/senior-aba-therapist-5511233": "2026-11-28",
+  "t2:senior aba therapist|kuwait|hrinvest": "2026-11-28"
  },
  "jobs": [
   {
@@ -300,6 +336,94 @@
    "org": "British International School Riyadh (BISR)",
    "country": "Saudi",
    "url": "https://inteachers.net/school/bisr",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "Middle School Learning Support Teacher",
+   "org": "Nexreq (recruiter for a school)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4494243222",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "Inclusion Teacher - Liwa International School - Al Qattara",
+   "org": "Liwa Education",
+   "country": "UAE",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/inclusion-teacher-liwa-international-school-al-qattara",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "Teacher - Inclusion - Immediate Start - Alrayana Charter School",
+   "org": "Aldar Education",
+   "country": "UAE",
+   "url": "https://www.bayt.com/en/uae/jobs/teacher-inclusion-immediate-start-alrayana-charter-school-75501184/",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "Teacher - Inclusion - Aldar Education - August 2027",
+   "org": "Aldar Education",
+   "country": "UAE",
+   "url": "https://www.bayt.com/en/uae/jobs/teacher-inclusion-aldar-education-august-2027-75501116/",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "Teacher - Inclusion - Yasmina British Academy (AY 27/28)",
+   "org": "Aldar Education",
+   "country": "UAE",
+   "url": "https://www.bayt.com/en/uae/jobs/teacher-inclusion-yasmina-british-academy-ay-27-28-75501129/",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "FS-Year 1 Mainstream Inclusion/SEND Teacher - August 2027",
+   "org": "GEMS Metropole School - Motor City",
+   "country": "UAE",
+   "url": "https://www.bayt.com/en/uae/jobs/fs-year-1-mainstream-inclusion-send-teacher-august-2027-75496494/",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "Years 1-3 Alternative Provision Teacher - August 2027",
+   "org": "GEMS Metropole School - Motor City",
+   "country": "UAE",
+   "url": "https://www.bayt.com/en/uae/jobs/years-1-3-alternative-provision-teacher-august-2027-75496493/",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "ABA Therapist/ ABA Therapist (Shadow Teacher)",
+   "org": "PlaySchool",
+   "country": "Jordan",
+   "url": "https://jo.linkedin.com/jobs/view/aba-therapist-aba-therapist-shadow-teacher-4493087973",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "SEN Teacher",
+   "org": "GEMS Education",
+   "country": "UAE",
+   "url": "https://ae.linkedin.com/jobs/view/sen-teacher-at-gems-education-4495030043",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "Learning Support Assistant (Inclusion)",
+   "org": "Taaleem",
+   "country": "UAE",
+   "url": "https://careers.taaleem.ae/en/job-application/?jb_id=1100021803",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "Senior ABA Therapist",
+   "org": "HRInvest (recruiter, private client)",
+   "country": "Kuwait",
+   "url": "https://www.bayt.com/en/kuwait/jobs/senior-aba-therapist-5511233/",
    "method": "website"
   }
  ]

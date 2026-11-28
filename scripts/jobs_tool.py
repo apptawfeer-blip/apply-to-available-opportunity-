@@ -52,8 +52,23 @@ def norm_url(u):
     return u.rstrip("/")
 
 
+GENERIC = {"the", "school", "schools", "international", "education", "group", "recruiter", "for", "an", "a", "private", "client", "academy"}
+LI_ID = re.compile(r"(?:/view/(?:[^/?#]*-)?|li-|currentJobId=)(\d{9,})")
+
+
+def _org_head(org):
+    for w in norm(org).split():
+        if w not in GENERIC and len(w) > 2:
+            return w
+    return ""
+
+
 def job_keys(j):
     ks = set()
+    # same ad on Bayt/LinkedIn/aggregators: LinkedIn job id, and title + country + first distinctive word of the org
+    m = LI_ID.search(str(j.get("url") or "") + " " + str(j.get("source_site") or ""))
+    if m: ks.add("li:" + m.group(1))
+    if j.get("title"): ks.add("t2:" + norm(j["title"]) + "|" + str(j.get("country", "")).lower() + "|" + _org_head(j.get("org", "")))
     if j.get("org") and j.get("title"): ks.add("t:" + norm(j["org"]) + "|" + norm(j["title"]) + "|" + str(j.get("country", "")).lower())
     if j.get("url"): ks.add("u:" + norm_url(j["url"]))
     if j.get("apply_email"): ks.add("e:" + str(j["apply_email"]).strip().lower() + "|" + norm(j.get("title", "")))
@@ -120,6 +135,8 @@ def dedup(a):
     missing = [k for k in all_keywords() if k.strip().lower() not in used]
     seen = jl(SEEN, {"keys": {}, "jobs": []})
     known = set(seen["keys"])
+    for old_job in seen.get("jobs", []):   # earlier runs stored only the original key types: rebuild the newer ones too
+        known |= job_keys(old_job)
     for e in P.load_ledger():
         if e.get("email"): known.add("e:" + str(e["email"]).strip().lower() + "|")
     for x in desk_docs(a.desk, "queue") + desk_docs(a.desk, "careers"):
