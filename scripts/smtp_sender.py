@@ -21,6 +21,10 @@ from email.message import EmailMessage
 from email.parser import BytesParser
 from zoneinfo import ZoneInfo
 
+for _st in (sys.stdout, sys.stderr):  # Windows log redirection uses cp1252 and crashes on Arabic text
+    try: _st.reconfigure(encoding="utf-8", errors="replace")
+    except Exception: pass
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "output", "outbox")
 PENDING, SENT, FAILED, INBOX = (os.path.join(OUT, d) for d in ("pending", "sent", "failed", "inbox"))
@@ -46,11 +50,22 @@ def jdump(obj, p):
 
 
 def git(*args, check=True):
-    return subprocess.run(["git", "-C", ROOT, *args], check=check, capture_output=True, text=True)
+    r = subprocess.run(["git", "-c", "safe.directory=*", "-C", ROOT, *args], capture_output=True, text=True, encoding="utf-8", errors="replace")
+    if r.returncode != 0:
+        print(f"git {' '.join(args)} failed ({r.returncode}): {(r.stderr or r.stdout).strip()[:400]}", file=sys.stderr)
+        if check: raise RuntimeError("git failed: " + " ".join(args))
+    return r
 
 
 def git_sync(msg):
-    """commit output/outbox and push, pulling (rebase) when the remote moved meanwhile"""
+    """commit output/outbox and push, pulling (rebase) when the remote moved meanwhile; never crashes the run"""
+    try:
+        _git_sync(msg)
+    except Exception as e:
+        print("git sync skipped:", e, file=sys.stderr)
+
+
+def _git_sync(msg):
     git("add", "-A", "output/outbox")
     if git("diff", "--cached", "--quiet", check=False).returncode == 0:
         return
