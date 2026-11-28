@@ -15,5 +15,21 @@
   ],
   "last_sent": "2026-11-28",
   "bounced": true
+ },
+ "jw@seekteachers.com": {
+  "org": "SeekTeachers (قطر)",
+  "count": 1,
+  "sent": [
+   "2026-11-28"
+  ],
+  "last_sent": "2026-11-28"
+ },
+ "application@al-wabel.net": {
+  "org": "شركة الوابل لتسويق الكفاءات الأردنية / AL-WABEL",
+  "count": 1,
+  "sent": [
+   "2026-11-28"
+  ],
+  "last_sent": "2026-11-28"
  }
 }
