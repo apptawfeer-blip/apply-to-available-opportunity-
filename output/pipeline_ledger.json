@@ -162,5 +162,41 @@
   "type": "مكتب توظيف",
   "send_day": 0,
   "sent_date": "2026-11-28"
+ },
+ {
+  "date": "2026-11-28",
+  "run": "2026-11-27-2032-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "Qatar",
+  "row": null,
+  "name": "SeekTeachers (قطر)",
+  "email": "ak@seekteachers.com",
+  "phone": "",
+  "subject": "CV – Special Education Specialist | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-11-28"
+ },
+ {
+  "date": "2026-11-28",
+  "run": "2026-11-27-2032-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "Jordan",
+  "row": null,
+  "name": "شركة النخبة لخدمات التوظيف / Elite",
+  "email": "admin@eliteco-jo.com",
+  "phone": "",
+  "subject": "سيرة ذاتية – أخصائي تربية خاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-11-28"
  }
 ]
