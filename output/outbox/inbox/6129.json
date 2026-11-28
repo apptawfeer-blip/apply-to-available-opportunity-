@@ -1,0 +1,10 @@
+{
+ "uid": "6129",
+ "kind": "bounce",
+ "from": "mailer-daemon@googlemail.com",
+ "date": "Sat, 28 Nov 2026 06:14:34 -0800",
+ "subject": "Delivery Status Notification (Failure)",
+ "message_id": "<6b0ae1ca.faa7b0f5.342e94.d1fd.GMR@mx.google.com>",
+ "in_reply_to": "<179587526731.1260.7395411625974695056@gmail.com>",
+ "text": "** لم يتم العثور على العنوان ** تعذَّر تسليم رسالتك إلى info@alwabel.net نظرًا لأنه لم يتم العثور على العنوان، أو لا يمكن لذلك العنوان استلام الرسائل الإلكترونية. مزيد من المعلومات هنا: https://support.google.com/mail/?p=NoSuchUser كان الرد: 550 5.1.1 The email account that you tried to reach does not exist. Please try double-checking the recipient's email address for typos or unnecessary spaces. For more information, go to https://support.google.com/mail/?p=NoSuchUser ffacd0b85a97d-4abe8c8c8d5sor5630850f8f.9 - gsmtp"
+}
