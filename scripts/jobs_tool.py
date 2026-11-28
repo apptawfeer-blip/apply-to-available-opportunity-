@@ -9,7 +9,7 @@
   mark-offices   --desk DIR                -> يسجّل المكاتب المرسلة في output/jobs/offices_log.json
   dash-export                              -> output/dashboard/*.json -> output/desk/export/dash_*.json (مستندات dash/* في المكتب)
 """
-import argparse, datetime, glob, json, os, re, sys, unicodedata
+import argparse, subprocess, datetime, glob, json, os, re, sys, unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pipeline as P  # noqa: E402
@@ -262,6 +262,10 @@ def offices(a):
     for o in rows:
         if o["to"] in queued or o["to"] in seen: continue  # same inbox listed under several countries -> one message only
         seen.add(o["to"])
+        # golden rule 2: the same organisation already contacted (any address, this or the old system's log) -> skip
+        chk = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "log_tool.py"), "check", "--email", o["to"], "--name", _office_name(o, "EN")],
+                             capture_output=True, text=True)
+        if chk.returncode != 0 and not log.get(o["to"], {}).get("last_sent"): continue
         last = log.get(o["to"], {}).get("last_sent")
         if not last and o["to"] not in led: first.append(dict(o, reminder=False))
         elif last and (today - datetime.date.fromisoformat(last[:10])).days >= after: again.append(dict(o, reminder=True, last_sent=last))
