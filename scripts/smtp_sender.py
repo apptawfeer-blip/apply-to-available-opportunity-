@@ -24,7 +24,10 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "output", "outbox")
 PENDING, SENT, FAILED, INBOX = (os.path.join(OUT, d) for d in ("pending", "sent", "failed", "inbox"))
-TZ = ZoneInfo("Asia/Amman")
+try:
+    TZ = ZoneInfo("Asia/Amman")
+except Exception:  # Windows Python has no tz database unless the tzdata package is installed; Jordan is UTC+3 all year
+    TZ = datetime.timezone(datetime.timedelta(hours=3), "Asia/Amman")
 # Gmail / SMTP replies that mean "stop sending for now" (daily limit, suspicious activity, auth)
 STOP_RE = re.compile(r"5\.4\.5|4\.7\.0|limit|suspicious|rate|too many|temporar|try again later", re.I)
 
