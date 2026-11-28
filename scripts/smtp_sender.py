@@ -74,10 +74,20 @@ def creds():
     return u, p.replace(" ", "")
 
 
+def _cfg_port():
+    f = os.path.expanduser("~/.amer_smtp.json")
+    try: return int(jload(f).get("port") or 0) if os.path.exists(f) else 0
+    except Exception: return 0
+
+
 def smtp_login():
     u, p = creds()
-    s = smtplib.SMTP(os.environ.get("SMTP_HOST", "smtp.gmail.com"), int(os.environ.get("SMTP_PORT", "587")), timeout=60)
-    s.starttls(); s.login(u, p)
+    host = os.environ.get("SMTP_HOST", "smtp.gmail.com"); port = int(os.environ.get("SMTP_PORT") or _cfg_port() or 587)
+    if port == 465:   # implicit TLS: works where port 587 is blocked or intercepted (antivirus, ISP)
+        s = smtplib.SMTP_SSL(host, 465, timeout=60)
+    else:
+        s = smtplib.SMTP(host, port, timeout=60); s.starttls()
+    s.login(u, p)
     return s, u
 
 
