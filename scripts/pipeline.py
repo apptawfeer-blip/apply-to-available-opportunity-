@@ -307,7 +307,12 @@ def sync_sent(a):
         for e in L:
             if e["channel"] == "email" and e["status"] == "drafted" and log_tool.norm_email(e["email"]) == to:
                 e["status"] = "sent"; e["sent_date"] = (s.get("date") or today().isoformat())[:10]
-                _log_send(e, "Email", e["sent_date"]); set_col14(e["country"], e["row"], "أُرسل إيميل"); n += 1
+                n += 1
+                try:
+                    _log_send(e, "Email", e["sent_date"])
+                    if e.get("row"): set_col14(e["country"], e["row"], "أُرسل إيميل")  # office/job messages have no targets row
+                except (Exception, SystemExit) as x:
+                    print("log warning:", e.get("email"), x)
     save_ledger(L); print("synced sent:", n)
 
 
@@ -553,12 +558,17 @@ def sync_desk(a):
                       "country": d["country"], "row": d.get("row"), "name": d.get("name", ""), "email": d.get("to", ""), "phone": "",
                       "subject": d.get("subject", ""), "draft_id": "", "lang": d.get("lang"), "cv": d.get("cv"), "type": d.get("type", ""), "send_day": 0})
         for e in L:
-            if e["channel"] == "email" and e["country"] == d["country"] and e["row"] == d["row"] and (not to or str(e.get("email", "")).strip().lower() in ("", to)):
+            if e["channel"] == "email" and e["country"] == d["country"] and e.get("row") == d.get("row") and (not to or str(e.get("email", "")).strip().lower() in ("", to)):
                 if d.get("draft_id"): e["draft_id"] = d["draft_id"]
                 if d.get("status") == "sent" and e["status"] == "drafted":
                     e["status"] = "sent"; e["sent_date"] = (d.get("sent_at") or today().isoformat())[:10]
                     if d.get("subject"): e["subject"] = d["subject"]
-                    _log_send(e, "Email", e["sent_date"]); set_col14(e["country"], e["row"], "أُرسل إيميل"); n += 1
+                    n += 1
+                    try:
+                        _log_send(e, "Email", e["sent_date"])
+                        if e.get("row"): set_col14(e["country"], e["row"], "أُرسل إيميل")  # office/job messages have no targets row
+                    except (Exception, SystemExit) as x:
+                        print("log warning:", e.get("email"), x)
     save_ledger(L); print("synced desk:", n)
 
 
@@ -574,7 +584,8 @@ def _email_from_text(lang, body, sig_html, sig_text):
         else:
             parts.append('<p style="margin:0 0 14px 0;">' + "<br>".join(H.escape(l) for l in lines) + "</p>")  # keep the user's line breaks
     font = "Tahoma, Arial, sans-serif" if rtl else "Arial, Helvetica, sans-serif"
-    html = (f'<div {"dir=\"rtl\" " if rtl else ""}style="font-family:{font};font-size:15px;line-height:1.7;color:#222;'
+    dir_attr = 'dir="rtl" ' if rtl else ""
+    html = (f'<div {dir_attr}style="font-family:{font};font-size:15px;line-height:1.7;color:#222;'
             f'text-align:{"right" if rtl else "left"};max-width:640px;">' + "".join(parts) + sig_html + "</div>")
     return html, "\n\n".join(blocks) + "\n\n" + sig_text
 
