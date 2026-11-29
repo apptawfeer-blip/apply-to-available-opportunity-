@@ -6,5 +6,6 @@
  "subject": "Delivery Status Notification (Failure)",
  "message_id": "<6b0be3ed.811b1ed0.236707.76de.GMR@mx.google.com>",
  "in_reply_to": "<179594134878.6836.6791136937151191517@gmail.com>",
- "text": "** لم يتم العثور على العنوان ** تعذَّر تسليم رسالتك نظرًا لأنه لم يتم العثور على النطاق info@altamayoz-rec.com altamayoz-rec.com. تحقَّق من الأخطاء الكتابية أو المسافات غير الضرورية وأعِد المحاولة. مزيد من المعلومات هنا: https://support.google.com/mail/?p=BadRcptDomain كان الرد: DNS Error: DNS type 'mx' lookup of altamayoz-rec.com responded with code NXDOMAIN Domain name not found: altamayoz-rec.com For more information, go to https://support.google.com/mail/?p=BadRcptDomain"
+ "text": "** لم يتم العثور على العنوان ** تعذَّر تسليم رسالتك نظرًا لأنه لم يتم العثور على النطاق info@altamayoz-rec.com altamayoz-rec.com. تحقَّق من الأخطاء الكتابية أو المسافات غير الضرورية وأعِد المحاولة. مزيد من المعلومات هنا: https://support.google.com/mail/?p=BadRcptDomain كان الرد: DNS Error: DNS type 'mx' lookup of altamayoz-rec.com responded with code NXDOMAIN Domain name not found: altamayoz-rec.com For more information, go to https://support.google.com/mail/?p=BadRcptDomain",
+ "synced": "2026-11-29 11:59"
 }
