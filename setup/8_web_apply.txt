@@ -17,6 +17,6 @@
    {"id": "<id>", "applied": true, "at": "<YYYY-MM-DDTHH:MM>"} إن أُرسل، أو
    {"id": "<id>", "applied": false, "needs": "<ما الذي ينقص بالعربي>", "needs_fields": ["..."]} إن توقفنا.
    ثم: git add output/jobs/web_apply_done.json && git commit -m "web apply: <id>" && git push -u origin claude/nice-hypatia-mjjvo6
-   الوظيفة التي أُرسلت تُخفى من صفحة "الوظائف المتاحة" تلقائياً في جولة الساعة التالية.
+   إن كانت أداة ArtifactData متاحة لك (حمّلها بـ ToolSearch "select:ArtifactData"): أخفِ الوظيفة من الصفحة فوراً: get ثم update على https://claude.ai/artifact/8q7sXPJcpDeX8LRpePF4pE collection careers doc <id> بـ {applied: true, applied_at, applied_by: "claude", together_requested: false, excluded: true, excluded_at} مع if_version. إن لم تكن متاحة، تُخفى تلقائياً في جولة الساعة التالية (الدقيقة 58).
    ثم افتح الوظيفة التالية في تبويب جديد واسأل: "نبدأ بها؟"
 ممنوع: أي ضغطة انتقال أو إرسال بلا موافقة، كتابة كلمات المرور، إرسال إيميلات، تعديل أي ملف غير web_apply_done.json.
