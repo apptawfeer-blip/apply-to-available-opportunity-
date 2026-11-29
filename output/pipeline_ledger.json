@@ -326,5 +326,41 @@
   "sent_date": "2026-11-29",
   "reply_date": "Sun, 29 No",
   "reply_subject": "Re: سيرة ذاتية – أخصائي تربية خاصة | عامر السعايدة"
+ },
+ {
+  "date": "2026-11-29",
+  "run": "2026-11-29-0000-offices2",
+  "channel": "email",
+  "status": "sent",
+  "country": "International",
+  "row": null,
+  "name": "Footprints Recruiting",
+  "email": "recruiting@footprintsrecruiting.com",
+  "phone": "",
+  "subject": "CV – Special Education Specialist | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-11-29"
+ },
+ {
+  "date": "2026-11-29",
+  "run": "2026-11-27-2032-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": null,
+  "name": "Emirates International School – Jumeirah",
+  "email": "laila@eischools.ae",
+  "phone": "",
+  "subject": "Application – Special Education / Learning Support Teacher | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-11-29"
  }
 ]
