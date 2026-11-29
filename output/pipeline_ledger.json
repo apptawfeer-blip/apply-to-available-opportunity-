@@ -434,5 +434,23 @@
   "type": "مكتب توظيف",
   "send_day": 0,
   "sent_date": "2026-11-29"
+ },
+ {
+  "date": "2026-11-29",
+  "run": "2026-11-29-0000-offices2",
+  "channel": "email",
+  "status": "sent",
+  "country": "Qatar",
+  "row": null,
+  "name": "مدرسة الشرق الأوسط الدولية / MIS Qatar",
+  "email": "jobs@misqatar.com",
+  "phone": "",
+  "subject": "Application – Special Education Teacher | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-11-29"
  }
 ]
