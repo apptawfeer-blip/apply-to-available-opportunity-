@@ -10,7 +10,7 @@
   "relevant": true,
   "apply_url": "https://fbs.edu.kw/special/careers_special",
   "whatsapp": null,
-  "note": "الإيميل منشور حرفياً في موقع المدرسة (قسم الاحتياجات الخاصة) مع هواتف 965 23929205/06/07 (غير موسومة واتساب). صفحة التوظيف 'Coming Soon'. لم يُضف للإكسل لأن لم يُفحص MX: بيئة السحابة تحجب DNS وجهاز المستخدم غير متصل بالجسر وقت البحث. log_tool check: لا تطابق."
+  "note": "الإيميل منشور حرفياً في موقع المدرسة (قسم الاحتياجات الخاصة) مع هواتف 965 23929205/06/07 (غير موسومة واتساب). صفحة التوظيف 'Coming Soon'. لم يُضف للإكسل لأن لم يُفحص MX: بيئة السحابة تحجب DNS وجهاز المستخدم غير متصل بالجسر وقت البحث. log_tool check: لا تطابق. | أُضيف لورقة الإيميلات بطلب المستخدم 29/11 23:15 قبل فحص MX (الفحص عند الإرسال)."
  },
  {
   "n": 21,
@@ -518,5 +518,18 @@
   "apply_url": null,
   "whatsapp": null,
   "note": "وكالة أيدٍ عاملة/خدمات عامة من قائمة وزارة العمل القطرية (الاسم يدل على تجارة/خدمات/عمالة عامة)؛ غير ذات صلة بتوظيف المعلمين."
+ },
+ {
+  "n": null,
+  "org": "Qatar Academy – Al Wakra (مؤسسة قطر)",
+  "country": "قطر",
+  "importance": "عالية جداً",
+  "email": "qawjobs@qf.org.qa",
+  "source": "https://qaw.edu.qa/community/our-team/",
+  "mx_ok": null,
+  "relevant": true,
+  "apply_url": "https://qaw.edu.qa/community/our-team/",
+  "whatsapp": null,
+  "note": "جهة جديدة ليست في offices_to_research. الصفحة تطلب إرسال رسالة وسيرة إلى qawjobs@qf.org.qa. مدرسة دولية تابعة لمؤسسة قطر ← إنجليزي + NoPhD. log_tool check: لا تطابق. أُضيفت بطلب المستخدم قبل فحص MX."
  }
 ]
