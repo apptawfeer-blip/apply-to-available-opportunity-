@@ -1,0 +1,34 @@
+[
+ {
+  "id": 1,
+  "org": "English Today Recruitment",
+  "country": "International",
+  "importance": "متوسطة",
+  "rank": 0,
+  "to": "hr@englishrecruitment.com",
+  "trust": "غير مؤكد – من إعلانات الجهة على مواقع وظائف وسيطة، لم يُفتح موقعها ولم يُفحص MX",
+  "type": "وكالة توظيف معلمين (الإمارات، عُمان، السعودية، الكويت)",
+  "website": "englishrecruitment.com",
+  "city": "",
+  "notes": "تركز غالباً على معلمي الإنجليزي وكثير من إعلاناتها تطلب متحدثين أصليين، وتطلب صورة مع السيرة (لم تُرفق)",
+  "method": "",
+  "reminder": false,
+  "source": "https://teast.co/job/primary-school-curriculum-specialist-needed-in-oman-kuwait-saudi-arabia-and-uae-OQPOGlmv0"
+ },
+ {
+  "id": 2,
+  "org": "Royal Maison",
+  "country": "International",
+  "importance": "منخفضة-متوسطة",
+  "rank": 0,
+  "to": "recruitment@royal-maison.com",
+  "trust": "غير مؤكد – من إعلانات الجهة على مواقع وظائف وسيطة، لم يُفتح موقعها ولم يُفحص MX",
+  "type": "شركة في دبي توفّر معلمي ظل ومساندة تعلم للعائلات",
+  "website": "royal-maison.com",
+  "city": "دبي",
+  "notes": "تعمل مع العائلات لا المدارس",
+  "method": "",
+  "reminder": false,
+  "source": "https://www.gccrecruitments.com/job/learning-support-tutor-live-out/"
+ }
+]

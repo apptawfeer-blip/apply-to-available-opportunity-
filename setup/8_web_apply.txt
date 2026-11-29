@@ -1,0 +1,9 @@
+"تقديم ويب" – التقديم معاً على الوظائف عبر Chrome (جلسة Claude Code على جهاز المستخدم، تفاعلية والمستخدم معك).
+
+1. git pull على الفرع claude/nice-hypatia-mjjvo6. اقرأ CLAUDE.md والقسم "تقديم ويب" في .claude/skills/wazaif/SKILL.md، ومهارة anthropic-skills:chrome-browser قبل أول خطوة في Chrome.
+2. الوظائف المطلوبة في output/jobs/web_apply.json (المستخدم ضغط عليها "نقدّم معاً" في صفحة "الوظائف المتاحة"؛ الملف يُحدَّث كل ساعة). إن كان فارغاً: قل للمستخدم ذلك واسأله أي وظيفة يريد من تبويب "الوظائف الشاغرة" (يعطيك الرابط)، ولا تخترع وظيفة.
+3. ملفات السيرة على هذا الجهاز: cv/Amer_AlSaaideh_CV_English_S.pdf و cv/Amer_AlSaaideh_CV_Arabic_S.pdf للمدارس والجامعات (بلا دكتوراه)، و cv/Amer_AlSaaideh_CV_English.pdf و cv/Amer_AlSaaideh_CV_Arabic.pdf لغيرها. الشهادات في cv/certificates/. الاسم الذي تراه الجهة بلا _S: إن طلب الموقع رفع ملف، انسخ نسخة _S إلى مجلد مؤقت باسم Amer_AlSaaideh_CV_English.pdf وارفعها.
+4. لكل وظيفة: افتح الرابط في تبويب جديد، عبّئ من scripts/cv_content.py فقط، ارفع السيرة والوثائق المطلوبة المتوفرة، والصق note في خانة الرسالة.
+5. توقّف واسأل المستخدم فوراً عند: إنشاء حساب أو كلمة مرور، CAPTCHA، بيانات ليست في السيرة (راتب، جنسية ثانية…)، الجواز أو الهوية أو الصورة، وزر الإرسال النهائي (لا تضغطه إلا بعد أن يقول "أرسل").
+6. بعد كل وظيفة أضف سطراً إلى output/jobs/web_apply_done.json (قائمة JSON): {"id": "<id>", "applied": true, "at": "<YYYY-MM-DDTHH:MM>"} إن أُرسل الطلب، أو {"id": "<id>", "applied": false, "needs": "<ما الذي ينقص بالعربي>", "needs_fields": ["..."]} إن توقف. ثم: git add output/jobs/web_apply_done.json && git commit -m "web apply: <id>" && git push -u origin claude/nice-hypatia-mjjvo6 . جولة الساعة تحدّث الصفحة من هذا الملف.
+ممنوع: الضغط على إرسال نهائي بلا موافقة، إرسال إيميلات، تعديل أي ملف غير web_apply_done.json.

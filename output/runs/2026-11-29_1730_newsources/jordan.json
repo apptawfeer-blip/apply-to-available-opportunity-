@@ -1,0 +1,41 @@
+[
+  {
+    "org": "Middle East Recruitment (MER) – الشرق الأوسط للتوظيف",
+    "country": "Jordan",
+    "type": "recruitment agency (Amman, places staff in Saudi/Qatar/UAE)",
+    "email": "rec1@mer.jo",
+    "source": "https://github.com/suhaibatef/jordan-job-employers-index/blob/main/companies/middle-east-recruitment.yml",
+    "evidence": "hr_email: \"rec1@mer.jo\" ... \"rec1@mer.jo is used in agency-published candidate application notices for client vacancies\"; LinkedIn post 2026-09-02 advertises a speech therapist for a client academy",
+    "phone": "",
+    "whatsapp": "",
+    "places_teachers": null,
+    "usable": false,
+    "note": "LIKELY DUPLICATE: known_orgs.txt already has 'الشرق الأوسط للتوظيف' (same Arabic name). Source is a third-party index citing the official site mer.jo and LinkedIn, not mer.jo itself (blocked). Mostly construction/healthcare/hospitality; occasional therapy/education roles. Use only if the caller confirms it is a different entity, and only after the email is seen on mer.jo."
+  },
+  {
+    "org": "Future for Recruitment – شركة المستقبل للتوظيف (alternative contact)",
+    "country": "Jordan",
+    "type": "recruitment agency (Saudi consulate accredited; posts teacher vacancies for Saudi schools)",
+    "email": "dana@futurejordan.com",
+    "source": "https://www.facebook.com/Futurejordanrecruitment/",
+    "evidence": "Search summary of the office's Facebook page: posts teaching vacancies for Saudi schools (Riyadh, Makkah international schools 2026-2027); email given as dana@futurejordan.com",
+    "phone": "",
+    "whatsapp": "",
+    "places_teachers": true,
+    "usable": false,
+    "note": "EXCLUDED – org already known and already emailed at info@futurejordan.com. Recorded only as an alternative inbox in case of bounce. Evidence is a search-engine summary, not verbatim page text."
+  },
+  {
+    "org": "HRJordan",
+    "country": "Jordan",
+    "type": "HR outsourcing / Employer of Record (domestic)",
+    "email": "info@hrjordan.com",
+    "source": "https://github.com/suhaibatef/jordan-job-employers-index/blob/main/companies/hrjordan.yml",
+    "evidence": "\"Amman human-resources services firm providing Employer of Record, payroll outsourcing, HR advisory, recruitment\"",
+    "phone": "",
+    "whatsapp": "",
+    "places_teachers": false,
+    "usable": false,
+    "note": "REJECTED – does not place staff abroad or teachers; listed only so it is not researched again."
+  }
+]

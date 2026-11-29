@@ -184,6 +184,7 @@ description: روتين "الوظائف المتاحة" اليومي لعامر 
   - زر الإرسال النهائي: **لا تضغطه إلا بموافقته الصريحة**
 - **بعد الإرسال:** `careers/<id>` تُحدَّث إلى `{applied: true, applied_at, applied_by: "claude", together_requested: false}`.
 - **ما لا يكتمل:** يأخذ `needs` و`needs_fields`، فيظهر في "تحتاجك أنت".
+- **التشغيل (28/11):** الزر يحفظ الطلب فقط. جولة كل ساعة تصدّر المطلوب إلى `output/jobs/web_apply.json` (`jobs_tool.py web-apply-export`). المستخدم يشغّل `setup/windows/WEB_APPLY.bat` على جهازه ← Claude Code تفاعلي مع Chrome يقرأ `setup/8_web_apply.txt`، ويكتب النتيجة في `web_apply_done.json`، وجولة الساعة تحدّث الصفحة منها.
 
 ## "وظائف حالة" و"وظائف مكاتب"
 - **"وظائف حالة":**

@@ -380,6 +380,28 @@ def resend(a):
     print(json.dumps({"new_doc": os.path.basename(out)[7:-5], "to": a.to, "file": out}, ensure_ascii=False))
 
 
+WEB = os.path.join(JOBS, "web_apply.json"); WEB_DONE = os.path.join(JOBS, "web_apply_done.json")
+
+
+def web_apply_export(a):
+    """careers docs the user marked "نقدّم معاً" -> output/jobs/web_apply.json for the Claude+Chrome session on the PC;
+    prints the page updates for jobs the PC session reported in web_apply_done.json (applied / needs)"""
+    done = {d["id"]: d for d in jl(WEB_DONE, []) or []}
+    items, updates = [], []
+    for f in glob.glob(os.path.join(a.desk, "careers", "*.json")):
+        d = jl(f); x = d.get("data", d); cid = os.path.basename(f)[:-5]
+        if cid in done and not x.get("applied"):
+            r = done[cid]
+            if r.get("applied"): updates.append({"doc_id": cid, "data": {"applied": True, "applied_at": r.get("at", ""), "applied_by": "claude", "together_requested": False}})
+            elif r.get("needs"): updates.append({"doc_id": cid, "data": {"needs": r["needs"], "needs_fields": r.get("needs_fields", [])}})
+            continue
+        if x.get("together_requested") and not x.get("applied"):
+            items.append({"id": cid, **{k: x.get(k) for k in ("title", "name", "country", "city", "url", "apply_method", "deadline", "requirements",
+                                                              "documents", "documents_ready", "note", "lang", "send_name", "cv_url", "extra_cv_urls")}})
+    jd(items, WEB)
+    print(json.dumps({"to_apply": len(items), "page_updates": updates}, ensure_ascii=False))
+
+
 def mark_offices(a):
     log = jl(OFFLOG, {}); n = 0
     for x in desk_docs(a.desk, "queue"):
@@ -405,12 +427,13 @@ def main():
     x = sp.add_parser("offices"); x.add_argument("--run", required=True); x.add_argument("--count", type=int, required=True); x.add_argument("--desk")
     x = sp.add_parser("office-export"); x.add_argument("--run", required=True); x.add_argument("--desk")
     x = sp.add_parser("mark-offices"); x.add_argument("--desk", required=True)
+    x = sp.add_parser("web-apply-export"); x.add_argument("--desk", required=True)
     x = sp.add_parser("find-emails"); x.add_argument("--website", required=True); x.add_argument("--bounced", required=True)
     x = sp.add_parser("resend"); x.add_argument("--doc", required=True, help="desk dump json of the bounced queue doc"); x.add_argument("--to", required=True); x.add_argument("--source", required=True); x.add_argument("--n", default="1")
     sp.add_parser("dash-export")
     a = ap.parse_args()
     {"sites": sites, "dedup": dedup, "export": export, "offices": offices, "office-export": office_export,
-     "mark-offices": mark_offices, "dash-export": dash_export, "find-emails": find_emails, "resend": resend}[a.cmd](a)
+     "mark-offices": mark_offices, "dash-export": dash_export, "find-emails": find_emails, "resend": resend, "web-apply-export": web_apply_export}[a.cmd](a)
 
 
 if __name__ == "__main__":
