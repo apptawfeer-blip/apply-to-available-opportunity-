@@ -1,0 +1,36 @@
+{
+ "status": "failed",
+ "error": "Claude in Chrome extension not connected (2 attempts: 'Browser extension is not connected'). No site was searched.",
+ "coverage": [],
+ "login_needed": [
+  {"site": "LinkedIn Jobs", "reason": "Chrome extension not connected"},
+  {"site": "Indeed", "reason": "Chrome extension not connected"},
+  {"site": "GulfTalent", "reason": "Chrome extension not connected"},
+  {"site": "Naukrigulf", "reason": "Chrome extension not connected"},
+  {"site": "Facebook job groups", "reason": "Chrome extension not connected"},
+  {"site": "Bayt", "reason": "Chrome extension not connected"},
+  {"site": "Akhtaboot", "reason": "Chrome extension not connected"},
+  {"site": "TES", "reason": "Chrome extension not connected"},
+  {"site": "Teach Away", "reason": "Chrome extension not connected"},
+  {"site": "Seek Teachers", "reason": "Chrome extension not connected"},
+  {"site": "Taaleem", "reason": "Chrome extension not connected"},
+  {"site": "GEMS", "reason": "Chrome extension not connected"},
+  {"site": "SEK Qatar", "reason": "Chrome extension not connected"}
+ ],
+ "rejected": [],
+ "sites": [
+  {"site": "LinkedIn Jobs", "found": 0, "skipped_reason": "Chrome extension not connected"},
+  {"site": "Indeed", "found": 0, "skipped_reason": "Chrome extension not connected"},
+  {"site": "GulfTalent", "found": 0, "skipped_reason": "Chrome extension not connected"},
+  {"site": "Naukrigulf", "found": 0, "skipped_reason": "Chrome extension not connected"},
+  {"site": "Facebook job groups", "found": 0, "skipped_reason": "Chrome extension not connected"},
+  {"site": "Bayt", "found": 0, "skipped_reason": "Chrome extension not connected"},
+  {"site": "Akhtaboot", "found": 0, "skipped_reason": "Chrome extension not connected"},
+  {"site": "TES", "found": 0, "skipped_reason": "Chrome extension not connected"},
+  {"site": "Teach Away", "found": 0, "skipped_reason": "Chrome extension not connected"},
+  {"site": "Seek Teachers", "found": 0, "skipped_reason": "Chrome extension not connected"},
+  {"site": "Taaleem", "found": 0, "skipped_reason": "Chrome extension not connected"},
+  {"site": "GEMS", "found": 0, "skipped_reason": "Chrome extension not connected"},
+  {"site": "SEK Qatar", "found": 0, "skipped_reason": "Chrome extension not connected"}
+ ]
+}
