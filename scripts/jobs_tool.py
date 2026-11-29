@@ -390,9 +390,10 @@ def web_apply_export(a):
     items, updates = [], []
     for f in glob.glob(os.path.join(a.desk, "careers", "*.json")):
         d = jl(f); x = d.get("data", d); cid = os.path.basename(f)[:-5]
-        if cid in done and not x.get("applied"):
+        if cid in done and not (x.get("applied") and x.get("excluded")):
             r = done[cid]
-            if r.get("applied"): updates.append({"doc_id": cid, "data": {"applied": True, "applied_at": r.get("at", ""), "applied_by": "claude", "together_requested": False}})
+            if r.get("applied"): updates.append({"doc_id": cid, "data": {"applied": True, "applied_at": r.get("at", ""), "applied_by": "claude", "together_requested": False,
+                                                          "excluded": True, "excluded_at": r.get("at", "")}})  # applied -> hidden from the jobs tab
             elif r.get("needs"): updates.append({"doc_id": cid, "data": {"needs": r["needs"], "needs_fields": r.get("needs_fields", [])}})
             continue
         if x.get("together_requested") and not x.get("applied"):

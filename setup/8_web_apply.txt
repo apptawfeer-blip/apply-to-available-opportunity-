@@ -17,5 +17,6 @@
    {"id": "<id>", "applied": true, "at": "<YYYY-MM-DDTHH:MM>"} إن أُرسل، أو
    {"id": "<id>", "applied": false, "needs": "<ما الذي ينقص بالعربي>", "needs_fields": ["..."]} إن توقفنا.
    ثم: git add output/jobs/web_apply_done.json && git commit -m "web apply: <id>" && git push -u origin claude/nice-hypatia-mjjvo6
-   ثم اسأل: "ننتقل للوظيفة التالية؟"
+   الوظيفة التي أُرسلت تُخفى من صفحة "الوظائف المتاحة" تلقائياً في جولة الساعة التالية.
+   ثم افتح الوظيفة التالية في تبويب جديد واسأل: "نبدأ بها؟"
 ممنوع: أي ضغطة انتقال أو إرسال بلا موافقة، كتابة كلمات المرور، إرسال إيميلات، تعديل أي ملف غير web_apply_done.json.
