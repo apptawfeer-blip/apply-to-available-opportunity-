@@ -311,7 +311,7 @@
   "date": "2026-11-29",
   "run": "2026-11-27-2032-jobs",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "Jordan",
   "row": null,
   "name": "المنصة الوطنية للتشغيل \"سجّل\"",
@@ -323,6 +323,8 @@
   "cv": "Full",
   "type": "مكتب توظيف",
   "send_day": 0,
-  "sent_date": "2026-11-29"
+  "sent_date": "2026-11-29",
+  "reply_date": "Sun, 29 No",
+  "reply_subject": "Re: سيرة ذاتية – أخصائي تربية خاصة | عامر السعايدة"
  }
 ]
