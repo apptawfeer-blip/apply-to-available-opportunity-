@@ -667,15 +667,20 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
     db.doc("config/settings").onSnapshot((s) => { if (s.exists) { Object.assign(S.cfg, s.data()); renderStats(); } });
     S.dash = {}; renderDash(S.dash);
     db.collection("dash").onSnapshot((snap) => { const D = {}; snap.docs.forEach((d) => { D[d.id] = d.data(); }); S.dash = D; renderDash(D); }, () => {});
-    db.collection("replies").onSnapshot((snap) => {
+    let lastRepSnap = null; const snapReplies = () => lastRepSnap && renderReplies(lastRepSnap);
+    db.collection("replies").onSnapshot((snap) => { lastRepSnap = snap; renderReplies(snap); }, () => {});
+    function renderReplies(snap) {
       const reps = snap.docs.map((d) => Object.assign({ id: d.id }, d.data())).sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
       const list = $("repList"); $("repCount").textContent = reps.length; S.repCount = reps.length;
       $("sReplies").textContent = reps.length; $("tbReplies").textContent = reps.filter((r) => !r.read).length; const unread = reps.filter((r) => !r.read).length;
       $("sRepChip").classList.toggle("has", unread > 0); $("sRepLbl").textContent = unread ? `ردود (${unread} جديد)` : "ردود الجهات";
       const fresh = reps.filter((r) => !r.read).length; const rn = $("repNew"); rn.hidden = !fresh; rn.textContent = fresh + " جديد";
-      if (!reps.length) return;
+      // read replies leave the list (user's request 29/11); a small toggle shows them again
+      const shown = S.showReadReplies ? reps : reps.filter((r) => !r.read), readN = reps.length - reps.filter((r) => !r.read).length;
       list.replaceChildren();
-      reps.forEach((r) => {
+      if (readN) { const tg = document.createElement("button"); tg.type = "button"; tg.className = "mini"; tg.textContent = S.showReadReplies ? "أخفِ الردود المقروءة" : `اعرض الردود المقروءة (${readN})`; tg.addEventListener("click", () => { S.showReadReplies = !S.showReadReplies; snapReplies(); }); list.append(tg); }
+      if (!shown.length) { const m = document.createElement("p"); m.className = "muted"; m.textContent = reps.length ? "لا ردود جديدة. كل الردود مقروءة." : "لا توجد ردود بعد."; list.append(m); return; }
+      shown.forEach((r) => {
         const box = document.createElement("div"); box.className = "reply" + (r.read ? "" : " new");
         const h = document.createElement("div"); h.className = "rh";
         const t = document.createElement("b"); t.textContent = `${r.name || r.from} · ${COUNTRY[r.country] || r.country || ""}`;
@@ -690,7 +695,7 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
         if (r.suggestion) { const sg = document.createElement("div"); sg.className = "sugg"; const sb = document.createElement("b"); sb.textContent = "اقتراحي: "; sg.append(sb, document.createTextNode(r.suggestion)); box.append(sg); }
         box.append(act); list.append(box);
       });
-    }, () => {});
+    }
     db.doc("config/web_apply").onSnapshot((d) => {
       if (!d.exists) return; const w = d.data(); const i = $("carAutoInfo");
       const st = { waiting: "بانتظار جلسة Claude على جهازك", running: "Claude يقدّم الآن", done: "انتهى التقديم" }[w.status] || w.status;
