@@ -1,0 +1,80 @@
+[
+  {
+    "org": "Arabian Recruitment",
+    "country": "Saudi",
+    "type": "Teacher recruitment agency (places Arab teachers in Saudi international schools)",
+    "website": "arabianrec.com",
+    "email": "",
+    "trust": "no email found",
+    "source": "https://www.naukrigulf.com/jordanian-teacher-jobs-in-saudi-arabia-in-client-of-arabian-recruitment-2-to-7-years-n-cd-50000735-jid-180526500127",
+    "evidence": "Naukrigulf listing 'Jordanian Teacher' posted by 'Client of Arabian Recruitment': 'Accredited international schools in Saudi Arabia announce the availability of Jordanian Teachers Jobs' (homeroom, English, math, science, ICT, Arabic). Applications go through arabianrec.com job pages.",
+    "fee_free": "unknown",
+    "opened_page": false,
+    "note": "Most relevant lead (recruits Jordanian teachers for KSA). No public email seen. arabianrec.com is blocked from this cloud (DNS). Candidate for apply_url / careers-page tab, not the email queue."
+  },
+  {
+    "org": "Worldteachers Recruitment Limited",
+    "country": "International",
+    "type": "International education recruitment agency (UK, est. 2009) with SEN roles in Saudi Arabia",
+    "website": "worldteachers.net",
+    "email": "",
+    "trust": "no email found",
+    "source": "https://truescho.com/jobs/sen-learning-support-teacher-female-saudi-arabia",
+    "evidence": "Listing (Feb 2026): 'Worldteachers ... is seeking a qualified and experienced female SEN & Learning Support Teacher for a position with a prestigious client in Saudi Arabia. Applications ... handled exclusively through Worldteachers agency.' GulfTalent company profile: places teachers in international and state schools.",
+    "fee_free": "unknown",
+    "opened_page": false,
+    "note": "Apply via its portal only. The SEN role seen was for female candidates. worldteachers.co.uk/.net and gulftalent blocked (DNS/403)."
+  },
+  {
+    "org": "Step 2 Teaching (Step 2 Recruitment)",
+    "country": "International",
+    "type": "Teacher recruitment consultancy for British international schools in the Middle East (UK + Qatar branches)",
+    "website": "step2teaching.com",
+    "email": "",
+    "trust": "no email found (phones only)",
+    "source": "https://www.step2teaching.com/a",
+    "evidence": "Search snippet of its About page: contact UK +44(0)203 3979 149, Qatar +974 7007 2908; GulfTalent ads for teachers in Saudi Arabia, Kuwait, Qatar, UAE via Easy Apply.",
+    "fee_free": "unknown",
+    "opened_page": false,
+    "note": "No email published. Apply via GulfTalent Easy Apply or site. step2teaching.com blocked from cloud."
+  },
+  {
+    "org": "Antal International – Amman",
+    "country": "Jordan",
+    "type": "General recruitment franchise (Amman office); has posted special-needs (autism) and teacher roles",
+    "website": "antal.com/recruitment/jordanammanws",
+    "email": "",
+    "trust": "email masked in snippet",
+    "source": "https://antal.com/recruitment/jordanammanws",
+    "evidence": "Office page lists +962777333434 and an address in Al Masa Complex, Al Shareef Nasir Bin Jameel St; email shown only as a placeholder. Related job ad: 'Specialist for A Child with Additional Needs (Autism) – Live-in', Amman (seo-for-jobs.com).",
+    "fee_free": "unknown",
+    "opened_page": false,
+    "note": "General recruiter, not teacher-specific. Its site warns of people impersonating Antal. antal.com blocked from cloud."
+  },
+  {
+    "org": "Talent Arabia",
+    "country": "International",
+    "type": "Dubai-based recruiter with an education practice covering UAE, Saudi Arabia and the GCC",
+    "website": "talentarabia.com",
+    "email": "",
+    "trust": "no email found",
+    "source": "https://talentarabia.com/industries/education",
+    "evidence": "Search snippet: education recruitment agency that hires teachers, school principals, university professors and curriculum developers across the UAE, Saudi Arabia and the GCC.",
+    "fee_free": "unknown",
+    "opened_page": false,
+    "note": "Not opened (cloud blocks external sites). A follow-up search for '@talentarabia.com' found nothing."
+  },
+  {
+    "org": "Transform International Group",
+    "country": "International",
+    "type": "Teacher recruitment agency, posted a SENCO role in Jeddah",
+    "website": "transformintlgroup.com",
+    "email": "",
+    "trust": "no email found",
+    "source": "https://transformintlgroup.com/jobs/senco-8261/",
+    "evidence": "Search snippet: SENCO role at a British school in Jeddah, 12,000–17,000 SAR, visas paid including family.",
+    "fee_free": "unknown",
+    "opened_page": false,
+    "note": "Its SEN fit is strong, but its legitimacy is unverified: a follow-up search found no information on the company. SENCO roles in British schools usually need UK QTS."
+  }
+]
