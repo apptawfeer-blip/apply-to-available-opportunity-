@@ -362,5 +362,41 @@
   "type": "مكتب توظيف",
   "send_day": 0,
   "sent_date": "2026-11-29"
+ },
+ {
+  "date": "2026-11-29",
+  "run": "2026-11-29-1108-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "Qatar",
+  "row": null,
+  "name": "Newton British Academy, Barwa Campus",
+  "email": "rbaybekman@nbabarwa.com",
+  "phone": "",
+  "subject": "Application: Special Educational Needs Teacher Newton British Academy Barwa Campus (Aug 2027) | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "وظيفة معلنة",
+  "send_day": 0,
+  "sent_date": "2026-11-29"
+ },
+ {
+  "date": "2026-11-29",
+  "run": "2026-11-29-0000-offices2",
+  "channel": "email",
+  "status": "sent",
+  "country": "International",
+  "row": null,
+  "name": "Teacher Horizons",
+  "email": "info@teacherhorizons.com",
+  "phone": "",
+  "subject": "CV – Special Education Specialist | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-11-29"
  }
 ]
