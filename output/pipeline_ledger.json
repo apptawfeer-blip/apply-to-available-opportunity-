@@ -288,5 +288,41 @@
   "type": "مكتب توظيف",
   "send_day": 0,
   "sent_date": "2026-11-28"
+ },
+ {
+  "date": "2026-11-29",
+  "run": "2026-11-27-2032-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "Jordan",
+  "row": null,
+  "name": "شركة قمة التميز للتوظيف",
+  "email": "ceo@tamayoz-rec.com",
+  "phone": "",
+  "subject": "سيرة ذاتية – أخصائي تربية خاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-11-29"
+ },
+ {
+  "date": "2026-11-29",
+  "run": "2026-11-27-2032-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "Jordan",
+  "row": null,
+  "name": "المنصة الوطنية للتشغيل \"سجّل\"",
+  "email": "info@mol.gov.jo",
+  "phone": "",
+  "subject": "سيرة ذاتية – أخصائي تربية خاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-11-29"
  }
 ]
