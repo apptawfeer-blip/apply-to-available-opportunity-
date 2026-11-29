@@ -231,5 +231,21 @@
    "2026-11-29"
   ],
   "last_sent": "2026-11-29"
+ },
+ "enquiries@skills-provision.com": {
+  "org": "Skills Provision",
+  "count": 1,
+  "sent": [
+   "2026-11-29"
+  ],
+  "last_sent": "2026-11-29"
+ },
+ "headhunters@idrak-kw.com": {
+  "org": "IDRAK Talent Acquisition",
+  "count": 1,
+  "sent": [
+   "2026-11-29"
+  ],
+  "last_sent": "2026-11-29"
  }
 }

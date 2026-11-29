@@ -524,5 +524,41 @@
   "type": "مكتب توظيف",
   "send_day": 0,
   "sent_date": "2026-11-29"
+ },
+ {
+  "date": "2026-11-29",
+  "run": "2026-11-29-0030-offices3",
+  "channel": "email",
+  "status": "sent",
+  "country": "International",
+  "row": null,
+  "name": "Skills Provision",
+  "email": "enquiries@skills-provision.com",
+  "phone": "",
+  "subject": "CV – Special Education Specialist | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-11-29"
+ },
+ {
+  "date": "2026-11-29",
+  "run": "2026-11-29-0030-offices3",
+  "channel": "email",
+  "status": "sent",
+  "country": "Kuwait",
+  "row": null,
+  "name": "IDRAK Talent Acquisition",
+  "email": "headhunters@idrak-kw.com",
+  "phone": "",
+  "subject": "سيرة ذاتية – أخصائي تربية خاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-11-29"
  }
 ]
