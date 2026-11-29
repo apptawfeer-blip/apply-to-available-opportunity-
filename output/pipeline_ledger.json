@@ -560,5 +560,41 @@
   "type": "مكتب توظيف",
   "send_day": 0,
   "sent_date": "2026-11-29"
+ },
+ {
+  "date": "2026-11-29",
+  "run": "2026-11-29-0030-offices3",
+  "channel": "email",
+  "status": "sent",
+  "country": "Jordan",
+  "row": null,
+  "name": "الريان للتوظيف / Al-Rayan Recruitment",
+  "email": "info@alrayanjobs.com",
+  "phone": "",
+  "subject": "سيرة ذاتية – أخصائي تربية خاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-11-29"
+ },
+ {
+  "date": "2026-11-29",
+  "run": "2026-11-29-0030-offices3",
+  "channel": "email",
+  "status": "sent",
+  "country": "International",
+  "row": null,
+  "name": "m2r Education",
+  "email": "canwehelp@m2reducation.com",
+  "phone": "",
+  "subject": "CV – Special Education Specialist | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-11-29"
  }
 ]
