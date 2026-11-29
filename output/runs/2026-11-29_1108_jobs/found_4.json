@@ -1,0 +1,124 @@
+{
+ "jobs": [],
+ "rejected": [
+  {
+   "title": "وظائف تدريسية بعقود دائمة (منها كلية التربية بالرستاق)",
+   "org": "جامعة التقنية والعلوم التطبيقية (UTAS)",
+   "country": "Oman",
+   "city": "Al Rustaq",
+   "url": "https://x.com/utas_oman/status/2119340571802349784",
+   "source_site": "x.com",
+   "posted": "2026-11-08",
+   "deadline": "2026-12-13",
+   "reason": "نُشر 2026-11-08 (أقدم من 14 يوماً)، ولا يذكر التربية الخاصة تحديداً، والأرجح أنه للعُمانيين. التقديم عبر بوابة الجامعة jobs.utas.edu.om حتى 13/12/2026 إن أراد الوكيل الرئيسي التحقق."
+  },
+  {
+   "title": "وظائف شاغرة للمواطنين بالتنسيق مع ديوان البلاط السلطاني",
+   "org": "وزارة العمل – سلطنة عُمان",
+   "country": "Oman",
+   "city": "Muscat/Salalah",
+   "url": "https://x.com/Labour_OMAN/status/2116748093345632755",
+   "source_site": "x.com",
+   "posted": "2026-11-01",
+   "deadline": "2026-11-14",
+   "reason": "للمواطنين العُمانيين فقط، ومنتهي (14/11/2026)، وغير خاص بالتربية الخاصة."
+  },
+  {
+   "title": "اخصائية تربية خاصة (دوام مسائي)",
+   "org": "مركز عبور للرعاية النهارية – فرع نمار",
+   "country": "Saudi",
+   "city": "Riyadh",
+   "url": "https://x.com/abdalah_hr/status/1995581356316000421",
+   "source_site": "x.com",
+   "posted": "2025-12-01",
+   "deadline": "",
+   "reason": "يشترط الجنسية السعودية، ووظيفة نسائية، وقديم."
+  },
+  {
+   "title": "معلم تربية خاصة (مسار النطق والتخاطب)",
+   "org": "مجمع الأمير سلطان للتأهيل / جمعية إيفاء",
+   "country": "Saudi",
+   "city": "",
+   "url": "https://x.com/PSRC_KSA/status/1953812601621594531",
+   "source_site": "x.com",
+   "posted": "2025-08",
+   "deadline": "",
+   "reason": "يشترط الجنسية السعودية، وقديم."
+  },
+  {
+   "title": "معلمة تربية خاصة وغيرها",
+   "org": "مركز رواد التأهيل – الرياض",
+   "country": "Saudi",
+   "city": "Riyadh",
+   "url": "https://x.com/abdalah_hr/status/1966261090427482464",
+   "source_site": "x.com",
+   "posted": "2025-09",
+   "deadline": "",
+   "reason": "للسعوديات فقط، وقديم."
+  },
+  {
+   "title": "أخصائي تعديل سلوك ABA",
+   "org": "(غير مسمى) – جدة حي النعيم",
+   "country": "Saudi",
+   "city": "Jeddah",
+   "url": "https://x.com/af_6y/status/1897489720722051324",
+   "source_site": "x.com",
+   "posted": "2025-03",
+   "deadline": "",
+   "reason": "يشترط الجنسية السعودية، وقديم."
+  },
+  {
+   "title": "Shadow Teacher for 3-year-old with ADHD",
+   "org": "Dubai Shadow Teachers (أسرة خاصة)",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "https://www.facebook.com/p/Dubai-Shadow-Teachers-100057209060270/",
+   "source_site": "facebook.com",
+   "posted": "",
+   "deadline": "",
+   "reason": "تاريخ غير معروف (لا يثبت أنه خلال 14 يوماً)، ويشترط تأشيرة إقامة إماراتية سارية خاصة بالمتقدمة ومواصلات خاصة، ووظيفة لدى أسرة."
+  }
+ ],
+ "login_needed": [
+  {
+   "site": "facebook.com",
+   "reason": "WebFetch محجوب في بيئة السحابة (DNS: www.facebook.com غير مسموح)، والمجموعات والمنشورات تحتاج تسجيل دخول؛ نتائج WebSearch تعرض صفحات بلا تواريخ أو منشورات حديثة.",
+   "pages_worth_checking_with_chrome": [
+    "https://www.facebook.com/p/%D9%88%D8%B8%D8%A7%D8%A6%D9%81-%D8%AA%D8%B1%D8%A8%D9%88%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-100069900828970/",
+    "https://www.facebook.com/TeacherJobs.ae/",
+    "https://www.facebook.com/qaterjobs/",
+    "https://www.facebook.com/edu.jo.jobs/",
+    "https://www.facebook.com/kuwaitcareers/",
+    "https://www.facebook.com/bh.job/",
+    "https://www.facebook.com/ShadowTeachersAD/",
+    "https://www.facebook.com/QTeacherSupply/"
+   ]
+  },
+  {
+   "site": "x.com",
+   "reason": "WebFetch محجوب (DNS: x.com غير مسموح) وبحث X يحتاج تسجيل دخول؛ فهرس WebSearch لم يُظهر أي تغريدة بتاريخ 15/11/2026 أو بعده (فُحصت التواريخ من معرّفات التغريدات).",
+   "pages_worth_checking_with_chrome": [
+    "https://x.com/SPEDTeachers",
+    "https://x.com/qa_teaching_job",
+    "https://x.com/kuwait_teaching",
+    "https://x.com/careers_oman",
+    "https://x.com/shadow_teachers"
+   ]
+  },
+  {
+   "site": "instagram.com",
+   "reason": "يحتاج تسجيل دخول لعرض المنشورات؛ النتائج صفحات حسابات بلا منشورات مؤرخة.",
+   "pages_worth_checking_with_chrome": [
+    "https://www.instagram.com/teachingarounddubai/",
+    "https://www.instagram.com/workiqatar/",
+    "https://www.instagram.com/qatar_teaching_advertisements/",
+    "https://www.instagram.com/careers.om/"
+   ]
+  },
+  {
+   "site": "tiktok.com",
+   "reason": "النتائج صفحات discover/tag عامة بلا إعلانات مؤرخة؛ المحتوى الكامل يحتاج التطبيق أو تسجيل الدخول.",
+   "pages_worth_checking_with_chrome": []
+  }
+ ]
+}
