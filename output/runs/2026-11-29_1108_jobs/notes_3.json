@@ -1,0 +1,116 @@
+{
+ "rejected": [
+  {
+   "title": "Head - Inclusion - Pearl British Academy - AY27/28",
+   "org": "Pearl British Academy (Aldar)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/head-inclusion-pearl-british-academy-ay27-28-abu-dhabi-2363934",
+   "posted": "2026-11-27",
+   "reason": "Mandatory: PGCE or equivalent teaching qualification + 6 years teaching (listed as Psychology) + 4 consecutive years above-standard appraisals, multiple international schools; he does not meet the mandatory criteria."
+  },
+  {
+   "title": "Inclusion Support Teacher",
+   "org": "The Scholars School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-support-teacher-united-arab-emirates-2363247",
+   "posted": "2026-11-25",
+   "reason": "Requires Qualified Teacher Status (QTS) and KHDA-attestable PGCE/B.Ed; he has no QTS."
+  },
+  {
+   "title": "Secondary SENDCo / ELL Coordinator - August 2027",
+   "org": "GEMS Royal Dubai School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/secondary-sendco-ell-coordinator-august-2027-dubai-2362460",
+   "posted": "2026-11-24",
+   "reason": "Requires teaching qualification with Qualified Teacher Status and British-curriculum SEND leadership; he has no QTS."
+  },
+  {
+   "title": "Secondary Inclusion Teacher - JANUARY START",
+   "org": "South View School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/secondary-inclusion-teacher-january-start-dubai-2361030",
+   "posted": "2026-11-18",
+   "reason": "Requires recognised teaching degree with QTS or equivalent (licence he lacks). Borderline: user may decide to try (deadline 2026-12-10, Schrole apply)."
+  },
+  {
+   "title": "Support for Learning Teacher (Senior School) - Al Hamra",
+   "org": "British International School Riyadh",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/support-for-learning-teacher-senior-school-al-hamra-required-august-2027-saudi-arabia-2364040",
+   "posted": "2026-11-27",
+   "reason": "Requires UK or UK-recognised teaching qualification; paid on UK Qualified Teachers Scale."
+  },
+  {
+   "title": "Support for Learning Teacher (Primary School) - Al Hamra",
+   "org": "British International School Riyadh",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/support-for-learning-teacher-primary-school-al-hamra-required-august-2027-saudi-arabia-2364022",
+   "posted": "2026-11-27",
+   "reason": "Requires UK or UK-recognised teaching qualification."
+  },
+  {
+   "title": "Early Years Student Interventionist",
+   "org": "American School of Dubai",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/early-years-student-interventionist-united-arab-emirates-2363326",
+   "posted": "2026-11-26",
+   "reason": "Requires valid teaching licence/credential in early childhood (special) education; he has none. (MA SpEd matches otherwise.)"
+  },
+  {
+   "title": "Educational Psychologist",
+   "org": "Yas School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/educational-psychologist-united-arab-emirates-2292239",
+   "posted": "2026-11-17",
+   "reason": "Psychologist role (psychology qualification/licence), not his profession."
+  },
+  {
+   "title": "Learning Support Teacher",
+   "org": "British School Dhahran",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-saudi-arabia-2358311",
+   "posted": "2026-11-08",
+   "reason": "Older than 14 days (posted ~21 days ago)."
+  },
+  {
+   "title": "EYFS & KS1 Inclusion Teacher",
+   "org": "South View School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/eyfs-and-ks1-inclusion-teacher-dubai-2359503",
+   "posted": "2026-11-13",
+   "reason": "Older than 14 days and closes today."
+  }
+ ],
+ "login_needed": [
+  {
+   "site": "Naukrigulf",
+   "url": "https://www.naukrigulf.com",
+   "reason": "Blocked by cloud network (connection fails). WebSearch snippets only showed old ads (jid dates 2025 / early 2026), none verifiable within 14 days."
+  },
+  {
+   "site": "LinkedIn Jobs (public search)",
+   "url": "https://www.linkedin.com/jobs/search/?keywords=special%20education&location=Qatar",
+   "reason": "Redirects to qa.linkedin.com / ae.linkedin.com which are blocked (DNS not allowed); guest API call denied. WebSearch returned no LinkedIn job pages."
+  },
+  {
+   "site": "GEMS Education careers",
+   "url": "https://careers.gemseducation.com",
+   "reason": "Listing pages load dynamically (no jobs in fetched HTML); GEMS roles found via Tes instead. Account login not attempted."
+  },
+  {
+   "site": "UAE Ministry of Education careers",
+   "url": "https://careers.moe.gov.ae",
+   "reason": "Job list loads dynamically (only 'Loading...'). WebSearch showed only expired/undated postings (expiry Jun-Oct 2026)."
+  },
+  {
+   "site": "SEK International School Qatar",
+   "url": "https://sekqatar.teamtailor.com/jobs",
+   "reason": "Reachable: 'No open positions right now'. Nothing to report."
+  },
+  {
+   "site": "Other boards seen in search (GulfTalent, Bayt, Indeed, wazfnynow, sabbar, jobs.uaeu.ac.ae)",
+   "url": "",
+   "reason": "Blocked hosts in cloud; snippets undated. UAEU 'Instructor, Special & Gifted Education' (Fall 2027) seen in search but could not open to verify date/requirements."
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "rejected": [
+  {
+   "title": "Inclusion Support Teacher",
+   "org": "The Scholars School",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-support-teacher-united-arab-emirates-2363247",
+   "posted": "2026-11-25",
+   "reason": "Requires Qualified Teacher Status (QTS) + PGCE/B.Ed attestable for KHDA; he holds no QTS."
+  },
+  {
+   "title": "Secondary SENDCo / ELL Coordinator - August 2027",
+   "org": "GEMS Royal Dubai School",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "https://www.tes.com/jobs/vacancy/secondary-sendco-ell-coordinator-august-2027-dubai-2362460",
+   "posted": "2026-11-23",
+   "reason": "Requires a recognised teaching qualification with Qualified Teacher Status (QTS)."
+  },
+  {
+   "title": "Support for Learning Teacher (Primary School) - Al Hamra - Required August 2027",
+   "org": "British International School Riyadh",
+   "country": "Saudi",
+   "city": "Riyadh",
+   "url": "https://www.tes.com/jobs/vacancy/support-for-learning-teacher-primary-school-al-hamra-required-august-2027-saudi-arabia-2364022",
+   "posted": "2026-11-27",
+   "reason": "Requires a UK or UK-recognised teaching qualification (licence he lacks)."
+  },
+  {
+   "title": "Support for Learning Teacher (Senior School) - Al Hamra - Required August 2027",
+   "org": "British International School Riyadh",
+   "country": "Saudi",
+   "city": "Riyadh",
+   "url": "https://www.tes.com/jobs/vacancy/support-for-learning-teacher-senior-school-al-hamra-required-august-2027-saudi-arabia-2364040",
+   "posted": "2026-11-27",
+   "reason": "Requires a UK or UK-recognised teaching qualification (licence he lacks)."
+  },
+  {
+   "title": "Early Years Student Interventionist",
+   "org": "American School of Dubai",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "https://www.tes.com/jobs/vacancy/early-years-student-interventionist-united-arab-emirates-2363326",
+   "posted": "2026-11-25",
+   "reason": "Requires a valid Teaching License/Credential in Early Childhood Special Education or Early Childhood Education."
+  },
+  {
+   "title": "Head - Inclusion - Pearl British Academy - AY27/28",
+   "org": "Aldar Education / Pearl British Academy",
+   "country": "UAE",
+   "city": "Abu Dhabi",
+   "url": "https://www.tes.com/jobs/vacancy/head-inclusion-pearl-british-academy-ay27-28-abu-dhabi-2363934",
+   "posted": "2026-11-27",
+   "reason": "Requires PGCE or equivalent plus 6 years of teaching Psychology (mandatory); ad text appears mis-templated. Also Aldar (agent 1's site)."
+  },
+  {
+   "title": "Inclusion Assistant - January 2027",
+   "org": "Cranleigh Abu Dhabi",
+   "country": "UAE",
+   "city": "Abu Dhabi",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-assistant-january-2027-united-arab-emirates-2361790",
+   "posted": "2026-11-20",
+   "reason": "Closing date 2026-11-29 (today): effectively closed."
+  },
+  {
+   "title": "Seek Teachers SEN/Inclusion listings (SEN Teacher Oman/Kuwait/Saudi, SENCO Abu Dhabi/Riyadh, Inclusion Teacher RAK, etc.)",
+   "org": "Seek Teachers (recruiter)",
+   "country": "UAE",
+   "city": "",
+   "url": "https://www.seekteachers.com/jobs.asp",
+   "posted": "",
+   "reason": "All are evergreen recruiter ads with IDs older than the last 14 days (newest SEN id 63974 is a 'January 2026 start' ad); no posting date shown. Out of recency window."
+  }
+ ],
+ "login_needed": [
+  {
+   "site": "GulfTalent",
+   "url": "https://www.gulftalent.com/jobs/title/special-education-teacher",
+   "reason": "HTTP 403 from cloud proxy; WebSearch shows newest SEN ads dated 10 Nov (outside 14 days). Check with user's account in Chrome."
+  },
+  {
+   "site": "Indeed Gulf (qa/ae/sa/kw/om/bh/jo)",
+   "url": "https://qa.indeed.com/jobs?q=special+education",
+   "reason": "HTTP 403 from cloud proxy; WebSearch shows no dated Indeed results."
+  },
+  {
+   "site": "Qatar Foundation careers portal",
+   "url": "https://careers.qf.org.qa",
+   "reason": "Host blocked by cloud proxy (careers.qf.org.qa, jobs.qf.org.qa). TES/Teach Away/WebSearch show only closed Aug-2026 QF SEN ads (Awsaj, QA Al Khor, Renad); no Aug-2027 QF SEN ads found yet."
+  },
+  {
+   "site": "Taaleem careers",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/",
+   "reason": "Bayt-powered page renders job list with JavaScript; no listings in static HTML. Known Taaleem inclusion ads (Head of Inclusion, Primary/EYFS Inclusion Teacher) are closed/expired. No Taaleem SEN ad on TES in last 14 days. Check with account in Chrome."
+  },
+  {
+   "site": "Jordan civil-service job ads (applyjobs.spac.gov.jo)",
+   "url": "https://applyjobs.spac.gov.jo",
+   "reason": "Host not resolvable in cloud; an ad from the Higher Council for the Rights of Persons with Disabilities (Independent Living Specialist, BA Special Education) appeared in search but its date could not be verified."
+  },
+  {
+   "site": "الملحقية الثقافية السعودية – عمّان",
+   "url": "",
+   "reason": "No official site URL in sites file; WebSearch found no 2026 recruitment announcement for special education faculty."
+  }
+ ]
+}

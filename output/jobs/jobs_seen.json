@@ -95,7 +95,26 @@
   "u:careers.taaleem.ae/en/job-application": "2026-11-28",
   "t:hrinvest recruiter private client|senior aba therapist|kuwait": "2026-11-28",
   "u:bayt.com/en/kuwait/jobs/senior-aba-therapist-5511233": "2026-11-28",
-  "t2:senior aba therapist|kuwait|hrinvest": "2026-11-28"
+  "t2:senior aba therapist|kuwait|hrinvest": "2026-11-28",
+  "t2:teaching assistant primary|qatar|nord": "2026-11-29",
+  "u:bayt.com/en/qatar/jobs/teaching-assistant-75506524": "2026-11-29",
+  "t:nord anglia al khor naisak|teaching assistant primary|qatar": "2026-11-29",
+  "t:newton british academy barwa campus|special educational needs teacher newton british academy barwa campus aug 2027|qatar": "2026-11-29",
+  "u:tes.com/jobs/vacancy/special-educational-needs-teacher-newton-british-academy-barwa-campus-aug-2027-qatar-2361094": "2026-11-29",
+  "t2:special educational needs teacher newton british academy barwa campus aug 2027|qatar|newton": "2026-11-29",
+  "e:rbaybekman@nbabarwa.com|special educational needs teacher newton british academy barwa campus aug 2027": "2026-11-29",
+  "t:al rayaheen charter bloom education|head of inclusion january 2027|uae": "2026-11-29",
+  "u:tes.com/jobs/vacancy/head-of-inclusion-january-2027-al-ain-2363891": "2026-11-29",
+  "t2:head of inclusion january 2027|uae|rayaheen": "2026-11-29",
+  "t:arcadia british|teaching assistant primary sen department january 2027 start|uae": "2026-11-29",
+  "u:tes.com/jobs/vacancy/teaching-assistant-primary-sen-department-january-2027-start-united-arab-emirates-2363595": "2026-11-29",
+  "t2:teaching assistant primary sen department january 2027 start|uae|arcadia": "2026-11-29",
+  "t:jumeirah english speaking jess|head of inclusion at jess jumeirah primary|uae": "2026-11-29",
+  "t2:head of inclusion at jess jumeirah primary|uae|jumeirah": "2026-11-29",
+  "u:tes.com/jobs/vacancy/head-of-inclusion-at-jess-jumeirah-primary-school-united-arab-emirates-2362972": "2026-11-29",
+  "u:tes.com/jobs/vacancy/inclusion-assistant-january-2027-united-arab-emirates-2361790": "2026-11-29",
+  "t2:inclusion assistant january 2027|uae|cranleigh": "2026-11-29",
+  "t:cranleigh abu dhabi|inclusion assistant january 2027|uae": "2026-11-29"
  },
  "jobs": [
   {
@@ -424,6 +443,54 @@
    "org": "HRInvest (recruiter, private client)",
    "country": "Kuwait",
    "url": "https://www.bayt.com/en/kuwait/jobs/senior-aba-therapist-5511233/",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Teaching Assistant (Primary)",
+   "org": "Nord Anglia International School Al Khor (NAISAK)",
+   "country": "Qatar",
+   "url": "https://www.bayt.com/en/qatar/jobs/teaching-assistant-75506524/",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Special Educational Needs Teacher Newton British Academy Barwa Campus (Aug 2027)",
+   "org": "Newton British Academy, Barwa Campus",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/special-educational-needs-teacher-newton-british-academy-barwa-campus-aug-2027-qatar-2361094",
+   "method": "email"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Head of Inclusion - January 2027",
+   "org": "Al Rayaheen Charter School (Bloom Education)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-january-2027-al-ain-2363891",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Teaching Assistant - Primary SEN Department - January 2027 Start",
+   "org": "Arcadia British School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/teaching-assistant-primary-sen-department-january-2027-start-united-arab-emirates-2363595",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Head of Inclusion at JESS Jumeirah Primary School",
+   "org": "Jumeirah English Speaking School (JESS)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-at-jess-jumeirah-primary-school-united-arab-emirates-2362972",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Inclusion Assistant - January 2027",
+   "org": "Cranleigh Abu Dhabi",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-assistant-january-2027-united-arab-emirates-2361790",
    "method": "website"
   }
  ]

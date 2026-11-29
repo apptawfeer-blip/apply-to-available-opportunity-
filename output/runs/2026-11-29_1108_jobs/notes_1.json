@@ -1,0 +1,67 @@
+{
+ "rejected": [
+  {
+   "title": "Senior ABA Therapist",
+   "org": "HRInvest",
+   "country": "Kuwait",
+   "url": "https://www.bayt.com/en/kuwait/jobs/senior-aba-therapist-5511233/",
+   "posted": "2026-11-19",
+   "reason": "Requires verifiable BCBA/QBA/QASP-S/RBT certification, which he does not hold"
+  },
+  {
+   "title": "SEN-Elementary Special Education/Learning Support Teacher- Dubai UAE -Asap/2027 Start",
+   "org": "Edvectus",
+   "country": "UAE",
+   "url": "https://www.bayt.com/en/uae/jobs/sen-elementary-special-education-learning-support-teacher-dubai-uae-asap-2027-start-75412130/",
+   "reason": "Posted 17 days ago (before 2026-11-15); Edvectus already contacted 26/11 and declined"
+  },
+  {
+   "title": "Primary / Secondary Learning Support Teacher, Muscat - August 2027",
+   "org": "Edvectus",
+   "country": "Oman",
+   "url": "https://www.bayt.com/en/oman/jobs/primary-learning-support-teacher-muscat-august-2027-75391298/",
+   "reason": "Posted 24 days ago (outside 14-day window); Edvectus already declined"
+  },
+  {
+   "title": "Early Years Inclusion Teacher - Cover Role / Inclusion Teacher (Aug 2027)",
+   "org": "The Arbor School",
+   "country": "UAE",
+   "url": "https://www.bayt.com/en/uae/jobs/early-years-inclusion-teacher-cover-role-immediate-start-to-jul-2027-75410612/",
+   "reason": "Posted 17-30 days ago (outside 14-day window)"
+  },
+  {
+   "title": "Teaching Assistant (UAE National) roles (GEMS Cambridge Abu Dhabi, Cranleigh, Al Mushrif)",
+   "org": "GEMS / Aldar",
+   "country": "UAE",
+   "url": "https://www.bayt.com/en/uae/jobs/teaching-assistant-uae-national-gems-cambridge-international-school-abu-dhabi-jan-2027-75511726/",
+   "reason": "UAE nationals only"
+  }
+ ],
+ "login_needed": [
+  {
+   "site": "Indeed",
+   "url": "https://qa.indeed.com/jobs?q=special+education&fromage=14",
+   "reason": "HTTP 403 from cloud network; WebSearch surfaced no Indeed listings"
+  },
+  {
+   "site": "Nord Anglia careers portal",
+   "url": "https://careers.nordangliaeducation.com",
+   "reason": "Host not allowed in cloud network (DNS blocked); Nord Anglia Gulf jobs checked via Bayt only"
+  },
+  {
+   "site": "Aldar Education careers (Oracle Cloud portal)",
+   "url": "https://www.aldaracademies.com/join-our-team/",
+   "reason": "Join page lists no vacancies, links to external Oracle portal; Aldar checked via Bayt and Teach Away"
+  },
+  {
+   "site": "Qatar MoE tawtheef",
+   "url": "https://tawtheef.edu.gov.qa",
+   "reason": "HTTP 406; no current special-education announcement found by search"
+  },
+  {
+   "site": "Teacher Horizons / Talentmate",
+   "url": "https://www.teacherhorizons.com",
+   "reason": "Hosts not allowed in cloud network"
+  }
+ ]
+}
