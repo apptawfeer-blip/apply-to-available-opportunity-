@@ -1,0 +1,142 @@
+{
+ "rejected": [
+  {
+   "title": "Inclusion Teacher",
+   "org": "Dubai English Speaking Schools - Academic City",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-united-arab-emirates-2363657",
+   "posted": "2026-11-26",
+   "reason": "Requires PGCE or equivalent PLUS QTS certification and 3 yrs UK-curriculum teaching; he has no QTS."
+  },
+  {
+   "title": "Head of Inclusion",
+   "org": "The British International School of Jeddah",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-saudi-arabia-2361566",
+   "posted": "2026-11-19",
+   "reason": "Requires recognised teaching qualification with QTS and NASENCO-type qualification; he has no QTS."
+  },
+  {
+   "title": "Head of Inclusion and SENCO (UAE Based Candidates only)",
+   "org": "The Scholars School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-and-senco-uae-based-candidates-only-united-arab-emirates-2363640",
+   "posted": "2026-11-26",
+   "reason": "UAE-based candidates only; he is based in Jordan."
+  },
+  {
+   "title": "Associate Headteacher for Inclusion",
+   "org": "Jumeirah English Speaking School (JESS)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/associate-headteacher-for-inclusion-united-arab-emirates-2363940",
+   "posted": "2026-11-28",
+   "reason": "Senior leadership: whole-school strategy and line-managing leaders; beyond his profile (no QTS stated though). Closing 2027-01-03, user may decide."
+  },
+  {
+   "title": "Intervention / Nurture Teacher - Years 7 & 8",
+   "org": "Kings' School Nad Al Sheba",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/intervention-nurture-teacher-years-7-and-8-ksnas-ay27-28-dubai-uae-2363859",
+   "posted": "2026-11-27",
+   "reason": "Essential: recent UK KS2 or secondary English/Maths teaching plus recognised teaching qualification; literacy/numeracy role, closes 2026-12-03."
+  },
+  {
+   "title": "Senior Inclusion Teacher / Pre-Prep Inclusion Teacher / Alternative Provision Teacher - August 2027",
+   "org": "Queen Elizabeth's School, Dubai Sports City",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/senior-inclusion-teacher-august-2027-united-arab-emirates-2359524",
+   "posted": "2026-11-13",
+   "reason": "Posted ~17 days ago, outside 14-day window (also 2360067, 2360072; close 9-10 Dec)."
+  },
+  {
+   "title": "Inclusion Assistant",
+   "org": "Doha Academy",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-assistant-qatar-2349650",
+   "posted": "2026-10-05",
+   "reason": "Posted 56 days ago (outside window); closes 2026-12-03."
+  },
+  {
+   "title": "SEN Teacher - August 2027",
+   "org": "Harrow International School - Abu Dhabi",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/sen-teacher-august-2027-united-arab-emirates-2356723",
+   "posted": "2026-11-03",
+   "reason": "Posted 27 days ago (outside window)."
+  },
+  {
+   "title": "SEN Assistant Teacher",
+   "org": "Dubai Center for Special Needs",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/sen-assistant-teacher-united-arab-emirates-2356395",
+   "posted": "2026-11-02",
+   "reason": "Posted 28 days ago (outside window); closes 2026-12-03. Good-fit org though."
+  },
+  {
+   "title": "Learning Support Teacher",
+   "org": "British School Dhahran",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-saudi-arabia-2358311",
+   "posted": "2026-11-08",
+   "reason": "Posted 22 days ago (outside window)."
+  },
+  {
+   "title": "Deputy SENDCo / Inclusion Lead",
+   "org": "Reigate Grammar School Riyadh",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/deputy-sendco-inclusion-lead-saudi-arabia-2347942",
+   "posted": "2026-09-29",
+   "reason": "Posted 62 days ago (outside window)."
+  },
+  {
+   "title": "Assistant Teacher for Special Classes (Dubai & Northern Emirates)",
+   "org": "UAE Ministry of Education",
+   "country": "UAE",
+   "url": "https://careers.moe.gov.ae/en/uae/jobs/assistant-teacher-for-special-classes-dubai-northern-emirates-1100008867/",
+   "posted": "2026-01-29",
+   "reason": "Posted Jan 2026 (outside window); open-ended; age limit 40. Other MoE SpEd posts found have expired."
+  }
+ ],
+ "login_needed": [
+  {
+   "site": "Naukrigulf",
+   "reason": "HTTP 503 from cloud; only search-result snippets seen (undated SEN listings Kuwait/Bahrain/Oman via Edvectus/Teach Away)"
+  },
+  {
+   "site": "LinkedIn Jobs",
+   "reason": "Blocked from cloud; WebSearch returned no LinkedIn job pages"
+  },
+  {
+   "site": "GEMS careers (careers.gemseducation.com)",
+   "reason": "Search results are JS-rendered (Loading...); only homepage latest 10 seen (no SEN). Possible open: Inclusion Lead / Inclusion Teacher immediate start (IDs 5481430, 5481468) - date unverified"
+  },
+  {
+   "site": "UAE MOE careers (careers.moe.gov.ae)",
+   "reason": "Search page JS-rendered; individual pages open but indexed SpEd posts are expired"
+  },
+  {
+   "site": "SEK International School Qatar (teamtailor)",
+   "reason": "Opened fine: 'No open positions right now'"
+  },
+  {
+   "site": "expat.com",
+   "reason": "DNS blocked; leads: Shadow Teacher / LSA Riyadh (707106, 706857) unverified"
+  },
+  {
+   "site": "jobxdubai.com",
+   "reason": "DNS blocked; lead: Special Minds LSA/Shadow Teacher Kuwait City (LinkedIn 4483019423) unverified"
+  },
+  {
+   "site": "sabbar.com",
+   "reason": "DNS blocked; leads: Saudi learning-difficulties teacher posts (Riyadh Specialized Rehabilitation Center, Makkah day-care, Dammam, Sharurah) undated/unverified"
+  },
+  {
+   "site": "GulfTalent / Indeed",
+   "reason": "Blocked from cloud"
+  },
+  {
+   "site": "TES",
+   "reason": "Opened fine; location filter and pagination ignored by fetch, subject-country browse pages return 0; used keyword+city searches instead"
+  }
+ ]
+}

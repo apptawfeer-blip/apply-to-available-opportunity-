@@ -1,0 +1,113 @@
+{
+ "rejected": [
+  {
+   "title": "Senior ABA Therapist",
+   "org": "HRInvest",
+   "country": "Kuwait",
+   "url": "https://www.bayt.com/en/kuwait/jobs/senior-aba-therapist-5511233/",
+   "reason": "Requires verifiable BCBA/QBA/QASP-S/RBT certification, which he lacks"
+  },
+  {
+   "title": "Psychosocial Senior Counselor",
+   "org": "Jordan River Foundation",
+   "country": "Jordan",
+   "url": "https://www.bayt.com/en/jordan/jobs/psychosocial-senior-counselor-5395743/",
+   "reason": "Requires BA/MA in Psychology or Counselling plus clinical/counselling practice licence"
+  },
+  {
+   "title": "Inclusion Assistant (3 posts: Virginia American School, Yas American Academy, Abdulla Bin Otaiba)",
+   "org": "Aldar Education",
+   "country": "UAE",
+   "url": "https://www.bayt.com/en/uae/jobs/inclusion-assistant-abdulla-bin-otaiba-charter-school-uaen-75501317/",
+   "reason": "UAE Nationals only"
+  },
+  {
+   "title": "Teaching Assistant (UAE National) posts",
+   "org": "GEMS / Aldar",
+   "country": "UAE",
+   "url": "https://www.bayt.com/en/uae/jobs/teaching-assistant-emirati-national-75505947/",
+   "reason": "UAE Nationals only, and not SEN"
+  },
+  {
+   "title": "SEN-Elementary Special Education/Learning Support Teacher Dubai; Primary/Secondary Learning Support Teacher Muscat",
+   "org": "Edvectus",
+   "country": "UAE/Oman",
+   "url": "https://www.bayt.com/en/uae/jobs/sen-elementary-special-education-learning-support-teacher-dubai-uae-asap-2027-start-75412130/",
+   "reason": "Posted 18-25 days ago (before 2026-11-16); also Edvectus already contacted and declined 26/11"
+  },
+  {
+   "title": "Early Years Inclusion Teacher - Cover Role; Learning Support Assistant - Inclusion",
+   "org": "The Arbor School",
+   "country": "UAE",
+   "url": "https://www.bayt.com/en/uae/jobs/early-years-inclusion-teacher-cover-role-immediate-start-to-jul-2027-75410612/",
+   "reason": "Posted 16-18 days ago (before 2026-11-16)"
+  },
+  {
+   "title": "Teacher of Learning Difficulties",
+   "org": "Riyadh Specialized Rehabilitation Center",
+   "country": "Saudi",
+   "url": "https://sabbar.com/en/jobs/c-riyadh-r-teacher-of-learning-difficulties/id-bb95f1af-52cc-4849-8095-ef59513c154d",
+   "reason": "Saudi nationals only; posting date unknown"
+  },
+  {
+   "title": "Special Education Specialist / Early Intervention Specialist (Ajman)",
+   "org": "UAE Ministry of Education",
+   "country": "UAE",
+   "url": "https://careers.moe.gov.ae/en/uae/jobs/special-education-specialist-1100018869/",
+   "reason": "Closed (posted Apr/May 2026)"
+  },
+  {
+   "title": "SEN Teacher (Emirati) Al Ain",
+   "org": "via Bayt",
+   "country": "UAE",
+   "url": "https://bayt.com/en/uae/jobs/sen-teacher-emirati-special-educational-needs-al-ain-72315797",
+   "reason": "Emirati nationals only and from 2025"
+  },
+  {
+   "title": "Learning Support / SEN roles (QAK, QAD, Doha Academy, Hamilton, Al Jazeera Academy, Teach Away Qatar)",
+   "org": "Various",
+   "country": "Qatar",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/qak-learning-support-teacher-primary-school",
+   "reason": "Closed or deadlines passed (2025/early 2026)"
+  },
+  {
+   "title": "ALDAR Education UAE Teacher Recruitment Event AY27/28",
+   "org": "Aldar Education",
+   "country": "UAE",
+   "url": "https://www.bayt.com/en/uae/jobs/aldar-education-uae-teacher-recruitment-event-ay27-28-75501288/",
+   "reason": "Invite-only event, subjects listed exclude SEN; not a vacancy"
+  }
+ ],
+ "login_needed": [
+  {
+   "site": "Nord Anglia Education careers",
+   "url": "https://careers.nordangliaeducation.com",
+   "reason": "Host blocked in cloud (DNS not allowed); no recent Gulf SEN ads found via search"
+  },
+  {
+   "site": "Indeed",
+   "url": "https://profile.indeed.com",
+   "reason": "Blocked from cloud; not searched directly"
+  },
+  {
+   "site": "Qatar MoEHE Tawtheef",
+   "url": "https://tawtheef.edu.gov.qa",
+   "reason": "HTTP 406 from cloud; check manually"
+  },
+  {
+   "site": "Aldar Academies Oracle portal",
+   "url": "https://fa-etxx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+   "reason": "JS portal; Aldar jobs read via Bayt mirror instead"
+  },
+  {
+   "site": "GulfTalent",
+   "url": "https://www.gulftalent.com",
+   "reason": "HTTP 403 from cloud"
+  },
+  {
+   "site": "UAE MOE careers",
+   "url": "https://careers.moe.gov.ae/en/uae/jobs/",
+   "reason": "Listing page loads via JS; no current list visible"
+  }
+ ]
+}
