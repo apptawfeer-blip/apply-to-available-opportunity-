@@ -276,13 +276,13 @@ def offices(a):
     print(json.dumps({"selected": len(pick), "first_contact_left": len(first), "reminders_due": len(again), "total_confirmed": len(rows)}, ensure_ascii=False))
 
 
-INTL_OFFICE = re.compile(r"seekteachers|edvectus|teach\s*away|international school|\bIB\b", re.I)
+INTL_OFFICE = re.compile(r"seekteachers|edvectus|teach\s*away|international school|\bIB\b|qatar foundation|مؤسسة قطر|qf\.org\.qa|qatar academy", re.I)
 
 
 def _office_kind(o):
     """(intl, school): international agencies/schools get English; a school listed among the offices gets the NoPhD CV."""
     txt = " ".join(str(o.get(k) or "") for k in ("org", "website", "type"))
-    school = any(w in str(o.get(k) or "") for k in ("type", "org") for w in ("مدرسة", "مدارس", "جامعة", "كلية", "أكاديمية")) or re.search(r"\.edu\b|\.sch\b", str(o.get("to") or "")) is not None or re.search(r"\bschool|universit|college", txt, re.I) is not None
+    school = any(w in str(o.get(k) or "") for k in ("type", "org") for w in ("مدرسة", "مدارس", "جامعة", "كلية", "أكاديمية")) or re.search(r"\.edu\b|\.sch\b", str(o.get("to") or "")) is not None or re.search(r"\bschool|universit|college|academy", txt, re.I) is not None
     return o["country"] == "International" or bool(INTL_OFFICE.search(txt)), school
 
 
