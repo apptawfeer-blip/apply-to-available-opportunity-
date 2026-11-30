@@ -421,7 +421,7 @@
   "date": "2026-11-29",
   "run": "2026-11-29-0000-offices2",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "International",
   "row": null,
   "name": "anzuk Education",
@@ -433,7 +433,9 @@
   "cv": "Full",
   "type": "مكتب توظيف",
   "send_day": 0,
-  "sent_date": "2026-11-29"
+  "sent_date": "2026-11-29",
+  "reply_date": "Mon, 30 No",
+  "reply_subject": "Re: CV – Special Education Specialist | Amer AlSaaideh"
  },
  {
   "date": "2026-11-29",
