@@ -1,0 +1,20 @@
+{
+ "rejected": [
+  {"title": "وظائف شاغرة للمواطنين (مسقط/صلالة)", "org": "وزارة العمل - سلطنة عُمان", "country": "Oman", "url": "https://x.com/Labour_OMAN/status/2116748093345632755", "posted": "2026-11-01", "reason": "For Omani citizens only; before 2026-11-16; applications closed 2026-11-14"},
+  {"title": "معلمة تربية خاصة وأخصائيات (مركز رواد التأهيل - جنوب الرياض)", "org": "مركز رواد التأهيل", "country": "Saudi", "url": "https://x.com/iHR_80/status/2080030720701939936", "posted": "2026-07-22", "reason": "Saudi nationality required; female only; older than 14 days"},
+  {"title": "أخصائية تربية خاصة (دوام مسائي)", "org": "مركز عبور للرعاية النهارية - فرع نمار، الرياض", "country": "Saudi", "url": "https://x.com/abdalah_hr/status/1995581356316000421", "posted": "2025-12-01", "reason": "Saudi nationality required; female; ~1 year old"},
+  {"title": "معلم تربية خاصة (مسار النطق والتخاطب)", "org": "مجمع الأمير سلطان للتأهيل / جمعية إيفاء", "country": "Saudi", "url": "https://x.com/PSRC_KSA/status/1953812601621594531", "posted": "2025-08-08", "reason": "Saudi nationality required; speech-therapy track; old"},
+  {"title": "معلمة تربية خاصة (الدمام)", "org": "unnamed (wadhefaplus post)", "country": "Saudi", "url": "https://x.com/wadhefaplus/status/2029642603474399656", "posted": "2026-03-05", "reason": "Older than 14 days; female role"},
+  {"title": "معلم/معلمة ظل (الخبر - الدمام - الجبيل)", "org": "unnamed (Fahad_Y2 post)", "country": "Saudi", "url": "https://x.com/Fahad_Y2/status/1985299075734855953", "posted": "2025-11-03", "reason": "~1 year old"},
+  {"title": "معلمة تربية خاصة (فترة مسائية)", "org": "مركز روّاد التمكين للرعاية النهارية، الطائف", "country": "Saudi", "url": "https://x.com/Taifjobs1/status/1985832904874766839", "posted": "2025-11-04", "reason": "~1 year old; female role"},
+  {"title": "أخصائي تعديل سلوك وتخصصات تأهيلية", "org": "عيادات رفاه التخصصية (مستقر)، بريدة", "country": "Saudi", "url": "https://x.com/af_6y/status/2022035642356809880", "posted": "2026-02-12", "reason": "Older than 14 days"},
+  {"title": "Shadow teacher for 3-year-old with ADHD (nursery hours)", "org": "Private family (Dubai Shadow Teachers group)", "country": "UAE", "url": "https://www.facebook.com/p/Dubai-Shadow-Teachers-100057209060270/", "posted": "", "reason": "Undated; requires own valid UAE visa and transport; private family 1:1 role"},
+  {"title": "Educators incl. Special Education / SEN (Dubai, Abu Dhabi)", "org": "ARC International Exchange (recruiter, via TikTok)", "country": "UAE", "url": "https://www.tiktok.com/discover/teacher-in-dubai", "posted": "", "reason": "No verifiable post date (page updated 2026-10-05); recruiter aggregator, not a specific vacancy"}
+ ],
+ "login_needed": [
+  {"site": "x.com", "url": "https://x.com/SPEDTeachers", "reason": "x.com not reachable from this cloud session (DNS blocked); X profile timelines (SPEDTeachers, qa_teaching_job, kuwait_teaching, careers_oman, jobs_km, shadow_teachers) need login/browser to see latest posts"},
+  {"site": "facebook.com", "url": "https://www.facebook.com/p/Dubai-Shadow-Teachers-100057209060270/", "reason": "Facebook group/page feeds (Dubai Shadow Teachers, Shadow Teachers Abu Dhabi, Teaching Jobs in Gulf, وظائف تربوية في مدارس الامارات, وظائف مدرسين فى الكويت, فرص العمل بدولة قطر) require login to view recent posts and dates"},
+  {"site": "instagram.com", "url": "https://www.instagram.com/teachingarounddubai/", "reason": "Instagram accounts (teachingarounddubai, qatar_teaching_advertisements, careers.om, part_time_bahrain, autism.teachers) require login to view post dates"},
+  {"site": "tiktok.com", "url": "https://www.tiktok.com/discover/teaching-job-vacancy-in-uae", "reason": "TikTok discover pages are aggregates without reliable post dates; individual videos need app/login"}
+ ]
+}
