@@ -114,7 +114,38 @@
   "u:tes.com/jobs/vacancy/head-of-inclusion-at-jess-jumeirah-primary-school-united-arab-emirates-2362972": "2026-11-29",
   "u:tes.com/jobs/vacancy/inclusion-assistant-january-2027-united-arab-emirates-2361790": "2026-11-29",
   "t2:inclusion assistant january 2027|uae|cranleigh": "2026-11-29",
-  "t:cranleigh abu dhabi|inclusion assistant january 2027|uae": "2026-11-29"
+  "t:cranleigh abu dhabi|inclusion assistant january 2027|uae": "2026-11-29",
+  "t2:sen teacher|uae|horizon": "2026-11-30",
+  "u:teachaway.com/teaching-jobs-abroad/sen-teacher-kindergarten-inclusion": "2026-11-30",
+  "t:horizon private american branch|sen teacher|uae": "2026-11-30",
+  "e:careers@hpsbranch.com|sen teacher": "2026-11-30",
+  "u:bayt.com/en/uae/jobs/aba-therapist-school-home-program-75524173": "2026-11-30",
+  "t2:aba therapist home program|uae|business": "2026-11-30",
+  "t:business umbrella|aba therapist home program|uae": "2026-11-30",
+  "t:jumeira baccalaureate taaleem|primary senco august 2027|uae": "2026-11-30",
+  "t2:primary senco august 2027|uae|jumeira": "2026-11-30",
+  "u:careers.taaleem.ae/en/uae/jobs/primary-senco-august-2027-1100021665": "2026-11-30",
+  "t:harrow dubai taaleem|individual learning support assistant ilsa january 2027 year 1 student|uae": "2026-11-30",
+  "u:careers.taaleem.ae/en/uae/jobs/individual-learning-support-assistant-ilsa-january-2027-1100021757": "2026-11-30",
+  "t2:individual learning support assistant ilsa january 2027 year 1 student|uae|harrow": "2026-11-30",
+  "t:harrow dubai taaleem|individual learning support assistant ilsa january 2027 year 5 student|uae": "2026-11-30",
+  "t2:individual learning support assistant ilsa january 2027 year 5 student|uae|harrow": "2026-11-30",
+  "u:careers.taaleem.ae/en/uae/jobs/individual-learning-support-assistant-ilsa-january-2027-1100021758": "2026-11-30",
+  "t:jumeira baccalaureate taaleem|inclusion teacher january 2027|uae": "2026-11-30",
+  "u:tes.com/jobs/vacancy/inclusion-teacher-january-2027-united-arab-emirates-2363225": "2026-11-30",
+  "t2:inclusion teacher january 2027|uae|jumeira": "2026-11-30",
+  "u:tes.com/jobs/vacancy/individual-learning-support-assistant-united-arab-emirates-2361497": "2026-11-30",
+  "t2:individual learning support assistant|uae|repton": "2026-11-30",
+  "t:repton al barsha|individual learning support assistant|uae": "2026-11-30",
+  "t2:sendco january start|uae|rabeeh": "2026-11-30",
+  "t:al rabeeh|sendco january start|uae": "2026-11-30",
+  "u:tes.com/jobs/vacancy/sendco-january-start-abu-dhabi-2364394": "2026-11-30",
+  "u:tes.com/jobs/vacancy/learning-support-assistant-secondary-dubai-uae-2363857": "2026-11-30",
+  "t2:learning support assistant secondary|uae|kings": "2026-11-30",
+  "t:kings nad al sheba|learning support assistant secondary|uae": "2026-11-30",
+  "t2:learning support assistant|uae|brighton": "2026-11-30",
+  "t:brighton college dubai|learning support assistant|uae": "2026-11-30",
+  "u:tes.com/jobs/vacancy/learning-support-assistant-dubai-2281509": "2026-11-30"
  },
  "jobs": [
   {
@@ -491,6 +522,86 @@
    "org": "Cranleigh Abu Dhabi",
    "country": "UAE",
    "url": "https://www.tes.com/jobs/vacancy/inclusion-assistant-january-2027-united-arab-emirates-2361790",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "SEN Teacher",
+   "org": "Horizon Private School - American Branch",
+   "country": "UAE",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/sen-teacher-kindergarten-inclusion",
+   "method": "email"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "ABA Therapist - School / Home Program",
+   "org": "Business Umbrella",
+   "country": "UAE",
+   "url": "https://www.bayt.com/en/uae/jobs/aba-therapist-school-home-program-75524173/",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Primary SENCO - August 2027",
+   "org": "Jumeira Baccalaureate School (Taaleem)",
+   "country": "UAE",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/primary-senco-august-2027-1100021665/",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Individual Learning Support Assistant (ILSA) - January 2027 (Year 1 student)",
+   "org": "Harrow International School Dubai (Taaleem)",
+   "country": "UAE",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/individual-learning-support-assistant-ilsa-january-2027-1100021757/",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Individual Learning Support Assistant (ILSA) - January 2027 (Year 5 student)",
+   "org": "Harrow International School Dubai (Taaleem)",
+   "country": "UAE",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/individual-learning-support-assistant-ilsa-january-2027-1100021758/",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Inclusion Teacher - January 2027",
+   "org": "Jumeira Baccalaureate School (Taaleem)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-january-2027-united-arab-emirates-2363225",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Individual Learning Support Assistant",
+   "org": "Repton Al Barsha",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/individual-learning-support-assistant-united-arab-emirates-2361497",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "SENDCO - January Start",
+   "org": "Al Rabeeh School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/sendco-january-start-abu-dhabi-2364394",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Learning Support Assistant - Secondary",
+   "org": "Kings' School Nad Al Sheba",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-assistant-secondary-dubai-uae-2363857",
+   "method": "website"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Learning Support Assistant",
+   "org": "Brighton College Dubai",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-assistant-dubai-2281509",
    "method": "website"
   }
  ]

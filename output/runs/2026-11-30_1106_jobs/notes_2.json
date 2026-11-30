@@ -1,0 +1,150 @@
+{
+ "rejected": [
+  {
+   "title": "SEN Teacher - January 2027",
+   "org": "Harrow International School Dubai (Taaleem)",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/sen-teacher-january-2027-1100021708/",
+   "posted": "2026-11-19",
+   "reason": "Essential: degree with UK PGCE or other teaching qualification giving QTS, plus English National Curriculum/IGCSE experience; he has no QTS/PGCE."
+  },
+  {
+   "title": "SENCO - August 2027",
+   "org": "Uptown International School (Taaleem)",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/senco-august-2027-1100021608/",
+   "posted": "2026-11-12",
+   "reason": "Posted before 2026-11-16 (outside 14-day window)."
+  },
+  {
+   "title": "Inclusion Teacher - August 2027 / Inclusion Learning Assistant - August 2027",
+   "org": "Dubai British School - Mira (Taaleem)",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/inclusion-teacher-august-2027-1100021546/",
+   "posted": "2026-11-08",
+   "reason": "Posted before 2026-11-16 (also LA role 1100021548, same date). Open until 2027-01-03 if the user wants older ads."
+  },
+  {
+   "title": "Inclusion Teacher - Maternity Cover - February 2027",
+   "org": "Jebel Ali School (Taaleem)",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/inclusion-teacher-maternity-cover-february-2027-1100021480/",
+   "posted": "2026-11-04",
+   "reason": "Posted before 2026-11-16; expires 2027-01-03."
+  },
+  {
+   "title": "SEN Teacher - August 2027",
+   "org": "Taaleem school, Abu Dhabi",
+   "country": "UAE",
+   "city": "Abu Dhabi",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/sen-teacher-august-2027-1100021424/",
+   "posted": "2026-10-31",
+   "reason": "Posted before 2026-11-16."
+  },
+  {
+   "title": "Seek Teachers SEN/Inclusion listings (SEN Teacher Oman/Kuwait/Saudi/UAE, SENCO Abu Dhabi/Riyadh, Inclusion Teacher RAK/Muscat, Head of Inclusion Dubai/Abu Dhabi)",
+   "org": "Seek Teachers (recruiter)",
+   "country": "UAE",
+   "city": "",
+   "url": "https://www.seekteachers.com/jobs.asp?searchterm=SEN",
+   "posted": "",
+   "reason": "Evergreen recruiter ads: job IDs 39828-63974 vs newest 65127, no posted date, 'ASAP start'; nothing new since yesterday."
+  },
+  {
+   "title": "Akhtaboot: no special-education ads",
+   "org": "Akhtaboot",
+   "country": "Jordan",
+   "city": "",
+   "url": "https://www.akhtaboot.com/en/jordan/jobs",
+   "posted": "",
+   "reason": "Only ~56 live ads site-wide (Jordan 45, KSA 7, Qatar 3, UAE 1), none in special education/inclusion; the only teaching ads are MYP Physics (Ahliyyah-Mutran) and English Teacher (SABIS UAE)."
+  },
+  {
+   "title": "Autism / intellectual disability teachers, Riyadh Specialist Rehabilitation Center; Ajyal Specialist Center (west Riyadh)",
+   "org": "Riyadh rehabilitation centres",
+   "country": "Saudi",
+   "city": "Riyadh",
+   "url": "https://www.wdeftksa.com/sa/jobs/12665.md",
+   "posted": "",
+   "reason": "Saudi nationals only."
+  },
+  {
+   "title": "Special Education Specialist (Sabbar listing 'For Saudis Only')",
+   "org": "Riyadh employer via Sabbar",
+   "country": "Saudi",
+   "city": "Riyadh",
+   "url": "https://sabbar.com/en/jobs/c-riyadh-r-special-education-specialist",
+   "posted": "",
+   "reason": "Saudi nationals only; Sabbar blocked from this cloud so other Sabbar ads' dates could not be verified."
+  },
+  {
+   "title": "Reading Teacher SPED; Special Education Teacher (Participate Learning, Lower Kuskokwim, Life Plus)",
+   "org": "Various (Teach Away)",
+   "country": "UAE",
+   "city": "",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/reading-teacher-sped",
+   "posted": "2026-11-17",
+   "reason": "Outside target countries (Bahamas, USA, remote) and/or require US state licence."
+  }
+ ],
+ "login_needed": [
+  {
+   "title": "Special Education Teacher",
+   "org": "Experts Plus Recruitment Services (for a client)",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "https://www.gulftalent.com/uae/jobs/special-education-teacher-655654",
+   "site": "GulfTalent",
+   "reason": "GulfTalent returns 403 to this cloud. Very high job ID (newer than 643600) so probably posted late Nov, but date not verified. Snippet: Bachelor's in Special Education or related + recognised teaching qualification where applicable. Ref PP000-97664. User's GulfTalent account (registered) needed to check and apply."
+  },
+  {
+   "title": "Special Education Teacher (Arabic Speaker) x2",
+   "org": "Experts Plus Recruitment Services (for a client)",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "https://www.gulftalent.com/uae/jobs/special-education-teacher-arabic-speaker-656158",
+   "site": "GulfTalent",
+   "reason": "Same as above; also https://www.gulftalent.com/uae/jobs/special-education-teacher-arabic-speaker-656157. Ref PP000-97874. Arabic-speaker SEN roles suit him; date unverified (GulfTalent blocked)."
+  },
+  {
+   "title": "Learning Support Teacher",
+   "org": "Al Jazeera Academy Izghawa (Ta'allum Group)",
+   "country": "Qatar",
+   "city": "Doha",
+   "url": "https://www.gulftalent.com/qatar/jobs/learning-support-teacher-638687",
+   "site": "GulfTalent",
+   "reason": "GulfTalent blocked; posting date unknown (ID 638687). Ref PP000-90744, online form. Check in browser."
+  },
+  {
+   "title": "Inclusion Teacher (Jumeira Baccalaureate School, January 2027) / Inclusion Teacher (Repton Al Barsha, January 2027)",
+   "org": "Taaleem / Repton",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "https://www.gulftalent.com/uae/jobs/inclusion-teacher-635363",
+   "site": "GulfTalent",
+   "reason": "GulfTalent blocked; dates unknown. Repton: https://www.gulftalent.com/uae/jobs/inclusion-teacher-638044 ."
+  },
+  {
+   "title": "Instructor - Special & Gifted Education (Fall 2027 start)",
+   "org": "United Arab Emirates University",
+   "country": "UAE",
+   "city": "Al Ain",
+   "url": "https://jobs.uaeu.ac.ae/Postings/PostingDetails/5440",
+   "site": "UAEU jobs portal",
+   "reason": "jobs.uaeu.ac.ae and jobxdubai.com do not resolve from this cloud; posting date and closing date not verified. Requirement per snippets: Master's (PhD preferred) in Special Education; teaching + Special Education Lab duties. Strong lead for a university role (no PhD mention per rule 6)."
+  },
+  {
+   "title": "All GulfTalent and Indeed searches",
+   "org": "GulfTalent / Indeed Gulf",
+   "country": "Qatar",
+   "city": "",
+   "url": "https://qa.indeed.com/jobs?q=special+education",
+   "site": "GulfTalent, Indeed",
+   "reason": "Both return HTTP 403 to this cloud (WebFetch and curl). Only search-engine snippets were used; needs the Chrome search on the user's machine."
+  }
+ ]
+}
