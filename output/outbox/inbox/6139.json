@@ -1,0 +1,10 @@
+{
+ "uid": "6139",
+ "kind": "bounce",
+ "from": "mailer-daemon@googlemail.com",
+ "date": "Sun, 29 Nov 2026 13:16:31 -0800",
+ "subject": "Delivery Status Notification (Delay)",
+ "message_id": "<6b0c962f.a81f24e8.2c6d69.40d2.GMR@mx.google.com>",
+ "in_reply_to": "<179589710746.8136.10297317332811999039@gmail.com>",
+ "text": "** تسليم غير مكتمل ** حدثت مشكلة مؤقتة أثناء تسليم رسالتك إلى futurejob33@gmail.com. سيعاود Gmail المحاولة لمدة 47 من الساعات الإضافية. وسيتم إرسال إشعار لك في حالة إخفاق التسليم نهائيًا. مزيد من المعلومات هنا: https://support.google.com/mail/?p=OverQuotaTemp كان الرد: 452 4.2.2 The recipient's inbox is out of storage space. Please direct the recipient to https://support.google.com/mail/?p=OverQuotaTemp ffacd0b85a97d-4ab60a51db7sor5375955f8f.11 - gsmtp"
+}
