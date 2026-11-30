@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-30 18:59",
+ "generated": "2026-11-30 20:01",
  "quota": {
   "email": {
    "allowed": 30,
    "week": 1,
-   "used": 6
+   "used": 7
   },
   "whatsapp": {
    "allowed": 10,
@@ -13,20 +13,20 @@
   }
  },
  "today": {
-  "email_drafted": 6,
-  "email_sent": 6,
+  "email_drafted": 8,
+  "email_sent": 8,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 24,
+  "email_sent": 26,
   "whatsapp_sent": 0
  },
  "totals": {
   "drafted": 0,
   "queued": 0,
-  "sent": 36,
-  "replied": 3,
+  "sent": 37,
+  "replied": 4,
   "bounced": 0
  },
  "remaining": {
@@ -87,8 +87,8 @@
   },
   {
    "date": "2026-11-30",
-   "email_prepared": 6,
-   "email_sent": 6,
+   "email_prepared": 8,
+   "email_sent": 8,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
@@ -156,6 +156,26 @@
     "sent_date": "2026-11-29",
     "reply_date": "Mon, 30 No",
     "reply_subject": "Re: CV – Special Education Specialist | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-11-30",
+    "run": "2026-11-29-0030-offices3",
+    "channel": "email",
+    "status": "replied",
+    "country": "International",
+    "row": null,
+    "name": "SA Recruitment",
+    "email": "info@sa-recruitment.com",
+    "phone": "",
+    "subject": "CV – Special Education Specialist | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "Full",
+    "type": "مكتب توظيف",
+    "send_day": 0,
+    "sent_date": "2026-11-30",
+    "reply_date": "Mon, 30 No",
+    "reply_subject": "Thanks for your email"
    }
   ]
  },

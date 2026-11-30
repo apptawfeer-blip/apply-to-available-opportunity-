@@ -708,5 +708,41 @@
   "sent_date": "2026-11-30",
   "reply_date": "Mon, 30 No",
   "reply_subject": "Thanks for your email"
+ },
+ {
+  "date": "2026-11-30",
+  "run": "2026-11-29-1730-newsources",
+  "channel": "email",
+  "status": "sent",
+  "country": "International",
+  "row": null,
+  "name": "English Today Recruitment",
+  "email": "hr@englishrecruitment.com",
+  "phone": "",
+  "subject": "CV – Special Education Specialist | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-11-30"
+ },
+ {
+  "date": "2026-11-30",
+  "run": "2026-11-29-1700-fbs",
+  "channel": "email",
+  "status": "sent",
+  "country": "Kuwait",
+  "row": null,
+  "name": "مدرسة المستقبل ثنائية اللغة لذوي الاحتياجات الخاصة / Future Bilingual School for Special Needs",
+  "email": "info@fbs.edu.kw",
+  "phone": "",
+  "subject": "سيرة ذاتية – أخصائي تربية خاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "NoPhD",
+  "type": "مدرسة احتياجات خاصة",
+  "send_day": 0,
+  "sent_date": "2026-11-30"
  }
 ]
