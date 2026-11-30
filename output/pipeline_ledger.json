@@ -598,5 +598,41 @@
   "type": "مكتب توظيف",
   "send_day": 0,
   "sent_date": "2026-11-29"
+ },
+ {
+  "date": "2026-11-30",
+  "run": "2026-11-29-0030-offices3",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": null,
+  "name": "Awsat East",
+  "email": "info@awsateast.com",
+  "phone": "",
+  "subject": "سيرة ذاتية – أخصائي تربية خاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-11-30"
+ },
+ {
+  "date": "2026-11-30",
+  "run": "2026-11-29-0030-offices3",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": null,
+  "name": "Career Pro",
+  "email": "recruitment@careerpro.ae",
+  "phone": "",
+  "subject": "سيرة ذاتية – أخصائي تربية خاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-11-30"
  }
 ]
