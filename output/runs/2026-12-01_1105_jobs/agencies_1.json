@@ -1,0 +1,44 @@
+[
+  {
+    "org": "Jordanian Job Opportunities Recruitment Co (JobJor)",
+    "country": "Jordan",
+    "city": "Amman",
+    "type": "Licensed recruitment office: education department places Jordanian teachers and lecturers in KSA, UAE and Qatar",
+    "website": "https://jobjor.com/education-department/",
+    "email": "hr@jobjor.com",
+    "source": "https://www.linkedin.com/company/jobjor",
+    "evidence": "Company posts (LinkedIn/X @jobs_jor) ask candidates to send their CV to hr@jobjor.com. Site says: 'specialized education recruitment solutions for schools, universities... across Saudi Arabia, UAE, and Qatar'",
+    "confirmed_on_own_page": false,
+    "recruits_teachers": true,
+    "fee_free": null,
+    "note": "LinkedIn says 'Accredited to the Saudi Consular Cultural Attaché in Jordan'; founded 1998 (Khuloud Al Qaisi). Seen only in search snippets of its LinkedIn/X posts; jobjor.com is blocked here. POSSIBLE DUPLICATE: recruitment_offices.xlsx row 19 'تسويق الكفاءات الأردنية' already lists eng@jobjor.com (unverified) as its email, so JobJor may be that same office. Run log_tool check on 'jobjor' before writing. Posts also mention medical@ and eng@ for other sectors; hr@ is the general CV address."
+  },
+  {
+    "org": "Arabian Gulf Recruitment Company (Jordan)",
+    "country": "Jordan",
+    "city": "Amman",
+    "type": "Recruitment agency/headhunter placing Jordanian staff in GCC; lists an Educational sector",
+    "website": "http://arabian-gulf.net",
+    "email": "edu@arabian-gulf.net",
+    "source": "https://www.dubai-forever.com/recruitment-agencies-jordan.html",
+    "evidence": "Directory listing: 'Educational jobs: edu@arabian-gulf.net' (also med@arabian-gulf.net, eng@arabian-gulf.net). LinkedIn: recruitment across 'Educational, Information Technology, Engineering...'; 'Jordan/Palestine manpower to GCC'",
+    "confirmed_on_own_page": false,
+    "recruits_teachers": true,
+    "fee_free": null,
+    "note": "Third-party directory (CV-writing site), possibly dated; one search summary said the line sat next to a Mazaya entry, but the domain matches the Arabian Gulf company. LinkedIn: https://www.linkedin.com/company/arabian-gulf-recruitment-comany-in-jordan . Needs a check on arabian-gulf.net plus MX before use (verify: risky). Not checked against the MoL licence list (mol.gov.jo blocked)."
+  },
+  {
+    "org": "DOROOB HR Consulting & Recruitment",
+    "country": "Jordan",
+    "city": "Amman (Tla'a Al Ali / Umm Al Summaq / Khalda)",
+    "type": "HR consultancy and recruitment; Saudi work-visa processing; mostly medical, engineering and admin roles",
+    "website": "https://www.linkedin.com/company/doroob-hr-consulting",
+    "email": "cv@doroob.com.jo",
+    "source": "https://jo.linkedin.com/company/doroob-hr-consulting",
+    "evidence": "Company LinkedIn posts for Amman/Riyadh vacancies: candidates are asked to send their CVs to cv@doroob.com.jo (repeated in many 2026 job ads)",
+    "confirmed_on_own_page": false,
+    "recruits_teachers": false,
+    "fee_free": null,
+    "note": "Low priority: real, active company domain, but I found no evidence it places teachers or special-education staff. Founded 2017. Include only to fill the queue if needed."
+  }
+]
