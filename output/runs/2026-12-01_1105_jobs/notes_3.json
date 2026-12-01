@@ -1,0 +1,117 @@
+{
+ "rejected": [
+  {
+   "title": "Head - Inclusion - Pearl British Academy - AY27/28",
+   "org": "Pearl British Academy (Aldar Academies), Abu Dhabi",
+   "url": "https://www.tes.com/jobs/vacancy/head-inclusion-pearl-british-academy-ay27-28-abu-dhabi-2363934",
+   "reason": "Mandatory 6+ years teaching Psychology + PGCE and multiple international schools; Amer doesn't meet"
+  },
+  {
+   "title": "Inclusion Teacher",
+   "org": "Sharjah English School",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-sharjah-english-school-uae-united-arab-emirates-2360459",
+   "reason": "Requires BEd with QTS or BA (primary subject) + PGCE; UK DBS/equivalent"
+  },
+  {
+   "title": "Primary Head of Inclusion (SENCO)",
+   "org": "Sharjah English School",
+   "url": "https://www.tes.com/jobs/vacancy/primary-head-of-inclusion-senco-sharjah-english-school-uae-united-arab-emirates-2360450",
+   "reason": "Requires BEd with QTS or BA + PGCE"
+  },
+  {
+   "title": "Head of Inclusion",
+   "org": "The British International School of Jeddah",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-saudi-arabia-2361566",
+   "reason": "QTS required (PGCE/B.Ed with QTS) + NASENCO-type award"
+  },
+  {
+   "title": "Support for Learning Teacher (Primary School) - Al Hamra - August 2027",
+   "org": "British International School Riyadh",
+   "url": "https://www.tes.com/jobs/vacancy/support-for-learning-teacher-primary-school-al-hamra-required-august-2027-saudi-arabia-2364022",
+   "reason": "UK or UK-recognised teaching qualification required (senior-school version already known)"
+  },
+  {
+   "title": "Special Education Needs Coordinator (SENCO) - August 2027 (Female Only)",
+   "org": "Downe House Riyadh",
+   "url": "https://www.tes.com/jobs/vacancy/special-education-needs-coordinator-senco-august-2027-female-only-saudi-arabia-2364483",
+   "reason": "Female only"
+  },
+  {
+   "title": "Head of Inclusion and SENCO (UAE Based Candidates only)",
+   "org": "The Scholars School",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-and-senco-uae-based-candidates-only-united-arab-emirates-2363640",
+   "reason": "UAE-based candidates only"
+  },
+  {
+   "title": "HLTA for Learning Support - Local Hire",
+   "org": "Sherborne School Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/hlta-for-learning-support-local-hire-qatar-2361075",
+   "reason": "Local hire only (Amer not currently resident in Qatar); assistant-level role"
+  },
+  {
+   "title": "Inclusion Mentor",
+   "org": "Citizens School, Dubai",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-mentor-citizens-school-dubai-uae-dubai-2357052",
+   "reason": "Posted ~27 days ago (outside 14-day window). Note: good fit (BA/MA SpEd, 3 yrs), open until 2026-12-30, apply via Schrole with CV+photo+cover letter+form"
+  },
+  {
+   "title": "Deputy SENDCo / Inclusion Lead",
+   "org": "Reigate Grammar School Riyadh",
+   "url": "https://www.tes.com/jobs/vacancy/deputy-sendco-inclusion-lead-saudi-arabia-2347942",
+   "reason": "Posted 63 days ago (outside 14-day window)"
+  },
+  {
+   "title": "Inclusion Teacher - January 2027",
+   "org": "GEMS Al Barsha National School",
+   "url": "https://careers.gemseducation.com/en/uae/jobs/inclusion-teacher-january-2027-5491082/",
+   "reason": "Posted 2026-10-06 (outside window); closes 2026-12-05; asks UK-approved inclusion qualification + PGCE"
+  },
+  {
+   "title": "SEN Teacher",
+   "org": "Doha British School (Ain Khaled)",
+   "url": "https://www.tes.com/jobs/vacancy/sen-teacher-ad-dawhah-2343827",
+   "reason": "Expired (closed 2026-10-13)"
+  },
+  {
+   "title": "Special Education Specialist",
+   "org": "UAE Ministry of Education (Ajman)",
+   "url": "https://careers.moe.gov.ae/en/uae/jobs/special-education-specialist-1100018869/",
+   "reason": "Expired 2026-06-28; MOE special-ed teacher posts for UAE nationals"
+  }
+ ],
+ "login_needed": [
+  {
+   "site": "Naukrigulf",
+   "note": "Not signed in; search pages return 503 to fetch, m.naukrigulf.com blocked by network; indexed listings all from 2025/early 2026 (jid dates), none in 14-day window"
+  },
+  {
+   "site": "LinkedIn Jobs",
+   "note": "Guest API 429; qa.linkedin.com blocked by network; no sign-in used. Search snippets returned no dated recent SEN posts beyond those already known"
+  }
+ ],
+ "failed": [
+  {
+   "site": "GEMS Education careers",
+   "url": "https://careers.gemseducation.com/en/job-search-results/?keyword=inclusion",
+   "reason": "Search results are JS-rendered (empty). Homepage showed latest 10 jobs (none SEN). Individual job pages are fetchable."
+  },
+  {
+   "site": "UAE MOE careers",
+   "url": "https://careers.moe.gov.ae",
+   "reason": "JS-rendered, no listings visible; only expired special-ed post found via search"
+  },
+  {
+   "site": "SEK International School Qatar",
+   "url": "https://sekqatar.teamtailor.com/jobs",
+   "reason": "No open positions right now (not an error)"
+  },
+  {
+   "site": "gulftalent.com",
+   "reason": "403 on job pages"
+  },
+  {
+   "site": "jobxdubai.com, learn4good.com, m.naukrigulf.com, qa.linkedin.com",
+   "reason": "Hosts not allowed in session network"
+  }
+ ]
+}

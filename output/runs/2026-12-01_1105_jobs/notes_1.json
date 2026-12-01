@@ -1,0 +1,86 @@
+{
+ "rejected": [
+  {
+   "title": "Deputy SENDCo / Inclusion Lead",
+   "org": "Reigate Grammar School Riyadh",
+   "url": "https://www.tes.com/jobs/vacancy/deputy-sendco-inclusion-lead-saudi-arabia-2347942",
+   "reason": "Posting date not shown; Tes ID (2347942 vs ~2364750 today) suggests ~3 weeks old, outside 14-day window. Otherwise a good fit: start 04/01/2027, closes 30/12/2026, 5 yrs SEN required, apply via Schrole. Main agent may decide."
+  },
+  {
+   "title": "SEN-Elementary Special Education/Learning Support Teacher - Dubai",
+   "org": "Edvectus",
+   "url": "https://www.bayt.com/en/uae/jobs/sen-elementary-special-education-learning-support-teacher-dubai-uae-asap-2027-start-75412130/",
+   "reason": "Posted 19 days ago (>14 days)"
+  },
+  {
+   "title": "Early Years Inclusion Teacher - Cover Role",
+   "org": "The Arbor School",
+   "url": "https://www.bayt.com/en/uae/jobs/early-years-inclusion-teacher-cover-role-immediate-start-to-jul-2027-75410612/",
+   "reason": "Posted 19 days ago (>14 days)"
+  },
+  {
+   "title": "Secondary / Primary Learning Support Teacher, Muscat - August 2027",
+   "org": "Edvectus",
+   "url": "https://www.bayt.com/en/oman/jobs/secondary-learning-support-teacher-muscat-august-2027-75391035/",
+   "reason": "Posted 26 days ago (>14 days)"
+  },
+  {
+   "title": "SEN/Inclusion Teacher",
+   "org": "Liwa International School - Al Qattara",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/seninclusion-teacher",
+   "reason": "No longer accepting applications"
+  },
+  {
+   "title": "Autism Teacher",
+   "org": "Qatar Foundation S4 Schools (Renad Academy)",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/autism-teacher",
+   "reason": "Closed (deadline 10/12/2025, no longer accepting applications)"
+  },
+  {
+   "title": "SEN Academic/Instructional Coordinator",
+   "org": "Dasman Bilingual School",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/sen-academicinstructional-coordinator",
+   "reason": "Closed (August 2025 start)"
+  },
+  {
+   "title": "Teaching Assistant (UAE National) roles",
+   "org": "GEMS / Aldar",
+   "url": "https://www.bayt.com/en/uae/jobs/teaching-assistant-emirati-national-75505947/",
+   "reason": "UAE nationals only"
+  }
+ ],
+ "login_needed": [
+  {
+   "site": "Indeed",
+   "url": "https://qa.indeed.com/jobs?q=special+education&fromage=14",
+   "note": "403 to automated fetch; needs browser/Chrome search with account"
+  }
+ ],
+ "failed": [
+  {
+   "site": "Nord Anglia careers",
+   "url": "https://careers.nordangliaeducation.com",
+   "reason": "Host blocked in cloud network (DNS). Nord Anglia jobs seen on Bayt instead: only Early Years / Primary Class Teacher in Qatar (not SEN)."
+  },
+  {
+   "site": "Aldar Education job board (Oracle)",
+   "url": "https://fa-etxx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+   "reason": "Blocked / no data from cloud; Aldar roles covered via Bayt (all already known)"
+  },
+  {
+   "site": "Qatar MOEHE Tawtheef",
+   "url": "https://tawtheef.edu.gov.qa",
+   "reason": "HTTP 406 to fetch; no web-indexed new vacancies"
+  },
+  {
+   "site": "GulfTalent (extra)",
+   "url": "https://www.gulftalent.com",
+   "reason": "HTTP 403"
+  },
+  {
+   "site": "Teaching Abroad Direct / starzuae.com (extra)",
+   "url": "https://www.teachingabroaddirect.co.uk",
+   "reason": "Host blocked in cloud network"
+  }
+ ]
+}
