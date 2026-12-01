@@ -160,7 +160,31 @@
   "t:downe house muscat|head of learning support august 2027|oman": "2026-12-01",
   "t:jumeirah english speaking jess|associate headteacher for inclusion|uae": "2026-12-01",
   "t2:associate headteacher for inclusion|uae|jumeirah": "2026-12-01",
-  "u:tes.com/jobs/vacancy/associate-headteacher-for-inclusion-united-arab-emirates-2363940": "2026-12-01"
+  "u:tes.com/jobs/vacancy/associate-headteacher-for-inclusion-united-arab-emirates-2363940": "2026-12-01",
+  "t2:special educator|qatar|axo": "2026-12-01",
+  "t:axo|special educator|qatar": "2026-12-01",
+  "u:qa.indeed.com/viewjob": "2026-12-01",
+  "t:gems cambridge gems education|sen teacher temporary 3 month contract from jan 2027|uae": "2026-12-01",
+  "t2:sen teacher temporary 3 month contract from jan 2027|uae|gems": "2026-12-01",
+  "u:gulftalent.com/uae/jobs/sen-teacher-661190": "2026-12-01",
+  "t2:inclusion teacher primary from aug 2027|uae|gems": "2026-12-01",
+  "t:gems metropole al waha|inclusion teacher primary from aug 2027|uae": "2026-12-01",
+  "u:gulftalent.com/uae/jobs/inclusion-teacher-662012": "2026-12-01",
+  "u:gulftalent.com/uae/jobs/inclusion-teacher-659026": "2026-12-01",
+  "t:gems founders|inclusion teacher|uae": "2026-12-01",
+  "t2:inclusion teacher|uae|gems": "2026-12-01",
+  "u:gulftalent.com/uae/jobs/years-4-5-mainstream-inclusion-send-teacher-660391": "2026-12-01",
+  "t:gems education|years 4 5 mainstream inclusion send teacher|uae": "2026-12-01",
+  "t2:years 4 5 mainstream inclusion send teacher|uae|gems": "2026-12-01",
+  "t:gems education|fs year 1 mainstream inclusion send teacher|uae": "2026-12-01",
+  "t2:fs year 1 mainstream inclusion send teacher|uae|gems": "2026-12-01",
+  "u:gulftalent.com/uae/jobs/fs-year-1-mainstream-inclusion-send-teacher-660393": "2026-12-01",
+  "t2:early years specialist send teacher alternative provision|uae|gems": "2026-12-01",
+  "t:gems education|early years specialist send teacher alternative provision|uae": "2026-12-01",
+  "u:gulftalent.com/uae/jobs/early-years-specialist-send-teacher-alternative-provision-660396": "2026-12-01",
+  "u:careers.taaleem.ae/en/uae/jobs/learning-support-assistant-immediate-requirement-1100021897": "2026-12-01",
+  "t2:learning support assistant immediate requirement|uae|raha": "2026-12-01",
+  "t:raha kcc taaleem|learning support assistant immediate requirement|uae": "2026-12-01"
  },
  "jobs": [
   {
@@ -657,6 +681,70 @@
    "org": "Jumeirah English Speaking School (JESS)",
    "country": "UAE",
    "url": "https://www.tes.com/jobs/vacancy/associate-headteacher-for-inclusion-united-arab-emirates-2363940",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Special Educator",
+   "org": "AXO",
+   "country": "Qatar",
+   "url": "https://qa.indeed.com/viewjob?jk=bb7a1dcd3e38f4a8",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "SEN Teacher (temporary 3-month contract from Jan 2027)",
+   "org": "GEMS Cambridge International School (GEMS Education)",
+   "country": "UAE",
+   "url": "https://www.gulftalent.com/uae/jobs/sen-teacher-661190",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Inclusion Teacher (Primary, from Aug 2027)",
+   "org": "GEMS Metropole School – Al Waha",
+   "country": "UAE",
+   "url": "https://www.gulftalent.com/uae/jobs/inclusion-teacher-662012",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Inclusion Teacher",
+   "org": "GEMS Founders School",
+   "country": "UAE",
+   "url": "https://www.gulftalent.com/uae/jobs/inclusion-teacher-659026",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Years 4–5 Mainstream Inclusion/SEND Teacher",
+   "org": "GEMS Education",
+   "country": "UAE",
+   "url": "https://www.gulftalent.com/uae/jobs/years-4-5-mainstream-inclusion-send-teacher-660391",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "FS–Year 1 Mainstream Inclusion/SEND Teacher",
+   "org": "GEMS Education",
+   "country": "UAE",
+   "url": "https://www.gulftalent.com/uae/jobs/fs-year-1-mainstream-inclusion-send-teacher-660393",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Early Years Specialist SEND Teacher – Alternative Provision",
+   "org": "GEMS Education",
+   "country": "UAE",
+   "url": "https://www.gulftalent.com/uae/jobs/early-years-specialist-send-teacher-alternative-provision-660396",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Learning Support Assistant – Immediate Requirement",
+   "org": "Raha International School KCC (Taaleem)",
+   "country": "UAE",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/learning-support-assistant-immediate-requirement-1100021897/",
    "method": "website"
   }
  ]

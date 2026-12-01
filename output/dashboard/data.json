@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 11:31",
+ "generated": "2026-12-01 16:02",
  "quota": {
   "email": {
    "allowed": 30,
@@ -25,8 +25,8 @@
  "totals": {
   "drafted": 0,
   "queued": 0,
-  "sent": 38,
-  "replied": 5,
+  "sent": 36,
+  "replied": 7,
   "bounced": 0
  },
  "remaining": {
@@ -144,8 +144,48 @@
     "status": "replied",
     "country": "International",
     "row": null,
+    "name": "Teacher Horizons",
+    "email": "info@teacherhorizons.com",
+    "phone": "",
+    "subject": "CV – Special Education Specialist | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "Full",
+    "type": "مكتب توظيف",
+    "send_day": 0,
+    "sent_date": "2026-11-29",
+    "reply_date": "Tue, 01 De",
+    "reply_subject": "Re: CV – Special Education Specialist | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-11-29",
+    "run": "2026-11-29-0000-offices2",
+    "channel": "email",
+    "status": "replied",
+    "country": "International",
+    "row": null,
     "name": "anzuk Education",
     "email": "international@anzuk.education",
+    "phone": "",
+    "subject": "CV – Special Education Specialist | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "Full",
+    "type": "مكتب توظيف",
+    "send_day": 0,
+    "sent_date": "2026-11-29",
+    "reply_date": "Mon, 30 No",
+    "reply_subject": "Re: CV – Special Education Specialist | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-11-29",
+    "run": "2026-11-29-0030-offices3",
+    "channel": "email",
+    "status": "replied",
+    "country": "International",
+    "row": null,
+    "name": "Skills Provision",
+    "email": "enquiries@skills-provision.com",
     "phone": "",
     "subject": "CV – Special Education Specialist | Amer AlSaaideh",
     "draft_id": "",
@@ -224,6 +264,12 @@
    "kind": "موافقة",
    "op": "رسالة لمدرسة Qatar Academy – الوكرة (qawjobs@qf.org.qa)",
    "need": "تشغيل Resolve-DnsName -Type MX qf.org.qa على جهازك، أو تأكيدك للإيميل"
+  },
+  {
+   "row": 8,
+   "kind": "خطأ",
+   "op": "إرسال SMTP من الجهاز – 01/12",
+   "need": "شغّل الجهاز أو أيقظه وتأكد من مهمة Amer SMTP Send"
   }
  ]
 }
