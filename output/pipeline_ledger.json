@@ -858,5 +858,43 @@
   "type": "مكتب توظيف",
   "send_day": 0,
   "sent_date": "2026-12-01"
+ },
+ {
+  "date": "2026-12-01",
+  "run": "2026-12-01-1105-jobs",
+  "channel": "email",
+  "status": "replied",
+  "country": "International",
+  "row": null,
+  "name": "Ralph Recruitment and Consultancy LLC",
+  "email": "info@ralphrecruit.com",
+  "phone": "",
+  "subject": "CV – Special Education / Inclusion Teacher | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-12-01",
+  "reply_date": "Tue, 01 De",
+  "reply_subject": "Re: CV – Special Education / Inclusion Teacher | Amer AlSaaideh"
+ },
+ {
+  "date": "2026-12-01",
+  "run": "2026-12-01-1105-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "International",
+  "row": null,
+  "name": "ASQ International",
+  "email": "info@asq-international.com",
+  "phone": "",
+  "subject": "CV – Special Education Specialist | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-12-01"
  }
 ]
