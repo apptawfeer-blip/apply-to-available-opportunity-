@@ -1,0 +1,64 @@
+{
+ "status": "ok",
+ "browser": "Browser 1 (deviceId 33c0e40b…; connected seconds before this run = Profile 18 opened by run_chrome_jobs.ps1). Two browsers were connected; chosen by connection time because the run is unattended.",
+ "coverage": [
+  "\"Special Education\" OR SEN OR SEND teacher",
+  "special education teacher",
+  "SEN OR SEND OR \"learning support\" OR \"shadow teacher\" OR inclusion",
+  "تربية خاصة",
+  "autism OR \"behavior specialist\" OR \"early intervention\" OR \"learning disabilities\"",
+  "SEN OR SENCO OR \"learning support\" OR inclusion OR autism OR تربية خاصة",
+  "special education",
+  "SEN teacher",
+  "learning support",
+  "inclusion",
+  "special needs",
+  "autism",
+  "SENCO",
+  "shadow teacher",
+  "special-education-teacher",
+  "learning-support-teacher",
+  "autism-jobs",
+  "shadow-teacher",
+  "inclusion-coordinator",
+  "SEN inclusion learning support",
+  "SEN teacher Qatar",
+  "inclusion teacher Saudi Arabia",
+  "inclusion SEN United Arab Emirates",
+  "learning support Qatar Kuwait Bahrain Oman",
+  "SEN"
+ ],
+ "login_needed": [
+  {"site": "LinkedIn Jobs", "reason": "Redirected to LinkedIn authwall (sign-up/login page); profile not signed in"},
+  {"site": "Facebook job groups", "reason": "Facebook shows login form (web.facebook.com); profile not signed in"},
+  {"site": "Naukrigulf", "reason": "Claude in Chrome site permission: navigation to naukrigulf.com not allowed"},
+  {"site": "Indeed UAE (ae.indeed.com)", "reason": "Claude in Chrome site permission: domain not allowed"},
+  {"site": "Indeed Kuwait (kw.indeed.com)", "reason": "Claude in Chrome site permission: domain not allowed"},
+  {"site": "SEK Qatar", "reason": "sek-qatar.com and qatar.sekeducation.com did not load (error page) after 2 attempts"}
+ ],
+ "rejected": [
+  {"title": "Head of Inclusion and SENCO (UAE Based Candidates only)", "org": "The Scholars School (SIG), Dubai", "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-and-senco-uae-based-candidates-only-united-arab-emirates-2363640", "reason": "Restricted to candidates already based in the UAE (Amer is not UAE-resident). Apply by 30 Mar 2027 – revisit if that changes"}
+ ],
+ "notes": [
+  "GEMS posts appear on GulfTalent, Bayt and GEMS careers at once; listed once (GulfTalent URL), duplicates skipped.",
+  "Seek Teachers: 13 SEN/SENCO agency posts (Kuwait, RAK, Saudi…) apply via jw@SeekTeachers.com, but no posting date (deadline 2050, text says 'January 2026 start') – not listed as jobs because the 14-day rule can't be checked; this is a recruitment agency, could be handled as an office.",
+  "Bayt: 'Special Education Teacher (Arabic Speaker)' by Experts Plus Recruitment (UAE) was 15 days old – outside 14 days.",
+  "TES: Bloom World Academy 'Inclusion Learning Support Assistant – Immediate Start' (Dubai, apply by 13 Dec 2026) – posting date not shown, older listing id; not listed.",
+  "Indeed Saudi and GulfTalent 'shadow teacher' gave nothing relevant in the last 14 days."
+ ],
+ "sites": [
+  {"site": "LinkedIn Jobs", "found": 0, "skipped_reason": "login required"},
+  {"site": "Indeed", "found": 2, "skipped_reason": "Qatar + Saudi searched; UAE/Kuwait domains not permitted"},
+  {"site": "GulfTalent", "found": 7, "skipped_reason": ""},
+  {"site": "Naukrigulf", "found": 0, "skipped_reason": "site permission not granted"},
+  {"site": "Facebook job groups", "found": 0, "skipped_reason": "login required"},
+  {"site": "Bayt", "found": 0, "skipped_reason": "only duplicates of GEMS posts already listed"},
+  {"site": "Akhtaboot", "found": 0, "skipped_reason": "no relevant SEN posts (mostly NGO/psychology roles)"},
+  {"site": "TES", "found": 1, "skipped_reason": ""},
+  {"site": "Teach Away", "found": 4, "skipped_reason": ""},
+  {"site": "Seek Teachers", "found": 0, "skipped_reason": "posts have no posting date (see notes)"},
+  {"site": "Taaleem", "found": 1, "skipped_reason": ""},
+  {"site": "GEMS", "found": 0, "skipped_reason": "only SEN post = duplicate of GulfTalent entry (org updated)"},
+  {"site": "SEK Qatar", "found": 0, "skipped_reason": "site did not load after 2 attempts"}
+ ]
+}
