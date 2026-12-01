@@ -375,5 +375,21 @@
    "2026-12-01"
   ],
   "last_sent": "2026-12-01"
+ },
+ "admin@transformrecruitment.com": {
+  "org": "Transform Recruitment (Transform International)",
+  "count": 1,
+  "sent": [
+   "2026-12-01"
+  ],
+  "last_sent": "2026-12-01"
+ },
+ "office@ibisconsultancy.com": {
+  "org": "IBIS Teachers Recruitment (IBIS Consultancy Ltd)",
+  "count": 1,
+  "sent": [
+   "2026-12-01"
+  ],
+  "last_sent": "2026-12-01"
  }
 }
