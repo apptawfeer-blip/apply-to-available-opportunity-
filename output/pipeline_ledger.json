@@ -896,5 +896,41 @@
   "type": "مكتب توظيف",
   "send_day": 0,
   "sent_date": "2026-12-01"
+ },
+ {
+  "date": "2026-12-01",
+  "run": "2026-12-01-1105-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "International",
+  "row": null,
+  "name": "Transform Recruitment (Transform International)",
+  "email": "admin@transformrecruitment.com",
+  "phone": "",
+  "subject": "CV – Special Education Specialist | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-12-01"
+ },
+ {
+  "date": "2026-12-01",
+  "run": "2026-12-01-1105-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "International",
+  "row": null,
+  "name": "IBIS Teachers Recruitment (IBIS Consultancy Ltd)",
+  "email": "office@ibisconsultancy.com",
+  "phone": "",
+  "subject": "CV – Special Education Specialist | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-12-01"
  }
 ]
