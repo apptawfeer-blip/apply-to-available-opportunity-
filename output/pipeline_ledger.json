@@ -786,5 +786,41 @@
   "type": "مكتب توظيف",
   "send_day": 0,
   "sent_date": "2026-11-30"
+ },
+ {
+  "date": "2026-12-01",
+  "run": "2026-12-01-1105-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "Jordan",
+  "row": null,
+  "name": "JobJor – Jordanian Job Opportunities Recruitment Co",
+  "email": "hr@jobjor.com",
+  "phone": "",
+  "subject": "سيرة ذاتية – أخصائي تربية خاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-12-01"
+ },
+ {
+  "date": "2026-12-01",
+  "run": "2026-12-01-1105-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "Qatar",
+  "row": null,
+  "name": "Itqan Al Doha Recruitment",
+  "email": "careers@qataritqan.com",
+  "phone": "",
+  "subject": "سيرة ذاتية – أخصائي تربية خاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-12-01"
  }
 ]
