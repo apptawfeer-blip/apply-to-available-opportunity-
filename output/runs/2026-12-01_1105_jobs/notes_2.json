@@ -1,0 +1,119 @@
+{
+ "rejected": [
+  {
+   "title": "Support for Learning Teacher (Primary School) - Al Hamra - Required August 2027",
+   "org": "British International School Riyadh (BISR)",
+   "url": "https://www.tes.com/jobs/vacancy/support-for-learning-teacher-primary-school-al-hamra-required-august-2027-saudi-arabia-2364022",
+   "reason": "Requires a UK or UK-recognised teaching qualification (QTS-equivalent) that Amer does not hold. Posted ~4 days ago, apply by 9-10 Dec 2026 via https://inteachers.net/job/4346. Main agent may override if the Senior School version (already in known_orgs) was accepted."
+  },
+  {
+   "title": "Inclusion Teacher",
+   "org": "Emirates National School (via SeekTeachers), Ras Al Khaimah",
+   "url": "https://www.seekteachers.com/job-detail.asp?job_id=63974",
+   "reason": "Female only; western-trained native English speakers only; posting date not shown"
+  },
+  {
+   "title": "Head of Support for Learning (SENCo) - Al Waha Campus - Required August 2027",
+   "org": "British International School Riyadh (BISR)",
+   "url": "https://jobxdubai.com/jobs/4329-head-of-support-for-learning-senco-al-waha-campus-required-august-2027",
+   "reason": "Closing date 29 Nov 2026 has passed (per search snippet); UK teaching qualification expected"
+  },
+  {
+   "title": "Support for Learning Teacher - Al Waha Campus - Required August 2027",
+   "org": "British International School Riyadh (BISR)",
+   "url": "https://jobxdubai.com/jobs/4308-support-for-learning-teacher-al-waha-campus-required-august-2027",
+   "reason": "Closing date 22 Nov 2026 has passed (per search snippet)"
+  },
+  {
+   "title": "SENCo Lead (Ain Khaled Campus)",
+   "org": "Doha British School",
+   "url": "https://gulfjobs.el7far.com/2026/10/el7far-qa-en-s09-20260919-0022-g5bkx.html",
+   "reason": "Application deadline 4 Nov 2026 passed; posted more than 14 days ago"
+  },
+  {
+   "title": "معلم تربية خاصة (إعلان ديوان الخدمة المدنية / منصة كوادر)",
+   "org": "وزارة التربية والتعليم والتعليم العالي - قطر",
+   "url": "https://wazfnynow.com/",
+   "reason": "Qatari nationals only (per aggregator snippet)"
+  },
+  {
+   "title": "Learning Support Instructor",
+   "org": "Amman Academy",
+   "url": "https://www.bayt.com/en/jordan/jobs/learning-support-instructor-74872760/",
+   "reason": "Bayt page returns 410 Gone (closed); dated 2026-11-10, older than 14 days"
+  },
+  {
+   "title": "Learning Resources Department Supervisor",
+   "org": "MENA Consultant client (Amman)",
+   "url": "https://job-boards.eu.greenhouse.io/menaconsultant/jobs/5030500101",
+   "reason": "Requires at least 15 years of experience; date not confirmed"
+  },
+  {
+   "title": "Secondary / Primary Learning Support Teacher, Muscat - August 2027",
+   "org": "Edvectus (client school)",
+   "url": "https://www.bayt.com/en/oman/jobs/secondary-learning-support-teacher-muscat-august-2027-75391035/",
+   "reason": "Posted 26 days ago (older than 14 days)"
+  },
+  {
+   "title": "Learning Support Teacher",
+   "org": "British School Dhahran",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-saudi-arabia-2358311",
+   "reason": "Posted 23 days ago (older than 14 days); apply by 7 Dec 2026"
+  },
+  {
+   "title": "SEN Teacher / SEN Coordinator / Learning Difficulties Teacher (Oman); SEN Teacher (Kuwait)",
+   "org": "SeekTeachers client schools",
+   "url": "https://www.seekteachers.com/jobs.asp?country_id=15",
+   "reason": "Old listings (job ids 55629-61531 vs newest ~65126), no posting date shown; not within 14 days"
+  }
+ ],
+ "login_needed": [
+  {
+   "site": "GulfTalent",
+   "url": "https://www.gulftalent.com",
+   "note": "All pages return HTTP 403 to automated fetch; did not sign in. Search snippets show no dated postings within 14 days. Check from the user's account / Chrome search."
+  },
+  {
+   "site": "Indeed Gulf",
+   "url": "https://qa.indeed.com/jobs?q=special+education",
+   "note": "HTTP 403 to automated fetch; no Indeed listings surfaced in web search."
+  },
+  {
+   "site": "Taaleem careers",
+   "url": "https://careers.taaleem.ae",
+   "note": "Listing pages are JavaScript-rendered (no jobs in fetched HTML). No new Taaleem SEN post beyond those in known_orgs found."
+  }
+ ],
+ "failed": [
+  {
+   "site": "Qatar Foundation careers",
+   "url": "https://www.qf.org.qa/careers",
+   "reason": "No listings on the page and portal not linked; TES/TeachAway QF posts found are old or closed."
+  },
+  {
+   "site": "Saudi Cultural Attache - Amman",
+   "url": null,
+   "reason": "No URL; web search found no current faculty-contracting announcement for special education."
+  },
+  {
+   "site": "Akhtaboot",
+   "url": "https://www.akhtaboot.com",
+   "reason": "Fetched OK but only ~55 active jobs (Jordan/Saudi); keyword filter ignored; nothing in special education."
+  },
+  {
+   "site": "SeekTeachers",
+   "url": "https://www.seekteachers.com/jobs.asp",
+   "reason": "Fetched per country (Qatar, UAE, Saudi, Kuwait, Oman, Bahrain): no recent SEN posts."
+  },
+  {
+   "site": "Domains blocked by cloud network",
+   "url": null,
+   "reason": "Not resolvable: teachingabroaddirect.co.uk, careers.internationalschoolspartnership.com, jobxdubai.com, app.qureos.com, jordan.tanqeeb.com, jo.opensooq.com, jobs.unicef.org, antal.com. Leads there could not be verified."
+  },
+  {
+   "site": "TES browse pages",
+   "url": "https://www.tes.com/jobs/browse/learning-support-qatar",
+   "reason": "Most country browse pages return 0 results to fetch; only the Saudi learning-support page and employer pages worked."
+  }
+ ]
+}

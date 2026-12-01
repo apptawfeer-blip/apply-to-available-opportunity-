@@ -145,7 +145,22 @@
   "t:kings nad al sheba|learning support assistant secondary|uae": "2026-11-30",
   "t2:learning support assistant|uae|brighton": "2026-11-30",
   "t:brighton college dubai|learning support assistant|uae": "2026-11-30",
-  "u:tes.com/jobs/vacancy/learning-support-assistant-dubai-2281509": "2026-11-30"
+  "u:tes.com/jobs/vacancy/learning-support-assistant-dubai-2281509": "2026-11-30",
+  "u:teachaway.com/teaching-jobs-abroad/special-educational-needs-sen-teacher-af2aa5": "2026-12-01",
+  "t2:special educational needs sen teacher|oman|shomoukh": "2026-12-01",
+  "t:al shomoukh private|special educational needs sen teacher|oman": "2026-12-01",
+  "t:british riyadh bisr|support for learning teacher primary al hamra required august 2027|saudi": "2026-12-01",
+  "t2:support for learning teacher primary al hamra required august 2027|saudi|british": "2026-12-01",
+  "u:tes.com/jobs/vacancy/support-for-learning-teacher-primary-school-al-hamra-required-august-2027-saudi-arabia-2364022": "2026-12-01",
+  "u:tes.com/jobs/vacancy/special-education-teacher-middle-school-qatar-2364761": "2026-12-01",
+  "t:qatar academy al khor|special education teacher middle|qatar": "2026-12-01",
+  "t2:special education teacher middle|qatar|qatar": "2026-12-01",
+  "t2:head of learning support august 2027|oman|downe": "2026-12-01",
+  "u:tes.com/jobs/vacancy/head-of-learning-support-august-2027-oman-2362009": "2026-12-01",
+  "t:downe house muscat|head of learning support august 2027|oman": "2026-12-01",
+  "t:jumeirah english speaking jess|associate headteacher for inclusion|uae": "2026-12-01",
+  "t2:associate headteacher for inclusion|uae|jumeirah": "2026-12-01",
+  "u:tes.com/jobs/vacancy/associate-headteacher-for-inclusion-united-arab-emirates-2363940": "2026-12-01"
  },
  "jobs": [
   {
@@ -602,6 +617,46 @@
    "org": "Brighton College Dubai",
    "country": "UAE",
    "url": "https://www.tes.com/jobs/vacancy/learning-support-assistant-dubai-2281509",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Special Educational Needs (SEN) Teacher",
+   "org": "Al Shomoukh International Private School",
+   "country": "Oman",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/special-educational-needs-sen-teacher-af2aa5",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Support for Learning Teacher (Primary School) - Al Hamra - Required August 2027",
+   "org": "British International School Riyadh (BISR)",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/support-for-learning-teacher-primary-school-al-hamra-required-august-2027-saudi-arabia-2364022",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Special Education Teacher - Middle School",
+   "org": "Qatar Academy Al Khor",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/special-education-teacher-middle-school-qatar-2364761",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Head of Learning Support - August 2027",
+   "org": "Downe House Muscat",
+   "country": "Oman",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-learning-support-august-2027-oman-2362009",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Associate Headteacher for Inclusion",
+   "org": "Jumeirah English Speaking School (JESS)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/associate-headteacher-for-inclusion-united-arab-emirates-2363940",
    "method": "website"
   }
  ]
