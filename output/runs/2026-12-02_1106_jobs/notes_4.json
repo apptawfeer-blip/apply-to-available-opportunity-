@@ -1,0 +1,95 @@
+{
+ "rejected": [
+  {
+   "title": "Teaching vacancies (permanent contracts)",
+   "org": "University of Technology and Applied Sciences (UTAS)",
+   "country": "Oman",
+   "url": "https://x.com/utas_oman/status/2119340571802349784",
+   "source_site": "x.com",
+   "posted": "2026-11-08",
+   "reason": "Older than 14 days (tweet ID = 08/11/2026); general teaching posts, special education not mentioned; full text unreadable (x.com blocked)"
+  },
+  {
+   "title": "Administrative and academic posts in government schools",
+   "org": "Civil Service Bureau / MOEHE Qatar",
+   "country": "Qatar",
+   "url": "https://x.com/QatarAfedne/status/2097639766300795326",
+   "source_site": "x.com",
+   "posted": "2026-09-09",
+   "reason": "Older than 14 days; not specific to special education; apply via tawtheef.edu.gov.qa portal"
+  },
+  {
+   "title": "Teaching/admin/supervisor contracts MOE Qatar (repost)",
+   "org": "el3almy_online (aggregator)",
+   "country": "Qatar",
+   "url": "https://x.com/el3almy_online/status/2046077261669974261",
+   "source_site": "x.com",
+   "posted": "2026-04-20",
+   "reason": "Older than 14 days; aggregator repost, not special education"
+  },
+  {
+   "title": "Trainers for the trainee-teacher program",
+   "org": "Ministry of Education Kuwait",
+   "country": "Kuwait",
+   "url": "https://x.com/MOEKUWAIT/status/2103086096842359234",
+   "source_site": "x.com",
+   "posted": "2026-09-24",
+   "reason": "Older than 14 days; requires 20 years of experience"
+  },
+  {
+   "title": "Special education teacher (female)",
+   "org": "Unnamed (wadhefaplus)",
+   "country": "Saudi",
+   "city": "Dammam",
+   "url": "https://x.com/wadhefaplus/status/2029642603474399656",
+   "source_site": "x.com",
+   "posted": "2026-03-05",
+   "reason": "Older than 14 days; female only"
+  },
+  {
+   "title": "Special education teacher + specialists (women)",
+   "org": "Rowad Al-Taheel Center – South Riyadh",
+   "country": "Saudi",
+   "city": "Riyadh",
+   "url": "https://x.com/iHR_80/status/2080030720701939936",
+   "source_site": "x.com",
+   "posted": "2026-07",
+   "reason": "Saudi nationality required; female only; old"
+  },
+  {
+   "title": "SPED teachers / ABA therapists (Qatar)",
+   "org": "Campion USA (recruiter, TikTok)",
+   "country": "Qatar",
+   "url": "https://www.tiktok.com/discover/jobs-in-qatar-today?lang=en",
+   "source_site": "tiktok.com",
+   "posted": "",
+   "reason": "Discover page only (last updated around 10/2025), no dated post, recruiter unverified"
+  },
+  {
+   "title": "Special Education / SEN educators Dubai & Abu Dhabi",
+   "org": "Unnamed recruiter (TikTok)",
+   "country": "UAE",
+   "url": "https://www.tiktok.com/discover/teacher-in-dubai",
+   "source_site": "tiktok.com",
+   "posted": "",
+   "reason": "About 86 days old per search engine; recruiter not named"
+  },
+  {
+   "title": "Teacher recruitment 2026/2027",
+   "org": "Ministry of Education Jordan",
+   "country": "Jordan",
+   "url": "https://x.com/edugovjo/status/2021133448103006397",
+   "source_site": "x.com",
+   "posted": "2026-02-10",
+   "reason": "Older than 14 days"
+  }
+ ],
+ "login_needed": [
+  "facebook.com, instagram.com, tiktok.com: post content and dates are behind login/JS; only search-engine snippets used (no sign-in)",
+  "Profiles worth a manual look by the user (no dated posts visible): x.com/SPEDTeachers, x.com/qa_teaching_job, x.com/kuwait_teaching, facebook.com/stepbystepqatar, instagram.com/noor_centersp, facebook.com/HOPEQatar"
+ ],
+ "failed": [
+  "WebFetch x.com -> getaddrinfo ENOTFOUND (x.com not on this cloud session's network allowlist); tweets dated by tweet ID only",
+  "WebSearch returns mostly old/indexed posts on social sites; no post from 2026-11-18 or later surfaced in 30 searches (newest tweet ID seen = 2026-11-08)"
+ ]
+}
