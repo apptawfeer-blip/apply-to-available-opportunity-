@@ -1,0 +1,139 @@
+{
+ "rejected": [
+  {
+   "title": "Inclusion Teacher",
+   "org": "Emirates National School (via SeekTeachers)",
+   "country": "UAE",
+   "url": "https://www.seekteachers.com/job-detail.asp?job_id=63974",
+   "reason": "Female only; Western-trained native English speakers only; no posting date (old job id)"
+  },
+  {
+   "title": "Special Education Needs Coordinator (SENCO) - August 2027 (Female Only)",
+   "org": "Downe House Riyadh",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/special-education-needs-coordinator-senco-august-2027-female-only-saudi-arabia-2364483",
+   "reason": "Female only"
+  },
+  {
+   "title": "Head of Inclusion",
+   "org": "The British International School of Jeddah",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-saudi-arabia-2361566",
+   "reason": "Mandatory QTS + teaching qualification (PGCE/B.Ed) + NASENCO; closes 10/12/2026"
+  },
+  {
+   "title": "Inclusion Support Teacher",
+   "org": "The Scholars School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-support-teacher-united-arab-emirates-2363247",
+   "reason": "Mandatory QTS + PGCE/B.Ed"
+  },
+  {
+   "title": "High School Learning Support Teacher (Arabic/Islamic studies support)",
+   "org": "American School of Dubai",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/high-school-learning-support-teacher-united-arab-emirates-2364891",
+   "reason": "Valid teaching certificate/licence mandatory (otherwise strong fit: BA SpEd, Arabic fluency, IEPs) - user may decide"
+  },
+  {
+   "title": "Early Years Student Interventionist",
+   "org": "American School of Dubai",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/early-years-student-interventionist-united-arab-emirates-2363326",
+   "reason": "Valid teaching licence in early childhood (special) education mandatory"
+  },
+  {
+   "title": "Head - Inclusion - Pearl British Academy - AY27/28",
+   "org": "Pearl British Academy (Aldar Education)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/head-inclusion-pearl-british-academy-ay27-28-abu-dhabi-2363934",
+   "reason": "Mandatory 6 years teaching psychology + PGCE"
+  },
+  {
+   "title": "Secondary SENDCo / ELL Coordinator - August 2027",
+   "org": "GEMS Royal Dubai School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/secondary-sendco-ell-coordinator-august-2027-dubai-2362460",
+   "reason": "Mandatory QTS + B.Ed/PGCE, British-curriculum SENDCo leadership"
+  },
+  {
+   "title": "Secondary Inclusion Teacher - JANUARY START",
+   "org": "South View School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/secondary-inclusion-teacher-january-start-dubai-2361030",
+   "reason": "QTS or equivalent required; posted 14 days ago; closes 10/12/2026"
+  },
+  {
+   "title": "Learning Support Teacher",
+   "org": "British School Dhahran",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-saudi-arabia-2358311",
+   "reason": "Posted 24 days ago (outside 14-day window); closes 07/12/2026"
+  },
+  {
+   "title": "Learning Support Teacher",
+   "org": "Canadian School Bahrain",
+   "country": "Bahrain",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-bahrain-2346718",
+   "reason": "No posted date; Tes id indicates ~Oct 2026 (outside 14 days); requires 6 years experience"
+  },
+  {
+   "title": "Bilingual Special Education Teacher / Behavior Intervention Specialist",
+   "org": "HOPE Qatar",
+   "country": "Qatar",
+   "url": "https://app.qureos.com/jobs/bilingual-special-education-teacher-1769202730150",
+   "reason": "No verifiable posting date within 14 days (aggregator snippets only, could not open page)"
+  }
+ ],
+ "login_needed": [
+  {
+   "site": "GulfTalent",
+   "note": "Not signed in per rules; site also returns 403 to fetch"
+  },
+  {
+   "site": "Taaleem careers",
+   "note": "Search results load via JS; listing not readable without browser; individual job pages readable"
+  }
+ ],
+ "failed": [
+  {
+   "site": "GulfTalent",
+   "url": "https://www.gulftalent.com/qatar/jobs/title/special-education-teacher",
+   "reason": "HTTP 403 on all pages (desktop and mobile); search-engine index stale"
+  },
+  {
+   "site": "Indeed Gulf (qa/ae)",
+   "url": "https://qa.indeed.com/jobs?q=special+education",
+   "reason": "HTTP 403"
+  },
+  {
+   "site": "Taaleem",
+   "url": "https://careers.taaleem.ae/en/job-search-results/",
+   "reason": "JS-rendered search results (Bayt platform), no jobs in HTML; sitemap has no job URLs; web search found no new Taaleem SEN posts beyond known list"
+  },
+  {
+   "site": "Qatar Foundation",
+   "url": "https://www.qf.org.qa/careers",
+   "reason": "No listings on page; careers.qf.org.qa blocked by session network"
+  },
+  {
+   "site": "Akhtaboot",
+   "url": "https://www.akhtaboot.com/en/the-middle-east/jobs",
+   "reason": "Worked (all 3 pages, 69 jobs) - no special-education jobs; keyword search returns empty"
+  },
+  {
+   "site": "Seek Teachers",
+   "url": "https://www.seekteachers.com/jobs.asp",
+   "reason": "Worked; Qatar/UAE lists checked - only one inclusion job (rejected); no posting dates shown"
+  },
+  {
+   "site": "الملحقية الثقافية السعودية – عمّان",
+   "url": "https://sites.moe.gov.sa/cm/jo/",
+   "reason": "Blocked by session network; web search found no teacher-contracting announcement in 2026"
+  },
+  {
+   "site": "Blocked hosts (network allowlist)",
+   "reason": "gulftalent.com (symfony), careers.qf.org.qa, www.qis.org, gulfjobs.el7far.com, jobsaisle.com, kuwait.tanqeeb.com, sites.moe.gov.sa; naukrigulf 503; linkedin 429"
+  }
+ ]
+}
