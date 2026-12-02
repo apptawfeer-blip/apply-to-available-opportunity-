@@ -1,0 +1,27 @@
+{
+ "rejected": [
+  {"title":"Primary SEN/Inclusion Teacher - Abu Dhabi UAE - January 2027 Start","org":"Edvectus","url":"https://www.bayt.com/en/uae/jobs/primary-sen-inclusion-teacher-abu-dhabi-uae-abu-dhabi-uae-january-2027-start-75531697/","reason":"Valid teaching licence mandatory (Amer has none); also IELTS 7.0 for non-native speakers"},
+  {"title":"Female KG Teacher - Kuwait - August 2027 Start","org":"Edvectus","url":"https://www.bayt.com/en/kuwait/jobs/female-kg-teacher-kuwait-august-2027-start-75527290/","reason":"Female only; not SEN"},
+  {"title":"SEN-Elementary Special Education/Learning Support Teacher - Dubai - ASAP/2027","org":"Edvectus","url":"https://www.bayt.com/en/uae/jobs/sen-elementary-special-education-learning-support-teacher-dubai-uae-asap-2027-start-75412130/","reason":"Posted 20 days ago (older than 14 days)"},
+  {"title":"Whole School/SEN/Inclusion Teacher - East Coast Sharjah - 2027/2028 Start","org":"Edvectus","url":"https://www.bayt.com/en/uae/jobs/whole-school-sen-inclusion-teacher-east-coast-sharjah-2027-2028-start-75408494/","reason":"Posted 21 days ago; superseded by the 1 Dec repost included in found_1"},
+  {"title":"Early Years Inclusion Teacher - Cover Role (Immediate start to Jul 2027)","org":"The Arbor School","url":"https://www.bayt.com/en/uae/jobs/early-years-inclusion-teacher-cover-role-immediate-start-to-jul-2027-75410612/","reason":"Posted 20 days ago (older than 14 days); org already known"},
+  {"title":"Primary / Secondary Learning Support Teacher, Muscat - August 2027","org":"Edvectus","url":"https://www.bayt.com/en/oman/jobs/primary-learning-support-teacher-muscat-august-2027-75391298/","reason":"Posted 27 days ago (older than 14 days)"},
+  {"title":"Primary SENCO","org":"Newton Group of Schools (Newton British School / Newton International Academy Smash), Doha","url":"https://www.tes.com/jobs/browse/primary-qatar","reason":"Tes listing deadline 29 Sep 2026 (expired); Nov 2026 aggregator copy (gulfjobs.el7far.com) could not be opened to verify"},
+  {"title":"SENCo Lead","org":"Doha British School, Ain Khaled","url":"https://gulfjobs.el7far.com/2026/10/el7far-qa-en-s09-20260919-0022-g5bkx.html","reason":"Deadline 4 Nov 2026 passed"},
+  {"title":"Learning Support (Elementary/Middle School)","org":"The KAUST School, Saudi Arabia","url":"https://pravasinewsdaily.com/2026/11/21/the-kaust-school-careers/","reason":"Not verifiable (site blocked); search snippet says deadline 2 Dec 2026 (today) and requires 5 years in schools including 2 in learning support"},
+  {"title":"Elementary Learning Support Specialist","org":"Al-Bayan Bilingual School, Kuwait","url":"https://www.teachaway.com/teaching-jobs-abroad/elementary-learning-support-specialist","reason":"Closed (Aug 2025 start)"},
+  {"title":"HR SEN Teacher","org":"Dasman Bilingual School, Kuwait","url":"https://www.teachaway.com/teaching-jobs-abroad/hr-sen-teacher","reason":"Closed (Aug 2025); also requires a teaching licence"},
+  {"title":"Hyperactivity and Behavior Modification Specialist","org":"Kuwait (employer not named)","url":"https://www.bayt.com/ar/kuwait/jobs/hyperactivity-and-behavior-modification-specialist-5178221/","reason":"Listing gone (HTTP 410)"},
+  {"title":"Upper Elementary Teacher (G4-G7)","org":"Hayat Universal School, Doha","url":"https://www.teachaway.com/teaching-jobs-abroad/upper-elementary-teacher-g4-g7-202627","reason":"Not SEN; teaching licence required"}
+ ],
+ "login_needed": [
+  {"site":"Aldar Education careers (Oracle Cloud portal)","url":"https://www.aldaracademies.com/join-our-team/","note":"Vacancies only on an Oracle portal that needs JavaScript. Did not sign in. Aldar SEN/inclusion roles are already in known_orgs."}
+ ],
+ "failed": [
+  {"site":"Indeed (qa.indeed.com search)","reason":"HTTP 403, so only search snippets were used"},
+  {"site":"tawtheef.edu.gov.qa","reason":"HTTP 406"},
+  {"site":"careers.nordanglia.com","reason":"Blocked by the session network (DNS). Nord Anglia Gulf roles checked through Bayt instead: only Early Years / Primary Class Teacher at Compass Doha, not SEN"},
+  {"site":"gulfjobs.el7far.com, kuwait.tanqeeb.com, jobs.asq-international.com, pravasinewsdaily.com, transformrecruitment.com","reason":"Blocked by the session network (DNS)"},
+  {"site":"Teach Away","reason":"Board pages show only 7-20 listings with no posted dates. The SPED board's Gulf items (Al Shomoukh Muscat, Aldar Al Danah) are already known"}
+ ]
+}
