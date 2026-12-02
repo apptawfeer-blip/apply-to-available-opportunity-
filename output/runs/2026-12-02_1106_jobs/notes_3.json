@@ -1,0 +1,113 @@
+{
+ "rejected": [
+  {
+   "title": "Inclusion Teacher",
+   "org": "Dubai English Speaking School - Oud Metha",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-united-arab-emirates-2364776",
+   "reason": "QTS + PGCE required, UK-curriculum experience"
+  },
+  {
+   "title": "Inclusion Teacher",
+   "org": "Dubai English Speaking Schools - Academic City",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-united-arab-emirates-2363657",
+   "reason": "QTS required + 3 yrs UK-curriculum teaching"
+  },
+  {
+   "title": "Inclusion Support Teacher",
+   "org": "The Scholars School (Dubai)",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-support-teacher-united-arab-emirates-2363247",
+   "reason": "QTS + KHDA-attested teaching qualification listed as requirements"
+  },
+  {
+   "title": "Head of Inclusion and SENCO (UAE Based Candidates only)",
+   "org": "The Scholars School",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-and-senco-uae-based-candidates-only-united-arab-emirates-2363640",
+   "reason": "UAE-based candidates only"
+  },
+  {
+   "title": "Head of Inclusion",
+   "org": "The British International School of Jeddah",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-saudi-arabia-2361566",
+   "reason": "QTS required (PGCE/B.Ed with QTS) + NASENCO-type qualification"
+  },
+  {
+   "title": "SENCO - August 2027 (Female Only)",
+   "org": "Downe House Riyadh",
+   "url": "https://www.tes.com/jobs/vacancy/special-education-needs-coordinator-senco-august-2027-female-only-saudi-arabia-2364483",
+   "reason": "Female only"
+  },
+  {
+   "title": "Whole School Deputy Head Teacher - Head of Inclusion",
+   "org": "The English College Dubai",
+   "url": "https://www.tes.com/jobs/vacancy/whole-school-deputy-head-teacher-head-of-inclusion-united-arab-emirates-2362373",
+   "reason": "10+ years teaching + NPQSL/NPQH leadership qualification + QTS/PGCE (UK)"
+  },
+  {
+   "title": "Manager, Student Accessibility Services",
+   "org": "Zayed University",
+   "url": "https://ae.linkedin.com/jobs/view/manager-student-accessibility-services-at-zayed-university-4484040239",
+   "reason": "Requires licence in school/clinical psychology + 8 yrs + psychology degree"
+  },
+  {
+   "title": "Inclusion Assistant - Abdulla Bin Otaiba Charter School - UAEN",
+   "org": "Aldar Education",
+   "url": "https://ae.linkedin.com/jobs/view/inclusion-assistant-abdulla-bin-otaiba-charter-school-uaen-at-aldar-education-4492633349",
+   "reason": "UAE nationals only"
+  },
+  {
+   "title": "Inclusion Assistant (UAE National) - Cranleigh Abu Dhabi",
+   "org": "Aldar Education",
+   "url": "https://ae.linkedin.com/jobs/view/inclusion-assistant-uae-national-january-start-cranleigh-abu-dhabi-at-aldar-education-4493820126",
+   "reason": "UAE nationals only"
+  },
+  {
+   "title": "SENCO - August 2027",
+   "org": "Uptown International School",
+   "url": "https://www.tes.com/jobs/vacancy/senco-august-2027-united-arab-emirates-2359493",
+   "reason": "Posted 20 days ago (older than 14 days)"
+  },
+  {
+   "title": "Primary Head of Inclusion (SENCO)",
+   "org": "Sharjah English School",
+   "url": "https://www.tes.com/jobs/vacancy/primary-head-of-inclusion-senco-sharjah-english-school-uae-united-arab-emirates-2360450",
+   "reason": "Posted 15 days ago (older than 14 days)"
+  },
+  {
+   "title": "Deputy SENDCo / Inclusion Lead",
+   "org": "Reigate Grammar School Riyadh",
+   "url": "https://www.tes.com/jobs/vacancy/deputy-sendco-inclusion-lead-saudi-arabia-2347942",
+   "reason": "Posted 64 days ago"
+  },
+  {
+   "title": "SEN Assistant Teacher",
+   "org": "Dubai Center for Special Needs",
+   "url": "https://www.tes.com/jobs/vacancy/sen-assistant-teacher-united-arab-emirates-2356395",
+   "reason": "Posted 30 days ago; closes 3/12/2026"
+  },
+  {
+   "title": "Inclusion Assistant",
+   "org": "Doha Academy",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-assistant-qatar-2349650",
+   "reason": "Posted 58 days ago; closes 3/12/2026"
+  },
+  {
+   "title": "Naukrigulf SEN/learning support listings (ASQ, United School International, Queen's International School Qatar, Leams Education, Al Jazeera Academy, etc.)",
+   "org": "various",
+   "url": "https://www.naukrigulf.com/sen-teacher-jobs",
+   "reason": "Indexed job IDs date from 2025/early 2026 (jid DDMMYY); site itself returned 503 so none could be verified as posted in last 14 days"
+  }
+ ],
+ "login_needed": [
+  "LinkedIn apply for ISG BSD/ASD Learning Support Teacher (sign-in required to apply; listing readable publicly)",
+  "TES/Schrole quick apply (account needed to submit; not used)"
+ ],
+ "failed": [
+  "Naukrigulf: www.naukrigulf.com returned HTTP 503 (bot protection); m.naukrigulf.com not resolvable in sandbox – only search-engine snippets available, all stale",
+  "LinkedIn public: qa./ae. subdomains not resolvable; used www.linkedin.com/jobs-guest API instead, frequent HTTP 429 rate limits – Bahrain SEN, Oman SEN and several extra keyword queries could not be completed",
+  "GEMS careers (careers.gemseducation.com): HTTP 503",
+  "UAE MOE careers (careers.moe.gov.ae): JS-rendered, no listings in fetch; search URL 404",
+  "TES browse category pages (e.g. /jobs/browse/special-educational-needs-qatar) return 0 results (filter broken); used /jobs/search with keywords+location instead; pagination parameter ignored (first page only)",
+  "Hosts blocked in sandbox: www.bis.edu.kw (Al-Bayan International School careers), jobs.asq-international.com (SEN Teacher Kuwait Aug 2027 #6118 – unverified lead)",
+  "SEK International School Qatar (teamtailor): only 1 job (PYP Homeroom Teacher) – not relevant"
+ ]
+}

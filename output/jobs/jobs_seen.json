@@ -184,7 +184,33 @@
   "u:gulftalent.com/uae/jobs/early-years-specialist-send-teacher-alternative-provision-660396": "2026-12-01",
   "u:careers.taaleem.ae/en/uae/jobs/learning-support-assistant-immediate-requirement-1100021897": "2026-12-01",
   "t2:learning support assistant immediate requirement|uae|raha": "2026-12-01",
-  "t:raha kcc taaleem|learning support assistant immediate requirement|uae": "2026-12-01"
+  "t:raha kcc taaleem|learning support assistant immediate requirement|uae": "2026-12-01",
+  "t:edvectus recruiter unnamed northern emirates khorfakkan campus|whole sen inclusion teacher east coast sharjah august 2027 start|uae": "2026-12-02",
+  "u:bayt.com/en/uae/jobs/whole-school-sen-inclusion-teacher-east-coast-sharjah-august-2027-start-75531540": "2026-12-02",
+  "t2:whole sen inclusion teacher east coast sharjah august 2027 start|uae|edvectus": "2026-12-02",
+  "t2:inclusion teaching assistant august 2026 start|uae|queen": "2026-12-02",
+  "t:queen elizabeth s dubai sports city|inclusion teaching assistant august 2026 start|uae": "2026-12-02",
+  "u:tes.com/jobs/vacancy/inclusion-teaching-assistant-august-2026-start-united-arab-emirates-2364867": "2026-12-02",
+  "t:british dhahran bsd schools isg|learning support teacher|saudi": "2026-12-02",
+  "u:sa.linkedin.com/jobs/view/learning-support-teacher-at-international-schools-group-isg-4496267792": "2026-12-02",
+  "li:4496267792": "2026-12-02",
+  "t2:learning support teacher|saudi|british": "2026-12-02",
+  "li:4496272895": "2026-12-02",
+  "t:american dhahran asd schools isg|learning support teacher elementary|saudi": "2026-12-02",
+  "u:sa.linkedin.com/jobs/view/learning-support-teacher-at-international-schools-group-isg-4496272895": "2026-12-02",
+  "t2:learning support teacher elementary|saudi|american": "2026-12-02",
+  "t:rushmore american|senco august 2027|uae": "2026-12-02",
+  "t2:senco august 2027|uae|rushmore": "2026-12-02",
+  "u:tes.com/jobs/vacancy/senco-august-2027-united-arab-emirates-2361416": "2026-12-02",
+  "t:sunmarke fortes education|primary inclusion teacher january 2027 start|uae": "2026-12-02",
+  "u:tes.com/jobs/vacancy/primary-inclusion-teacher-january-2027-start-dubai-2318406": "2026-12-02",
+  "t2:primary inclusion teacher january 2027 start|uae|sunmarke": "2026-12-02",
+  "t2:learning support assistant january 2027 start|uae|arcadia": "2026-12-02",
+  "u:tes.com/jobs/vacancy/learning-support-assistant-january-2027-start-dubai-2364949": "2026-12-02",
+  "t:arcadia global al furjan|learning support assistant january 2027 start|uae": "2026-12-02",
+  "t:pearl british academy aldar education|head inclusion pearl british academy ay27 28|uae": "2026-12-02",
+  "u:tes.com/jobs/vacancy/head-inclusion-pearl-british-academy-ay27-28-abu-dhabi-2363934": "2026-12-02",
+  "t2:head inclusion pearl british academy ay27 28|uae|pearl": "2026-12-02"
  },
  "jobs": [
   {
@@ -745,6 +771,70 @@
    "org": "Raha International School KCC (Taaleem)",
    "country": "UAE",
    "url": "https://careers.taaleem.ae/en/uae/jobs/learning-support-assistant-immediate-requirement-1100021897/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Whole School/SEN/Inclusion Teacher - East Coast Sharjah - August 2027 start",
+   "org": "Edvectus (recruiter) - unnamed international school, Northern Emirates (Khorfakkan campus)",
+   "country": "UAE",
+   "url": "https://www.bayt.com/en/uae/jobs/whole-school-sen-inclusion-teacher-east-coast-sharjah-august-2027-start-75531540/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Inclusion Teaching Assistant - August 2026 Start",
+   "org": "Queen Elizabeth's School, Dubai Sports City",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teaching-assistant-august-2026-start-united-arab-emirates-2364867",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Learning Support Teacher",
+   "org": "British School Dhahran (BSD) – International Schools Group (ISG)",
+   "country": "Saudi",
+   "url": "https://sa.linkedin.com/jobs/view/learning-support-teacher-at-international-schools-group-isg-4496267792",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Learning Support Teacher (Elementary)",
+   "org": "American School Dhahran (ASD) – International Schools Group (ISG)",
+   "country": "Saudi",
+   "url": "https://sa.linkedin.com/jobs/view/learning-support-teacher-at-international-schools-group-isg-4496272895",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "SENCO - August 2027",
+   "org": "Rushmore American School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/senco-august-2027-united-arab-emirates-2361416",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Primary Inclusion Teacher – January 2027 start",
+   "org": "Sunmarke School (Fortes Education)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/primary-inclusion-teacher-january-2027-start-dubai-2318406",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Learning Support Assistant – January 2027 Start",
+   "org": "Arcadia Global School (Al Furjan)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-assistant-january-2027-start-dubai-2364949",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Head - Inclusion - Pearl British Academy - AY27/28",
+   "org": "Pearl British Academy (Aldar Education)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/head-inclusion-pearl-british-academy-ay27-28-abu-dhabi-2363934",
    "method": "website"
   }
  ]

@@ -1,0 +1,3 @@
+- Edvectus (Khorfakkan SEN/Inclusion): Edvectus رفضت عامر 26/11 وأُعيد مراسلتها 30/11؛ لا تقديم جديد إلا بقرار المستخدم.
+- Pearl British Academy Head of Inclusion: يشترط 6 سنوات تدريس علم النفس + PGCE (رفضه الوكيل 2 أيضاً).
+- Sunmarke Primary Inclusion Teacher: نفس الوظيفة قُدّم لها 29/11 (سجل صف 124) – مكرر.
