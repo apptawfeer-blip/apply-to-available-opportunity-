@@ -391,5 +391,21 @@
    "2026-12-01"
   ],
   "last_sent": "2026-12-01"
+ },
+ "international.team@worldwide-teaching.com": {
+  "org": "Worldwide Teaching Ltd",
+  "count": 1,
+  "sent": [
+   "2026-12-03"
+  ],
+  "last_sent": "2026-12-03"
+ },
+ "educators@internationalteachersplus.com": {
+  "org": "International Teachers Plus (ITP)",
+  "count": 1,
+  "sent": [
+   "2026-12-03"
+  ],
+  "last_sent": "2026-12-03"
  }
 }
