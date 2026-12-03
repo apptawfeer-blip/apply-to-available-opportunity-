@@ -1,0 +1,99 @@
+{
+ "rejected": [
+  {
+   "url": "https://x.com/wadhefaplus/status/2029642603474399656",
+   "title": "معلمة تربية خاصة – الدمام",
+   "reason": "posted 2026-03-05 (tweet ID), older than 14 days; female-only"
+  },
+  {
+   "url": "https://x.com/abdalah_hr/status/1995581356316000421",
+   "title": "أخصائية تربية خاصة – مركز عبور، الرياض",
+   "reason": "posted 2025-12-01; Saudi nationality only; female-only"
+  },
+  {
+   "url": "https://x.com/abdalah_hr/status/1966261090427482464",
+   "title": "معلمة تربية خاصة – مركز رواد التأهيل، الرياض",
+   "reason": "Saudi women only; old (2025)"
+  },
+  {
+   "url": "https://x.com/PSRC_KSA/status/1953812601621594531",
+   "title": "معلم تربية خاصة (نطق وتخاطب) – مجمع الأمير سلطان للتأهيل/إيفاء",
+   "reason": "Saudi nationality only; posted 2025-08"
+  },
+  {
+   "url": "https://x.com/Taifjobs1/status/1985832904874766839",
+   "title": "معلمة تربية خاصة – مركز روّاد التمكين، الطائف",
+   "reason": "posted 2025-11; female-only"
+  },
+  {
+   "url": "https://x.com/af_6y/status/1897489720722051324",
+   "title": "أخصائي تعديل سلوك ABA – جدة",
+   "reason": "Saudi nationality only; posted 2025-03"
+  },
+  {
+   "url": "https://x.com/af_6y/status/1942354996483277243",
+   "title": "أخصائية تعديل سلوك – مركز أفق للتأهيل، الدمام",
+   "reason": "posted 2025-07; female; Saudi preferred"
+  },
+  {
+   "url": "https://x.com/QatarAfedne/status/2097639766300795326",
+   "title": "وظائف أكاديمية بالمدارس الحكومية – قطر (ديوان الخدمة المدنية)",
+   "reason": "posted 2026-09-09, older than 14 days; generic, applies via official portal"
+  },
+  {
+   "url": "https://x.com/edugovjo/status/2021133448103006397",
+   "title": "إعلان تعبئة وظائف معلمين 2026/2027 – وزارة التربية الأردنية",
+   "reason": "posted 2026-02, older than 14 days"
+  },
+  {
+   "url": "https://x.com/EduGovMct/status/1940337295560974678",
+   "title": "معلمات صعوبات التعلم – تعليمية مسقط",
+   "reason": "2025, female-only, internal Omani candidates; closed"
+  },
+  {
+   "url": "https://x.com/Labour_OMAN/status/2116748093345632755",
+   "title": "وظائف للمواطنين – وزارة العمل عُمان",
+   "reason": "citizens only; closed 2026-11-14"
+  },
+  {
+   "url": "https://x.com/MOEKUWAIT/status/2103086096842359234",
+   "title": "مدربو برنامج معلم متدرب – وزارة التربية الكويت",
+   "reason": "posted 2026-09; requires 20 years experience (not a fit); internal"
+  },
+  {
+   "url": "https://www.facebook.com/photo/?fbid=1369535770076253&set=a.335212920175215",
+   "title": "We're hiring a Special Education Teacher and an Occupational Therapist",
+   "reason": "undated, org/location unknown; facebook.com blocked in this environment so could not verify"
+  },
+  {
+   "url": "https://www.facebook.com/JGISLearnSmart/",
+   "title": "SEND Teacher – Jeddah Grammar International School",
+   "reason": "dated only 'July 1', year unknown; not within 14 days"
+  },
+  {
+   "url": "https://www.facebook.com/israr.academy.jo/",
+   "title": "أخصائي نطق – مركز إصرار، عمّان",
+   "reason": "speech therapist (not a fit); undated"
+  },
+  {
+   "url": "https://x.com/SpeciaEdl/status/1779927875388395695",
+   "title": "معلمة تربية خاصة – مركز أجيال الوطن",
+   "reason": "posted 2024-04; female-only"
+  },
+  {
+   "url": "https://x.com/Aalrwad_sa/status/1350917861435387904",
+   "title": "أخصائيات تربية خاصة – مركز آراء الرواد",
+   "reason": "posted 2021; female-only"
+  }
+ ],
+ "login_needed": [
+  "facebook.com (posts and groups need sign-in, and no fetch possible)",
+  "instagram.com (post content needs sign-in)",
+  "x.com (tweet pages and search need sign-in; dated from snippet tweet IDs only)",
+  "tiktok.com (only /discover aggregate pages are indexed)"
+ ],
+ "failed": [
+  "WebFetch facebook.com: getaddrinfo ENOTFOUND (host not allowed in session network)",
+  "WebSearch index: no posts from 2026-11-19..2026-12-03 surfaced for any keyword; the newest relevant X ID found was 2121513470948507739 (2026-11-14, unrelated). Cutoff ID for 14 days = 2123204606161846272"
+ ]
+}
