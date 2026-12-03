@@ -1042,5 +1042,23 @@
   "type": "مكتب توظيف",
   "send_day": 0,
   "sent_date": "2026-12-03"
+ },
+ {
+  "date": "2026-12-03",
+  "run": "2026-12-03-1106-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": null,
+  "name": "Ambassador School, Dubai (Bridge Education)",
+  "email": "hrm@bridgeeducation.com",
+  "phone": "",
+  "subject": "Special Education Teacher (Special Educator) | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "وظيفة معلنة",
+  "send_day": 0,
+  "sent_date": "2026-12-03"
  }
 ]
