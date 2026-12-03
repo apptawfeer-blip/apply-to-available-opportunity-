@@ -1,0 +1,10 @@
+{
+ "uid": "6160",
+ "kind": "bounce",
+ "from": "mailer-daemon@googlemail.com",
+ "date": "Tue, 01 Dec 2026 16:19:26 -0800",
+ "subject": "Delivery Status Notification (Failure)",
+ "message_id": "<6b0f640e.422bb369.386a3.3060.GMR@mx.google.com>",
+ "in_reply_to": "<179589710746.8136.10297317332811999039@gmail.com>",
+ "text": "** البريد الوارد للمستلم ممتلئ ** تعذَّر تسليم رسالتك إلى futurejob33@gmail.com. إمّا أن بريده الوارد ممتلئ أو يتلقّى الكثير من رسائل البريد الآن. مزيد من المعلومات هنا: https://support.google.com/mail/?p=OverQuotaTemp كان الرد: 452 4.2.2 The recipient's inbox is out of storage space. Please direct the recipient to https://support.google.com/mail/?p=OverQuotaTemp 5b1f17b1804b1-4bb884b7b45sor70069315e9.6 - gsmtp"
+}
