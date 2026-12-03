@@ -773,7 +773,7 @@
   "date": "2026-11-30",
   "run": "2026-11-27-2032-jobs",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "Qatar",
   "row": null,
   "name": "Edvectus",
@@ -785,7 +785,9 @@
   "cv": "Full",
   "type": "مكتب توظيف",
   "send_day": 0,
-  "sent_date": "2026-11-30"
+  "sent_date": "2026-11-30",
+  "reply_date": "Wed, 02 De",
+  "reply_subject": "RE: CV – Special Education Specialist | Amer AlSaaideh"
  },
  {
   "date": "2026-12-01",
@@ -932,5 +934,41 @@
   "type": "مكتب توظيف",
   "send_day": 0,
   "sent_date": "2026-12-01"
+ },
+ {
+  "date": "2026-12-03",
+  "run": "2026-12-01-1105-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "International",
+  "row": null,
+  "name": "Worldwide Teaching Ltd",
+  "email": "international.team@worldwide-teaching.com",
+  "phone": "",
+  "subject": "CV – Special Education Specialist | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-12-03"
+ },
+ {
+  "date": "2026-12-03",
+  "run": "2026-12-01-1105-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "International",
+  "row": null,
+  "name": "International Teachers Plus (ITP)",
+  "email": "educators@internationalteachersplus.com",
+  "phone": "",
+  "subject": "CV – Special Education Specialist | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "Full",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-12-03"
  }
 ]
