@@ -1,0 +1,90 @@
+{
+ "rejected": [
+  {
+   "title": "High School Learning Support Teacher",
+   "org": "American School of Dubai",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/high-school-learning-support-teacher-united-arab-emirates-2364891",
+   "reason": "Valid teaching certificate/licence required"
+  },
+  {
+   "title": "Early Years Student Interventionist",
+   "org": "American School of Dubai",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/early-years-student-interventionist-united-arab-emirates-2363326",
+   "reason": "Teaching licence in (early childhood) special education required"
+  },
+  {
+   "title": "Inclusion Support Teacher",
+   "org": "The Scholars School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-support-teacher-united-arab-emirates-2363247",
+   "reason": "PGCE/B.Ed + QTS required"
+  },
+  {
+   "title": "Secondary SENDCo / ELL Coordinator - August 2027",
+   "org": "GEMS Royal Dubai School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/secondary-sendco-ell-coordinator-august-2027-dubai-2362460",
+   "reason": "QTS required + British-curriculum SEND leadership"
+  },
+  {
+   "title": "Director SEN School",
+   "org": "Awsaj Academy (Qatar Foundation)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/director-sen-school-doha-qatar-2365325",
+   "reason": "Requires 10 yrs international experience incl. 5 as school director"
+  },
+  {
+   "title": "SENCO - August 2027 (Female Only)",
+   "org": "Downe House Riyadh",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/special-education-needs-coordinator-senco-august-2027-female-only-saudi-arabia-2364483",
+   "reason": "Female only"
+  },
+  {
+   "title": "Primary Inclusion Teacher - Abu Dhabi - January 2027",
+   "org": "Unnamed international school (via SeekTeachers)",
+   "country": "UAE",
+   "url": "https://www.seekteachers.com/job-detail.asp?job_id=65146",
+   "reason": "Western-trained + native English speaker + recognised teaching qualification required"
+  },
+  {
+   "title": "Learning Support Practitioner (Jan 2027)",
+   "org": "Qatar International School",
+   "country": "Qatar",
+   "url": "https://gulfjobs.el7far.com/2026/12/qatar-international-school-is.html",
+   "reason": "Per search snippet: local applicants with own sponsorship only; source page unreachable, not verified"
+  },
+  {
+   "title": "Inclusion Learning Assistant / SEN Teacher Harrow AD / Secondary Inclusion Teacher South View / Teacher of Inclusion Muscat Intl (Amity)",
+   "org": "various",
+   "country": "UAE/Oman",
+   "url": "https://www.tes.com/jobs/browse/learning-support-united-arab-emirates",
+   "reason": "Posted more than 14 days ago (15-107 days)"
+  },
+  {
+   "title": "Associate Professor/Professor in Special Education",
+   "org": "Sharjah Education Academy",
+   "country": "UAE",
+   "url": "",
+   "reason": "Senior professorial rank (PhD-level), not lecturer; not verified/dated"
+  }
+ ],
+ "login_needed": [
+  "Taaleem careers (careers.taaleem.ae) - listings load by JavaScript only; no listings readable without browser",
+  "GulfTalent - account site, pages return 403 to fetch"
+ ],
+ "failed": [
+  "GulfTalent: HTTP 403 on search and job pages (only search-engine snippets, all older/known)",
+  "Indeed Gulf (qa.indeed.com): HTTP 403",
+  "Bayt: HTTP 403",
+  "Naukrigulf: HTTP 503",
+  "Akhtaboot: search parameter ignored; scanned Middle East listing pages 1-6 - no special education roles (only Ahliyyah & Mutran general teaching + Speech & Language Therapist)",
+  "SeekTeachers jobs.asp?subject: HTTP 500; country/category pages partially read",
+  "Hosts blocked by sandbox DNS: gulfjobs.el7far.com, www.misqatar.com, www.teachingabroaddirect.co.uk, jordan.tanqeeb.com",
+  "Tes pagination (?page=N) returns page 1 repeatedly - only first 20 results per browse page were checked",
+  "Qatar Foundation careers: no direct listing page; checked via Tes (Awsaj only) and Teach Away (none)",
+  "Saudi Cultural Attache Amman: no current announcement found"
+ ]
+}
