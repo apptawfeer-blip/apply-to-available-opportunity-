@@ -1,0 +1,131 @@
+{
+ "rejected": [
+  {
+   "title": "High School Learning Support Teacher",
+   "org": "American School of Dubai",
+   "url": "https://www.tes.com/jobs/vacancy/high-school-learning-support-teacher-united-arab-emirates-2364891",
+   "reason": "Valid teaching certificate/licence mandatory"
+  },
+  {
+   "title": "Early Years Student Interventionist",
+   "org": "American School of Dubai",
+   "url": "https://www.tes.com/jobs/vacancy/early-years-student-interventionist-united-arab-emirates-2363326",
+   "reason": "Teaching licence in Early Childhood (Special) Education required"
+  },
+  {
+   "title": "Secondary SENDCo / ELL Coordinator - August 2027",
+   "org": "GEMS Royal Dubai School",
+   "url": "https://www.tes.com/jobs/vacancy/secondary-sendco-ell-coordinator-august-2027-dubai-2362460",
+   "reason": "QTS required + British-curriculum SEND leadership experience"
+  },
+  {
+   "title": "Director SEN School",
+   "org": "Awsaj Academy (Qatar Foundation)",
+   "url": "https://www.tes.com/jobs/vacancy/director-sen-school-doha-qatar-2365325",
+   "reason": "Requires 10 years international education incl. 5 as school director (posted 2026-12-03, deadline 2026-12-30)"
+  },
+  {
+   "title": "Whole School Deputy Head Teacher - Head of Inclusion",
+   "org": "The English College Dubai",
+   "url": "https://www.tes.com/jobs/vacancy/whole-school-deputy-head-teacher-head-of-inclusion-united-arab-emirates-2362373",
+   "reason": "QTS/PGCE required + 10 years teaching + leadership qualification"
+  },
+  {
+   "title": "Head of Inclusion",
+   "org": "British International School of Jeddah",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-saudi-arabia-2361566",
+   "reason": "QTS required (PGCE/B.Ed + NASENCO)"
+  },
+  {
+   "title": "Special Education Needs Coordinator (SENCO) - August 2027",
+   "org": "(Saudi school on Tes)",
+   "url": "https://www.tes.com/jobs/vacancy/special-education-needs-coordinator-senco-august-2027-female-only-saudi-arabia-2364483",
+   "reason": "Female only"
+  },
+  {
+   "title": "Head of Inclusion and SENCO",
+   "org": "(UAE school on Tes)",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-and-senco-uae-based-candidates-only-united-arab-emirates-2363640",
+   "reason": "UAE-based candidates only"
+  },
+  {
+   "title": "Inclusion Assistant - Abdulla Bin Otaiba Charter School - UAEN",
+   "org": "Aldar Education",
+   "url": "https://www.linkedin.com/jobs/view/4492633349",
+   "reason": "UAE nationals only"
+  },
+  {
+   "title": "Inclusion Assistant (UAE National) - January Start - Cranleigh Abu Dhabi",
+   "org": "Aldar Education",
+   "url": "https://www.linkedin.com/jobs/view/4493820126",
+   "reason": "UAE nationals only"
+  },
+  {
+   "title": "HLTA for Learning Support (Local Hire)",
+   "org": "(Qatar school on Tes)",
+   "url": "https://www.tes.com/jobs/vacancy/hlta-for-learning-support-local-hire-qatar-2361075",
+   "reason": "Local hire only; posted 2026-11-18 (outside 14 days)"
+  },
+  {
+   "title": "Intervention Specialist, 2 Hour Learning (Remote)",
+   "org": "Alpha School",
+   "url": "https://www.linkedin.com/jobs/view/4496677313",
+   "reason": "Not special education: AI/data-driven academic coaching role"
+  },
+  {
+   "title": "Teacher - Kuwait & Qatar",
+   "org": "IDRAK Talent Acquisition",
+   "url": "https://www.linkedin.com/jobs/view/4494605172",
+   "reason": "Generic all-subject teacher pool, prefers QTS, needs valid residency; not an SEN vacancy"
+  },
+  {
+   "title": "Secondary Inclusion Teacher - JANUARY START",
+   "org": "South View School",
+   "url": "https://www.tes.com/jobs/vacancy/secondary-inclusion-teacher-january-start-dubai-2361030",
+   "reason": "Posted ~15 days ago (outside 14-day window)"
+  },
+  {
+   "title": "SEN Teacher - August 2027",
+   "org": "Harrow International School Abu Dhabi",
+   "url": "https://www.tes.com/jobs/vacancy/sen-teacher-august-2027-united-arab-emirates-2356723",
+   "reason": "Posted ~30 days ago (outside 14-day window)"
+  },
+  {
+   "title": "Inclusion Learning Assistant - August 2027",
+   "org": "Dubai British School Mira",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-learning-assistant-august-2027-dubai-2358335",
+   "reason": "Posted ~25 days ago (outside 14-day window)"
+  },
+  {
+   "title": "Learning Support Teacher",
+   "org": "British School Dhahran",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-saudi-arabia-2358311",
+   "reason": "Posted ~25 days ago; already known via LinkedIn"
+  },
+  {
+   "title": "Primary/Secondary Learning Support Teacher Aug 2027 (The Sultan's School, Muscat)",
+   "org": "Edvectus (recruiter)",
+   "url": "https://www.bayt.com/en/international/jobs/special-needs-jobs/",
+   "reason": "Seen only in a search snippet of a Bayt listing page; Bayt blocked (403) so date/details could not be verified. Also Edvectus rejected Amer on 26/11"
+  },
+  {
+   "title": "Primary Inclusion Teacher - January 2027 (GEMS International School Dubai Hills)",
+   "org": "GEMS Education",
+   "url": "https://www.bayt.com/en/international/jobs/special-needs-jobs/",
+   "reason": "Seen only in search snippet; Bayt and GEMS careers unreachable, could not verify date or details"
+  }
+ ],
+ "login_needed": [
+  "Indeed (qa/ae/sa.indeed.com): HTTP 403 for all searches; needs signed-in browser (Chrome search)",
+  "Bayt (bayt.com): HTTP 403 for listing and job pages; needs signed-in browser (Chrome search)"
+ ],
+ "failed": [
+  "careers.nordangliaeducation.com: DNS blocked in cloud session (host not allowed)",
+  "Aldar Education job portal (fa-etxx-saasfaprod1.fa.ocs.oraclecloud.com): blocked by proxy; join-our-team page lists no vacancies itself",
+  "tawtheef.edu.gov.qa: HTTP 406 (no vacancies per site status 'لا وظائف حالياً')",
+  "TeachAway: only first page of each country listing readable (pagination not served); no new SEN roles found beyond already-known Horizon/Al Shomoukh/Aldar Al Danah",
+  "Blocked hosts: gulftalent.com (403), naukrigulf.com, whatjobs, tanqeeb, qureos, qatarliving, careers-page.com (Bloom), mncjobsgulf, jooble, schrole, careers.gemseducation.com (503)",
+  "Akhtaboot (Jordan): JS-only search, no listings readable",
+  "HOPE Qatar Behavior Intervention Specialist / Bilingual SpEd teacher (Qureos): undated (likely 2025), host blocked, not verifiable"
+ ]
+}

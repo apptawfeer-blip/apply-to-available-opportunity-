@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-02 11:21",
+ "generated": "2026-12-03 11:22",
  "quota": {
   "email": {
    "allowed": 30,
-   "week": 1,
+   "week": 2,
    "used": 0
   },
   "whatsapp": {
-   "allowed": 10,
-   "week": 1,
+   "allowed": 15,
+   "week": 2,
    "used": 0
   }
  },

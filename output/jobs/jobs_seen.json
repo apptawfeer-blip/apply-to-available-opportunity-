@@ -210,7 +210,21 @@
   "t:arcadia global al furjan|learning support assistant january 2027 start|uae": "2026-12-02",
   "t:pearl british academy aldar education|head inclusion pearl british academy ay27 28|uae": "2026-12-02",
   "u:tes.com/jobs/vacancy/head-inclusion-pearl-british-academy-ay27-28-abu-dhabi-2363934": "2026-12-02",
-  "t2:head inclusion pearl british academy ay27 28|uae|pearl": "2026-12-02"
+  "t2:head inclusion pearl british academy ay27 28|uae|pearl": "2026-12-02",
+  "t2:learning support teacher august 2027 start|qatar|jazeera": "2026-12-03",
+  "u:tes.com/jobs/vacancy/learning-support-teacher-august-2027-start-izghawa-doha-qatar-2365369": "2026-12-03",
+  "t:al jazeera academy ta allum of schools|learning support teacher august 2027 start|qatar": "2026-12-03",
+  "li:4495978134": "2026-12-03",
+  "e:hrm@bridgeeducation.com|special education teacher special educator": "2026-12-03",
+  "t2:special education teacher special educator|uae|ambassador": "2026-12-03",
+  "u:linkedin.com/jobs/view/4495978134": "2026-12-03",
+  "t:ambassador dubai bridge education|special education teacher special educator|uae": "2026-12-03",
+  "u:tes.com/jobs/vacancy/learning-support-assistant-lsa-1-1-key-stage-1-dubai-2361810": "2026-12-03",
+  "t:kings dubai|learning support assistant lsa 1 1 key stage 1|uae": "2026-12-03",
+  "t2:learning support assistant lsa 1 1 key stage 1|uae|kings": "2026-12-03",
+  "t2:inclusion support teacher|uae|scholars": "2026-12-03",
+  "u:tes.com/jobs/vacancy/inclusion-support-teacher-united-arab-emirates-2363247": "2026-12-03",
+  "t:scholars sig al quoz|inclusion support teacher|uae": "2026-12-03"
  },
  "jobs": [
   {
@@ -835,6 +849,38 @@
    "org": "Pearl British Academy (Aldar Education)",
    "country": "UAE",
    "url": "https://www.tes.com/jobs/vacancy/head-inclusion-pearl-british-academy-ay27-28-abu-dhabi-2363934",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Learning Support Teacher (August 2027 start)",
+   "org": "Al Jazeera Academy (Ta'allum Group of Schools)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-august-2027-start-izghawa-doha-qatar-2365369",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Special Education Teacher (Special Educator)",
+   "org": "Ambassador School, Dubai (Bridge Education)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4495978134",
+   "method": "email"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Learning Support Assistant (LSA 1:1), Key Stage 1",
+   "org": "Kings' School Dubai",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-assistant-lsa-1-1-key-stage-1-dubai-2361810",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Inclusion Support Teacher",
+   "org": "The Scholars School (SIG), Al Quoz",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-support-teacher-united-arab-emirates-2363247",
    "method": "website"
   }
  ]

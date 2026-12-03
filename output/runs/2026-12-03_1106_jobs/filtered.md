@@ -1,0 +1,2 @@
+- The Scholars School Inclusion Support Teacher: وكيلان من 3 قرأوا QTS شرطاً إلزامياً – مستبعد.
+- Kings' School Dubai: مدرسة مختلفة عن Kings' Nad Al Sheba (قُدّم لها 30/11 لوظيفة أخرى) – ليست مكرراً.
