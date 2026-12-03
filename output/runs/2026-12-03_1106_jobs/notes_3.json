@@ -1,0 +1,106 @@
+{
+ "rejected": [
+  {
+   "title": "Director SEN School",
+   "org": "Awsaj Academy (Qatar Foundation)",
+   "url": "https://www.tes.com/jobs/vacancy/director-sen-school-doha-qatar-2365325",
+   "reason": "Requires 10 years international education experience incl. 5 years as school director"
+  },
+  {
+   "title": "Special Education Needs Coordinator (SENCO) - August 2027 (Female Only)",
+   "org": "Downe House Riyadh",
+   "url": "https://www.tes.com/jobs/vacancy/special-education-needs-coordinator-senco-august-2027-female-only-saudi-arabia-2364483",
+   "reason": "Female only"
+  },
+  {
+   "title": "Head of Inclusion",
+   "org": "The British International School of Jeddah",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-saudi-arabia-2361566",
+   "reason": "Mandatory teaching qualification with QTS + NASENCO-type award; closes 10/12/2026"
+  },
+  {
+   "title": "Head of Inclusion and SENCO (UAE Based Candidates only)",
+   "org": "The Scholars School",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-and-senco-uae-based-candidates-only-united-arab-emirates-2363640",
+   "reason": "UAE-based candidates only (he is in Jordan)"
+  },
+  {
+   "title": "Intervention / Nurture Teacher - Years 7 & 8 (Jan 2027)",
+   "org": "Kings' School Nad Al Sheba, Dubai",
+   "url": "https://www.tes.com/jobs/vacancy/intervention-nurture-teacher-years-7-and-8-ksnas-ay27-28-dubai-uae-2363859",
+   "reason": "Apply-by 3/12/2026 (today); literacy/numeracy intervention role needing recognised teaching qualification and KS2/secondary English-Maths teaching record - weak fit"
+  },
+  {
+   "title": "Inclusion Teacher / Primary Head of Inclusion (SENCO)",
+   "org": "Sharjah English School",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-sharjah-english-school-uae-united-arab-emirates-2360459",
+   "reason": "Posted 16 days ago (outside 14-day window)"
+  },
+  {
+   "title": "Teacher of Inclusion",
+   "org": "Muscat International School, by Amity",
+   "url": "https://www.tes.com/jobs/vacancy/teacher-of-inclusion-oman-2339595",
+   "reason": "Posted 107 days ago (outside 14-day window)"
+  },
+  {
+   "title": "Deputy SENDCo / Inclusion Lead",
+   "org": "Reigate Grammar School Riyadh",
+   "url": "https://www.tes.com/jobs/vacancy/deputy-sendco-inclusion-lead-saudi-arabia-2347942",
+   "reason": "Posted 65 days ago (outside 14-day window)"
+  },
+  {
+   "title": "Special Education Teacher / Specialist / Early Intervention / Visual Impairment (UAE MOE)",
+   "org": "UAE Ministry of Education",
+   "url": "https://careers.moe.gov.ae/en/uae/jobs/special-education-specialist-1100018869/",
+   "reason": "All MOE postings found are closed/expired (posted Mar-Jul 2026)"
+  },
+  {
+   "title": "Assistant/Associate Professor in Special Education",
+   "org": "Al Ain University",
+   "url": "https://www.naukrigulf.com/assistant-associate-professor-in-special-education-jobs-in-abu-dhabi-uae-in-al-ain-university-of-science-and-technology-2-to-5-years-n-cd-95579-jid-161225000091",
+   "reason": "Posting date '16 Dec' without year, likely 2025; could not open (Naukrigulf 503); professor role normally needs PhD"
+  },
+  {
+   "title": "Psychologist / ABA roles (Riyadh)",
+   "org": "various (Sabbar listings)",
+   "url": "https://sabbar.com/ar/jobs/c-الرياض-r-أخصائي-صحة-نفسية-سعودى/id-24c2154e-22fe-4b5d-a1f3-2969f66eefa8",
+   "reason": "Saudi nationals only + ABA certification"
+  }
+ ],
+ "login_needed": [
+  {
+   "site": "TES",
+   "note": "Applications via Tes Quick apply / school portals need the user's Tes account (not signed in)"
+  },
+  {
+   "site": "LinkedIn",
+   "note": "Public guest search works but returns 429 after 2 requests; no sign-in attempted"
+  }
+ ],
+ "failed": [
+  {
+   "site": "Naukrigulf",
+   "reason": "www.naukrigulf.com returns HTTP 503; m.naukrigulf.com not in allowed network. Leads seen only in search snippets, dates unverifiable: United School International SEN Teacher (jid-031225500622 / 081225500573), Queen's International School ALN Teacher, Teach Away client Autism Teacher Doha, ASQ Learning Support/SEN Teacher Doha"
+  },
+  {
+   "site": "GEMS Education careers",
+   "reason": "careers.gemseducation.com HTTP 503"
+  },
+  {
+   "site": "UAE MOE careers",
+   "reason": "search/list pages 404; individual postings open but all closed"
+  },
+  {
+   "site": "LinkedIn Jobs (public)",
+   "reason": "Rate-limited (429); qa.linkedin.com not in allowed network; bulk per-keyword sweep by script was denied by permission system. Qatar 14-day results checked once: no SEN roles except known UDST Head, Accessibility Services"
+  },
+  {
+   "site": "untalent.org, jordan.tanqeeb.com, greenhouse.io",
+   "reason": "Hosts not in session's allowed network (Jordan leads: World Vision Inclusive Education Coordinator, 'Inclusive Education Specialist - Jordan' unverified)"
+  },
+  {
+   "site": "keywords not individually searched",
+   "reason": "Due to the above blocks these were not searched one by one: Resource Room Teacher, ASD Teacher, Inclusion Coordinator, Inclusion Lead, Head of Learning Support, Student Support Services Coordinator, Assistant Lecturer, معلم غرفة مصادر, منسق تعليم دامج, منسق الدمج, معلم توحد, مدرب تربوي, محاضر تربية خاصة, عضو هيئة تدريس, أخصائي تقييم وتشخيص, مركز تأهيل, IEP, Individualized Education Plan, Learning Disabilities, ADHD, Intellectual Disability, Behavior Modification, Differentiated Instruction, Assessment and Diagnosis, Progress Monitoring, Resource Room, Multidisciplinary Team, Parent Communication, Teacher Training, الإمارات, السعودية, الكويت, عُمان, البحرين"
+  }
+ ]
+}
