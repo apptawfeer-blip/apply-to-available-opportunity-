@@ -1,0 +1,23 @@
+{
+ "status": "failed",
+ "reason": "Two Chrome browsers were connected (Browser 1 344759fc..., Browser 2 bc79185b...) and none was selected for this session. The Claude in Chrome tool requires the user to choose the browser and forbids choosing automatically; the run is unattended, so no browser action was possible. No site was searched.",
+ "fix": "Keep only the Profile 18 Chrome connected before 10:05, or select the browser once (switch_browser) so later runs use it.",
+ "coverage": [],
+ "login_needed": [{"site": "all sites", "reason": "browser not selected (2 Chrome browsers connected)"}],
+ "rejected": [],
+ "sites": [
+  {"site": "LinkedIn Jobs", "found": 0, "skipped_reason": "browser not selected"},
+  {"site": "Indeed", "found": 0, "skipped_reason": "browser not selected"},
+  {"site": "GulfTalent", "found": 0, "skipped_reason": "browser not selected"},
+  {"site": "Naukrigulf", "found": 0, "skipped_reason": "browser not selected"},
+  {"site": "Facebook job groups", "found": 0, "skipped_reason": "browser not selected"},
+  {"site": "Bayt", "found": 0, "skipped_reason": "browser not selected"},
+  {"site": "Akhtaboot", "found": 0, "skipped_reason": "browser not selected"},
+  {"site": "TES", "found": 0, "skipped_reason": "browser not selected"},
+  {"site": "Teach Away", "found": 0, "skipped_reason": "browser not selected"},
+  {"site": "Seek Teachers", "found": 0, "skipped_reason": "browser not selected"},
+  {"site": "Taaleem", "found": 0, "skipped_reason": "browser not selected"},
+  {"site": "GEMS", "found": 0, "skipped_reason": "browser not selected"},
+  {"site": "SEK Qatar", "found": 0, "skipped_reason": "browser not selected"}
+ ]
+}
