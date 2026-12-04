@@ -1,0 +1,70 @@
+{
+ "rejected": [
+  {
+   "org": "مركز رواد التأهيل (جنوب الرياض)",
+   "url": "https://x.com/iHR_80/status/2080030720701939936",
+   "reason": "Saudi nationality only; female only; posted ~Jul 2026 (older than 14 days)"
+  },
+  {
+   "org": "مجمع الأمير سلطان للتأهيل / إيفاء",
+   "url": "https://x.com/PSRC_KSA/status/1953812601621594531",
+   "reason": "Saudi nationality only; posted Aug 2025"
+  },
+  {
+   "org": "مركز رواد التأهيل (حي الشفا، الرياض)",
+   "url": "https://x.com/abdalah_hr/status/1966261090427482464",
+   "reason": "Saudi women only; posted Sep 2025"
+  },
+  {
+   "org": "مركز أفق للتأهيل (الدمام)",
+   "url": "https://x.com/af_6y/status/1942354996483277243",
+   "reason": "Saudi nationality preferred; posted Jul 2025"
+  },
+  {
+   "org": "ABA specialist Jeddah (Al-Nuaim)",
+   "url": "https://x.com/af_6y/status/1897489720722051324",
+   "reason": "Saudi nationality only; posted Mar 2025"
+  },
+  {
+   "org": "معلمة تربية خاصة – الدمام (wadhefaplus)",
+   "url": "https://x.com/wadhefaplus/status/2029642603474399656",
+   "reason": "female-only post; Mar 2026 (older than 14 days)"
+  },
+  {
+   "org": "Muscat Educational Directorate – learning-difficulties teachers",
+   "url": "https://x.com/EduGovMct/status/1940337295560974678",
+   "reason": "female only, internal (current Omani staff); Jul 2025"
+  },
+  {
+   "org": "University of Technology and Applied Sciences (Oman)",
+   "url": "https://x.com/utas_oman/status/2119340571802349784",
+   "reason": "general teaching vacancies (reg. 8 Nov–13 Dec 2026), special education not stated; posted ~8 Nov 2026 (older than 14 days); likely Omanisation – job-site agents may check jobs.utas.edu.om"
+  },
+  {
+   "org": "Qatar CSB/MOEHE government school vacancies (Afedne)",
+   "url": "https://x.com/QatarAfedne/status/2097639766300795326",
+   "reason": "general announcement ~Sep 2026, older than 14 days; apply via portal"
+  },
+  {
+   "org": "Dubai Shadow Teachers group (3-year-old with ADHD, Sustainable City)",
+   "url": "https://www.facebook.com/p/Dubai-Shadow-Teachers-100057209060270/",
+   "reason": "undated private family request, requires UAE visa + own transport; cannot verify date"
+  },
+  {
+   "org": "Amman Arab University faculty call",
+   "url": "https://x.com/AmmanArabUni/status/2073712833133428963",
+   "reason": "~Jul 2026, older than 14 days, special education not stated"
+  }
+ ],
+ "login_needed": [
+  "facebook.com groups/pages (live feeds not indexed; reading requires login)",
+  "instagram.com profiles/stories",
+  "x.com live search (requires login)",
+  "tiktok.com discover pages show undated content"
+ ],
+ "failed": [
+  "WebFetch x.com: host blocked in cloud session network (ENOTFOUND)",
+  "WebFetch www.facebook.com: host blocked in cloud session network (ENOTFOUND)",
+  "WebSearch site: operator ignored for social domains; used allowed_domains filter instead – index returned almost no posts from last 14 days"
+ ]
+}
