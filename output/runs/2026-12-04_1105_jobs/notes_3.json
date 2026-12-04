@@ -1,0 +1,122 @@
+{
+ "rejected": [
+  {
+   "title": "Director SEN School",
+   "org": "Awsaj Academy (Qatar Foundation)",
+   "url": "https://www.tes.com/jobs/vacancy/director-sen-school-doha-qatar-2365325",
+   "reason": "Needs 10 years in international education incl. 5 as a school director"
+  },
+  {
+   "title": "Special Education Needs Coordinator (SENCO) - August 2027 (Female Only)",
+   "org": "Downe House Riyadh",
+   "url": "https://www.tes.com/jobs/vacancy/special-education-needs-coordinator-senco-august-2027-female-only-saudi-arabia-2364483",
+   "reason": "Female only"
+  },
+  {
+   "title": "Head of Inclusion and SENCO (UAE Based Candidates only)",
+   "org": "The Scholars School",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-and-senco-uae-based-candidates-only-united-arab-emirates-2363640",
+   "reason": "UAE-based candidates only; senior leadership role"
+  },
+  {
+   "title": "Inclusion Teacher",
+   "org": "Sharjah English School",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-sharjah-english-school-uae-united-arab-emirates-2360459",
+   "reason": "Posted 17 days ago (more than 14); closes 04/01/2027"
+  },
+  {
+   "title": "Primary Head of Inclusion (SENCO)",
+   "org": "Sharjah English School",
+   "url": "https://www.tes.com/jobs/vacancy/primary-head-of-inclusion-senco-sharjah-english-school-uae-united-arab-emirates-2360450",
+   "reason": "Posted 17 days ago; leadership role"
+  },
+  {
+   "title": "Head of Inclusion",
+   "org": "The British International School of Jeddah",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-saudi-arabia-2361566",
+   "reason": "Posted 15 days ago; leadership role; closes 10/12/2026"
+  },
+  {
+   "title": "HLTA for Learning Support - Local Hire",
+   "org": "Sherborne School Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/hlta-for-learning-support-local-hire-qatar-2361075",
+   "reason": "Posted 16 days ago; local hire only"
+  },
+  {
+   "title": "Pre-Prep Inclusion Teacher - August 2027",
+   "org": "Queen Elizabeth's School, Dubai Sports City",
+   "url": "https://www.tes.com/jobs/vacancy/pre-prep-inclusion-teacher-august-2027-united-arab-emirates-2360067",
+   "reason": "Posted 21 days ago"
+  },
+  {
+   "title": "Teacher of Inclusion",
+   "org": "Muscat International School, by Amity",
+   "url": "https://www.tes.com/jobs/vacancy/teacher-of-inclusion-oman-2339595",
+   "reason": "Posted 108 days ago"
+  },
+  {
+   "title": "Deputy SENDCo / Inclusion Lead",
+   "org": "Reigate Grammar School Riyadh",
+   "url": "https://www.tes.com/jobs/vacancy/deputy-sendco-inclusion-lead-saudi-arabia-2347942",
+   "reason": "Posted 66 days ago"
+  },
+  {
+   "title": "Special Education Teacher (Dubai & Northern Emirates)",
+   "org": "UAE Ministry of Education",
+   "url": "https://careers.moe.gov.ae/en/uae/jobs/special-education-teacher-dubai-northern-emirates-1100008865/",
+   "reason": "Posted 29/01/2026 (open-ended, not within 14 days); requires teaching licence within 2 years, IELTS 5/EMSAT"
+  },
+  {
+   "title": "Special Education Specialist",
+   "org": "UAE Ministry of Education (Ajman)",
+   "url": "https://careers.moe.gov.ae/en/uae/jobs/special-education-specialist-1100018869/",
+   "reason": "Closed/expired (posted 29/04/2026)"
+  },
+  {
+   "title": "Naukrigulf SEN listings (United School International, ASQ, Al Jazeera Academy, Queen's Intl)",
+   "url": "https://www.naukrigulf.com/sen-teacher-jobs",
+   "reason": "Job IDs date to Nov-Dec 2025 (old); site itself returned 503"
+  },
+  {
+   "title": "Teach Away Al-Bayan Bilingual School Learning Support Specialists (Kuwait)",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/middle-school-learning-support-specialist",
+   "reason": "Closed (Aug 2025 start), licence required"
+  }
+ ],
+ "login_needed": [
+  {
+   "site": "LinkedIn Jobs",
+   "reason": "Guest API redirects to login/challenge; www.linkedin.com returned 429; qa./kw.linkedin.com blocked by network. Search snippets mention Hamilton International School SEN Teacher (Doha), NEOM Learning Support Teacher (Tabuk), Atlas Teachers SEN Teacher (Kuwait) but dates/details could not be verified"
+  }
+ ],
+ "failed": [
+  {
+   "site": "Naukrigulf",
+   "reason": "HTTP 503 on all pages (WebFetch); curl error"
+  },
+  {
+   "site": "GEMS Education careers",
+   "reason": "HTTP 503 on search and job pages"
+  },
+  {
+   "site": "UAE MOE careers search",
+   "reason": "Search page is JS-only; individual job pages fetchable, none recent in special education"
+  },
+  {
+   "site": "TES browse pages",
+   "reason": "/jobs/browse/* return 0 results; used /jobs/search?keywords= instead (worked, page 2 pagination not served)"
+  },
+  {
+   "site": "GulfTalent, Bayt, Indeed",
+   "reason": "HTTP 403"
+  },
+  {
+   "site": "Glassdoor, Jooble, Qureos, Tanqeeb, MNCJobsGulf",
+   "reason": "Host not allowed in session network (ENOTFOUND)"
+  },
+  {
+   "site": "SEK International School Qatar",
+   "reason": "Only 1 job (PYP Homeroom Teacher) - not relevant"
+  }
+ ]
+}
