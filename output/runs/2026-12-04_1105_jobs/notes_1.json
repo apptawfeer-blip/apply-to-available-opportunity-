@@ -1,0 +1,71 @@
+{
+ "rejected": [
+  {
+   "title": "Director SEN School",
+   "org": "Awsaj Academy (Qatar Foundation)",
+   "url": "https://www.tes.com/jobs/vacancy/director-sen-school-doha-qatar-2365325",
+   "reason": "Needs 10 yrs international education incl. 5 yrs as school director"
+  },
+  {
+   "title": "Head, Accessibility Services",
+   "org": "UDST",
+   "url": "https://www.linkedin.com/jobs/view/4484670409",
+   "reason": "Already known"
+  },
+  {
+   "title": "Teaching Assistant (general)",
+   "org": "Compass International School Doha / Nord Anglia Al Khor",
+   "url": "https://qa.linkedin.com/jobs/view/teaching-assistant-at-compass-international-school-doha-4497149065",
+   "reason": "General classroom TA, not special education; NAISAK TA already known"
+  },
+  {
+   "title": "Counselor / Elementary School Counselor",
+   "org": "American School of Kuwait",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/ms-counselor",
+   "reason": "School counselling role, not his field"
+  },
+  {
+   "title": "اخصائي نفسي - مركز همة القصيم",
+   "org": "TALEMIA",
+   "url": "https://www.linkedin.com/jobs/view/4495170237",
+   "reason": "Psychologist role, not special education"
+  },
+  {
+   "title": "Expression of Interest Teaching Opportunities - Oman August 2027",
+   "org": "GEMS Adrak Global School",
+   "url": "https://www.linkedin.com/jobs/view/4493774366",
+   "reason": "General EOI, no SEN/inclusion role mentioned"
+  },
+  {
+   "title": "Deputy SENDCo / Inclusion Lead",
+   "org": "Reigate Grammar School Riyadh",
+   "url": "https://www.tes.com/jobs/vacancy/deputy-sendco-inclusion-lead-saudi-arabia-2347942",
+   "reason": "Posted 66 days ago (outside 14-day window)"
+  },
+  {
+   "title": "SEN Teacher - Al Danah Campus / Inclusion Teacher Liwa / SEN Teacher Al Shomoukh",
+   "org": "Teach Away listings",
+   "url": "https://www.teachaway.com",
+   "reason": "Already in known_orgs"
+  },
+  {
+   "title": "SEN Teacher - Kindergarten (Inclusion)",
+   "org": "Horizon Private School",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/sen-teacher-kindergarten-inclusion",
+   "reason": "Already in known_orgs"
+  }
+ ],
+ "login_needed": [
+  "LinkedIn Apply (Modern Montessori) requires sign-in; alternative via jobs.inspirededu.com",
+  "Indeed full listings"
+ ],
+ "failed": [
+  "bayt.com: HTTP 403 for WebFetch (only search snippets, all stale)",
+  "qa.indeed.com: HTTP 403",
+  "gamma.bayt.com, careers.nordangliaeducation.com, Aldar Oracle portal (fa-etxx-saasfaprod1.fa.ocs.oraclecloud.com), edu.gov.qa, jo.linkedin.com, sabbar.com, teachingabroaddirect.co.uk: blocked by session network (ENOTFOUND)",
+  "tawtheef.edu.gov.qa: HTTP 406",
+  "careers.moe.gov.ae: page loads with no listings (JS)",
+  "LinkedIn guest API intermittent 429; GEMS 'Inclusion Teacher - August 2027' (linkedin 4495305200) details not fetched, probably same as known GEMS Metropole Al Waha posting",
+  "Lead not verified: Teaching Abroad Direct 'Learning Support Teacher, British International School in Doha' apply by 31/12/2026 (site blocked, likely requires QTS)"
+ ]
+}
