@@ -224,7 +224,11 @@
   "t2:learning support assistant lsa 1 1 key stage 1|uae|kings": "2026-12-03",
   "t2:inclusion support teacher|uae|scholars": "2026-12-03",
   "u:tes.com/jobs/vacancy/inclusion-support-teacher-united-arab-emirates-2363247": "2026-12-03",
-  "t:scholars sig al quoz|inclusion support teacher|uae": "2026-12-03"
+  "t:scholars sig al quoz|inclusion support teacher|uae": "2026-12-03",
+  "u:linkedin.com/jobs/view/4497670743": "2026-12-04",
+  "t:modern montessori jordan inspired education|learning support teacher|jordan": "2026-12-04",
+  "li:4497670743": "2026-12-04",
+  "t2:learning support teacher|jordan|modern": "2026-12-04"
  },
  "jobs": [
   {
@@ -882,6 +886,14 @@
    "country": "UAE",
    "url": "https://www.tes.com/jobs/vacancy/inclusion-support-teacher-united-arab-emirates-2363247",
    "method": "website"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Learning Support Teacher",
+   "org": "Modern Montessori School - Jordan (Inspired Education)",
+   "country": "Jordan",
+   "url": "https://www.linkedin.com/jobs/view/4497670743",
+   "method": "linkedin"
   }
  ]
 }

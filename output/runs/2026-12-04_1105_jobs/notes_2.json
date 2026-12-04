@@ -1,0 +1,136 @@
+{
+ "rejected": [
+  {
+   "title": "Primary Inclusion Teacher (Jan 2027)",
+   "org": "Unnamed international school via SeekTeachers (STJ65146)",
+   "url": "https://www.seekteachers.com/job-detail.asp?job_id=65146",
+   "reason": "Must be western trained (USA/UK/Canada/etc.) and native English speaker; recognised teaching qualification required. Deadline 31/12/2026."
+  },
+  {
+   "title": "Primary Head of Inclusion (SENCO)",
+   "org": "Sharjah English School",
+   "url": "https://www.tes.com/jobs/vacancy/primary-head-of-inclusion-senco-sharjah-english-school-uae-united-arab-emirates-2360450",
+   "reason": "Requires BEd with QTS or BA + PGCE (teaching qualification Amer lacks); posted date not stated; deadline 04/01/2027."
+  },
+  {
+   "title": "SENCO (August 2027)",
+   "org": "Downe House Riyadh",
+   "url": "https://www.tes.com/jobs/browse/saudi-arabia",
+   "reason": "Female only (per listing title); apply by 12/12/2026."
+  },
+  {
+   "title": "SEND Teacher",
+   "org": "Unnamed American international school, Doha (Lesson Abroad, 23/11/2026)",
+   "url": "https://gulfjobs.el7far.com/2026/11/send-teacher-l68r859r.html",
+   "reason": "Teaching qualification from UK/IE/US/CA/NZ/AU/ZA required (snippet; site not reachable to verify)."
+  },
+  {
+   "title": "Learning Support Practitioner (Jan 2027)",
+   "org": "Qatar International School",
+   "url": "https://gulfjobs.el7far.com/2026/12/qatar-international-school-is.html",
+   "reason": "Local hire with own sponsorship only (snippet; qis.org and el7far not reachable to verify). Closing 30/01/2027, apply by email (email not seen)."
+  },
+  {
+   "title": "Head of Support for Learning (SENCo) - Al Waha, Aug 2027",
+   "org": "British International School Riyadh",
+   "url": "https://jobxdubai.com/jobs/4329-head-of-support-for-learning-senco-al-waha-campus-required-august-2027",
+   "reason": "Closed 29/11/2026."
+  },
+  {
+   "title": "Secondary SEN Teacher",
+   "org": "Compass International School Doha",
+   "url": "https://www.tes.com/jobs/vacancy/secondary-sen-teacher-doha-qatar-2343159",
+   "reason": "Requires QTS/PGCE; apply-by 23/09/2026 (closed)."
+  },
+  {
+   "title": "Senior School SENCo (Jan 2027)",
+   "org": "Repton Dubai",
+   "url": "https://www.tes.com/en-au/jobs/employer/repton-school-dubai-1057021",
+   "reason": "Apply-by 29/10/2026 (closed)."
+  },
+  {
+   "title": "Primary Head of Learning Support (Aug 2027)",
+   "org": "Doha College",
+   "url": "https://www.tes.com/jobs/employer/doha-college-1057068",
+   "reason": "Apply-by 18/11/2026 (closed)."
+  },
+  {
+   "title": "Learning Support teacher (Aug 2027), Jeddah",
+   "org": "via Teacher Horizons",
+   "url": "https://www.teacherhorizons.com/jobs?countries=Saudi+Arabia",
+   "reason": "Apply before 20/11/2026 (closed)."
+  },
+  {
+   "title": "Speech & Language Therapist / Counselor",
+   "org": "Ahliyyah & Mutran (Akhtaboot, 02/12/2026)",
+   "url": "https://www.akhtaboot.com/en/jordan/jobs/amman/167872-Speech---Language-Therapist-at-Ahliyyah---Mutran",
+   "reason": "Not special-education roles (SLT/counselling specialisms)."
+  },
+  {
+   "title": "Special education teacher (Qatar MOEHE)",
+   "org": "Qatar Ministry of Education",
+   "url": "https://khalejy.com/ministry-of-education-qatar-jobs/",
+   "reason": "Reported as for Qatari nationals / males only."
+  },
+  {
+   "title": "Deputy SENDCo / Inclusion Lead",
+   "org": "Reigate Grammar School Riyadh",
+   "url": "https://www.tes.com/jobs/vacancy/deputy-sendco-inclusion-lead-saudi-arabia-2347942",
+   "reason": "main agent: posted ~Oct 2026 (agents 1 and 3 dated it 66 days old) - outside 14-day window"
+  }
+ ],
+ "login_needed": [
+  {
+   "site": "GulfTalent",
+   "url": "https://www.gulftalent.com",
+   "note": "HTTP 403 for all listing/job pages from cloud (bot protection); not signed in per rules. Search snippets showed only old listings (Jul-Oct 2026)."
+  },
+  {
+   "site": "Indeed Gulf (qa/ae/sa/kw/om/bh/jo)",
+   "url": "https://qa.indeed.com/jobs?q=special+education",
+   "note": "HTTP 403 from cloud."
+  },
+  {
+   "site": "Taaleem careers",
+   "url": "https://careers.taaleem.ae",
+   "note": "Search results load by JavaScript (Talentera); homepage showed only 10 recent non-SEN jobs; job-application links redirect to login. Known Taaleem inclusion/ILSA jobs already in known_orgs."
+  }
+ ],
+ "failed": [
+  {
+   "site": "Qatar Foundation careers",
+   "url": "https://careers.qf.org.qa",
+   "note": "Host does not resolve in cloud; qf.org.qa/careers has no listings (only talentacquisition@qf.org.qa). No open QF SEN vacancies found via search."
+  },
+  {
+   "site": "SeekTeachers",
+   "url": "https://www.seekteachers.com",
+   "note": "Keyword filter does not work via URL; Qatar/Saudi/Support-staff lists contained no SEN roles except STJ65146 (rejected)."
+  },
+  {
+   "site": "Akhtaboot",
+   "url": "https://www.akhtaboot.com/en/jordan/jobs",
+   "note": "All 3 Jordan pages + Saudi page checked: no special-education roles in last 14 days."
+  },
+  {
+   "site": "Saudi Cultural Attache Amman",
+   "url": "",
+   "note": "No URL; no 2026 contracting announcement for special education found."
+  },
+  {
+   "site": "GEMS careers (Inclusion Teacher - Senior School / Prep School April 2027, GEMS Wellington Dubai Hills; GEMS Al Barsha National School Inclusion Jan 2027)",
+   "url": "https://jobxdubai.com/jobs/5497964-inclusion-teacher-senior-school-april-2027",
+   "note": "Seen only in search snippets; careers.gemseducation.com 503 and jobxdubai not resolvable - could not verify, not added. UAE, possibly covered by another agent."
+  },
+  {
+   "site": "ISG / International Schools Group Eastern Province (30 vacancies incl. learning support teacher, 01/12/2026)",
+   "url": "https://www.kedmah.com/jobs/15384",
+   "note": "Seen in snippet only; host not resolvable - unverified."
+  },
+  {
+   "site": "Blocked hosts (DNS)",
+   "url": "",
+   "note": "naukrigulf, teacherhorizons, jooble, glassdoor, laimoon, tanqeeb, asq-international, el7far, seriousteachers, edarabia, sabbar, freehire, jobxdubai, qatarjo, souq-alwazaif, pravasinewsdaily, jobleads, qis.org, kedmah, edvectus, schrole not reachable from cloud."
+  }
+ ]
+}
