@@ -228,7 +228,21 @@
   "u:linkedin.com/jobs/view/4497670743": "2026-12-04",
   "t:modern montessori jordan inspired education|learning support teacher|jordan": "2026-12-04",
   "li:4497670743": "2026-12-04",
-  "t2:learning support teacher|jordan|modern": "2026-12-04"
+  "t2:learning support teacher|jordan|modern": "2026-12-04",
+  "t:icademy middle east|inclusion support learning coach for january 2027|uae": "2026-12-05",
+  "u:linkedin.com/jobs/view/4494513256": "2026-12-05",
+  "t2:inclusion support learning coach for january 2027|uae|icademy": "2026-12-05",
+  "li:4494513256": "2026-12-05",
+  "t:waad academy schools|shadow teacher part time|saudi": "2026-12-05",
+  "li:4498524732": "2026-12-05",
+  "t2:shadow teacher part time|saudi|waad": "2026-12-05",
+  "u:linkedin.com/jobs/view/4498524732": "2026-12-05",
+  "u:tes.com/jobs/vacancy/head-of-senco-saudi-arabia-2366051": "2026-12-05",
+  "t:aldenham prep riyadh|head of senco|saudi": "2026-12-05",
+  "t2:head of senco|saudi|aldenham": "2026-12-05",
+  "u:tes.com/jobs/vacancy/high-school-learning-support-teacher-united-arab-emirates-2364891": "2026-12-05",
+  "t:american of dubai asd|high learning support teacher|uae": "2026-12-05",
+  "t2:high learning support teacher|uae|american": "2026-12-05"
  },
  "jobs": [
   {
@@ -894,6 +908,38 @@
    "country": "Jordan",
    "url": "https://www.linkedin.com/jobs/view/4497670743",
    "method": "linkedin"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Inclusion Support Learning Coach (for January 2027)",
+   "org": "iCademy Middle East",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4494513256",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Shadow Teacher - Part time",
+   "org": "Waad Academy Schools",
+   "country": "Saudi",
+   "url": "https://www.linkedin.com/jobs/view/4498524732",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Head of SENCo",
+   "org": "Aldenham Prep Riyadh",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-senco-saudi-arabia-2366051",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "High School Learning Support Teacher",
+   "org": "American School of Dubai (ASD)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/high-school-learning-support-teacher-united-arab-emirates-2364891",
+   "method": "website"
   }
  ]
 }
