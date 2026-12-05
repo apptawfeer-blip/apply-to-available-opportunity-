@@ -1,0 +1,56 @@
+{
+ "rejected": [
+  {
+   "title": "Primary Inclusion Teacher - Abu Dhabi - January 2027 start",
+   "org": "Unnamed international school (via SeekTeachers agency)",
+   "country": "UAE",
+   "url": "https://www.seekteachers.com/job-detail.asp?job_id=65146",
+   "reason": "Requires western-trained (USA/UK/Canada/Ireland/Aus/NZ/SA) native English speaker with recognised teaching qualification; non-western-trained not accepted. Closing 2026-12-31."
+  },
+  {
+   "title": "Director SEN School",
+   "org": "Awsaj Academy (Qatar Foundation Schools)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/director-sen-school-doha-qatar-2365325",
+   "reason": "Requires 10 years international education incl. 5 years as a school director; Amer has no school-director experience. Closing 2026-12-30, apply via Schrole."
+  },
+  {
+   "title": "SEN Teacher - January 2027",
+   "org": "Harrow International School Dubai (Taaleem)",
+   "country": "UAE",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/sen-teacher-january-2027-1100021708/",
+   "reason": "Posted 2026-11-19 (16 days ago, outside 14-day window). Otherwise relevant: still open until 2027-01-18, apply via Taaleem careers portal; no QTS stated in ad. Main agent may decide to include."
+  }
+ ],
+ "blocked": [
+  {
+   "site": "GulfTalent",
+   "detail": "HTTP 403 for search and job pages (WebFetch and curl). Earlier WebSearch snippets showed UAE SEN/Inclusion listings (e.g. gulftalent.com/uae/jobs/sen-teacher-661571, sen-teacher-661190, inclusion-teacher-659026) but posting dates/employers could not be verified."
+  },
+  {
+   "site": "Indeed Gulf (qa/ae/sa/kw/om/bh/jo)",
+   "detail": "HTTP 403 from this cloud."
+  },
+  {
+   "site": "Qatar Foundation careers portal",
+   "detail": "qf.org.qa/careers has no listings; careers.qf.org.qa unreachable (no response). Checked QF schools via TES instead: only Awsaj Director SEN School (rejected) and QAK Special Education Teacher - Middle School (already known)."
+  },
+  {
+   "site": "Taaleem careers search",
+   "detail": "Search page is JS-only; worked around by enumerating job IDs 1100021700-1100021960 (all postings 2026-11-18 to 12-01). Relevant ones all already known (Harrow ILSA x2, LSA (Inclusion), LSA Immediate Requirement) or outside window (Harrow SEN Teacher, 11-19)."
+  },
+  {
+   "site": "WebSearch",
+   "detail": "Shared per-turn WebSearch budget (200) was exhausted early in this run, so site: searches and Arabic/social keyword searches via search engine could not be done; relied on direct site fetches."
+  },
+  {
+   "site": "الملحقية الثقافية السعودية – عمّان",
+   "detail": "No URL in sites file and WebSearch budget exhausted; not searched."
+  }
+ ],
+ "login_needed": [],
+ "coverage_notes": {
+  "SeekTeachers": "Every keyword x UAE, Saudi, Qatar, Oman, Kuwait, Bahrain (site has no Jordan). Only new-this-week SEN item was job 65146 (rejected); other SEN hits are old IDs (39828-63974) with no posting date.",
+  "Akhtaboot": "Every keyword run on Middle East search, but site ignores query; scanned all 67 active Middle East jobs (posted up to 2026-12-03): no special education/inclusion/shadow/trainer roles (closest: Ahliyyah & Mutran Speech & Language Therapist and Counselor, Amman - not matching)."
+ }
+}
