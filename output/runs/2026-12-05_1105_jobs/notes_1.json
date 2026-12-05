@@ -1,0 +1,126 @@
+{
+ "rejected": [
+  {
+   "title": "SEN Teacher",
+   "org": "Apple School",
+   "country": "UAE",
+   "url": "https://www.bayt.com/en/uae/jobs/sen-teacher-75255042/",
+   "reason": "Bayt snippet says posting is more than 30 days old (outside 14-day window), although deadline is 2027-01-29"
+  },
+  {
+   "title": "Student Support Assistant (AEN team)",
+   "org": "The British International School Abu Dhabi (Nord Anglia)",
+   "country": "UAE",
+   "url": "https://www.bayt.com/en/uae/jobs/student-support-assistant-75250536/",
+   "reason": "Bayt ID from the same batch as Apple School (>30 days old); posting date not verifiable, Bayt blocked (403); assistant-level role"
+  },
+  {
+   "title": "Assistant Professor of Applied Behavior Analysis",
+   "org": "Abu Dhabi University",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4457140382",
+   "reason": "Assistant professor rank (needs PhD/research record, ABA certification context); he has MA only (PhD not to be mentioned for universities)"
+  },
+  {
+   "title": "Associate Lecturer / Lecturer-Senior Lecturer",
+   "org": "University of Wollongong in Dubai",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4493982994",
+   "reason": "Business (Finance/Economics/Marketing/Management) and Computer Science disciplines, not special education (4496710020 also CS)"
+  },
+  {
+   "title": "أخصائي نطق وتخاطب - مركز همة القصيم",
+   "org": "TALEMIA التعليمية",
+   "country": "Saudi",
+   "url": "https://www.linkedin.com/jobs/view/4495156760",
+   "reason": "Speech-language therapy, not his field"
+  },
+  {
+   "title": "Faculty of Communication Sciences & Disorder",
+   "org": "IUK",
+   "country": "Kuwait",
+   "url": "https://www.linkedin.com/jobs/view/4495259717",
+   "reason": "Speech/communication disorders faculty, not special education"
+  },
+  {
+   "title": "Regional Inclusiveness & Community Engagement Expert",
+   "org": "OTR Company for Training and Consultancy",
+   "country": "Saudi",
+   "url": "https://www.linkedin.com/jobs/view/4495463805",
+   "reason": "Community engagement/consultancy role, not education; details page did not load"
+  },
+  {
+   "title": "Inclusion Assistant (UAEN) / Teaching Assistant (UAE National) / Classroom Assistant (UAEN)",
+   "org": "Aldar Education / GEMS Education",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4493820126",
+   "reason": "UAE nationals only"
+  },
+  {
+   "title": "SEN Teacher (Emirati)",
+   "org": "(Bayt, Al Ain)",
+   "country": "UAE",
+   "url": "https://bayt.com/en/uae/jobs/sen-teacher-emirati-special-educational-needs-al-ain-72315797",
+   "reason": "Emirati nationality required; posted 2025"
+  },
+  {
+   "title": "Pediatric Speech-Language Therapist / Pediatric OT Team Leader",
+   "org": "Play To Say Center",
+   "country": "Jordan",
+   "url": "https://www.linkedin.com/jobs/view/4494521308",
+   "reason": "Therapy roles (SLP/OT), not his field"
+  },
+  {
+   "title": "Teacher of Inclusion / SEN Teacher (Liwa LISQ, Aldar ABO AY26/27, Bloom)",
+   "org": "Teach Away listings",
+   "country": "UAE",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/seninclusion-teacher",
+   "reason": "Closed ('no longer accepting applications') and old"
+  },
+  {
+   "title": "Many WebSearch hits (TES, GulfTalent, Naukrigulf, Sabbar, wdeftksa, Muscat University SES, HOPE Qatar, KDA Kuwait)",
+   "org": "various",
+   "country": "various",
+   "url": "",
+   "reason": "Outside 14-day window (2025 / early-2026 postings) or closed deadlines; Saudi charity ads Saudi-only"
+  },
+  {
+   "title": "Already known (skipped)",
+   "org": "UDST Head Accessibility Services; ISG Learning Support Teacher x2; GEMS SEN/Inclusion/SEND x6; Aldar Inclusion x3; The Arbor School; Ambassador School Dubai; Modern Montessori Jordan LST; PlaySchool ABA (Jordan); Al Shomoukh SEN Teacher; NAISAK/Compass TA",
+   "country": "various",
+   "url": "",
+   "reason": "In known_orgs.txt"
+  }
+ ],
+ "blocked": [
+  "bayt.com and gamma.bayt.com: HTTP 403 for WebFetch; only WebSearch snippets (mostly stale)",
+  "Indeed (ae/qa/sa.indeed.com, profile.indeed.com): not fetchable; WebSearch returned no Indeed listings - covered Indeed keywords via LinkedIn guest search instead",
+  "gulftalent.com: HTTP 403",
+  "jobxdubai.com, www.bisr.com.sa: ENOTFOUND (outside session network allowlist)",
+  "careers.nordangliaeducation.com, Aldar Oracle portal, tawtheef.edu.gov.qa: blocked/unavailable in previous runs, not re-tried; Nord Anglia & Aldar checked via WebSearch + LinkedIn (no new SEN roles beyond known)",
+  "teachaway.com search page only shows 8 featured jobs (no keyword results); individual old SEN listings are closed",
+  "LinkedIn: all 462 keyword x country guest searches returned 200 (66 keywords x 7 countries, last 14 days); location 'Jordan' resolved to Jordan, PA (USA) so Jordan was re-run with geoId 103710677 (66 more searches)",
+  "WebSearch budget for the turn (200, shared) was exhausted near the end; a few Bayt ID checks (e.g. head-inclusion-75501147, UAE) could not be completed"
+ ],
+ "login_needed": [
+  "LinkedIn 'Apply' for iCademy Middle East and Waad Academy Schools requires sign-in",
+  "Bayt apply requires login (account alsaydhamr77@gmail.com)",
+  "Indeed full listings require login"
+ ],
+ "unverified_leads": [
+  {
+   "title": "Support for Learning Teacher (Senior School) - Al Waha Campus - Required Immediately",
+   "org": "British International School Riyadh (BISR)",
+   "country": "Saudi",
+   "url": "https://jobxdubai.com/jobs/4252-support-for-learning-teacher-senior-school-al-waha-campus-required-immediately",
+   "note": "WebSearch snippet: closing 10 Dec 2026, start 3 Jan 2027. Posting date unknown, page and bisr.com.sa blocked, so could not verify window or requirements (BISR usually wants a recognised teaching qualification). Same aggregator also lists BISR Al Waha / DQ Support for Learning Teacher and Head of SfL/SENCO for Aug 2027 (ids 4308, 4319, 4329) - not in known_orgs; BISR Al Hamra ones are known."
+  },
+  {
+   "title": "Head - Inclusion",
+   "org": "unknown (Bayt UAE)",
+   "country": "UAE",
+   "url": "https://www.bayt.com/en/uae/jobs/head-inclusion-75501147/",
+   "note": "Newer Bayt ID; details not retrievable (403, search budget used up). Likely Aldar (several Aldar Head-Inclusion already known)."
+  }
+ ]
+}
