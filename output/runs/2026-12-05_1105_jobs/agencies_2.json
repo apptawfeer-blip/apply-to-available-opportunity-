@@ -1,0 +1,30 @@
+[
+  {
+    "org": "Step 2 Teaching (Step 2 Recruitment Ltd)",
+    "country": "Qatar",
+    "city": "Doha (also UK office)",
+    "type": "Teacher recruitment agency (British international schools, Middle East)",
+    "website": "https://www.step2teaching.com",
+    "email": "admin@step2recruitment.com",
+    "source": "https://www.step2teaching.com/?p=1967",
+    "evidence": "Web search snippet of the agency's own 'How To Apply' page lists admin@step2recruitment.com as the contact (with a UK phone). Its About page lists UK and Qatar phone numbers. Current listings for Dubai, Manama and Gulf schools on GulfTalent/NaukriGulf, including a 'Special Education Teacher' (gulftalent.com/uae/jobs/special-education-teacher-662005).",
+    "confirmed_on_own_page": false,
+    "recruits_teachers": true,
+    "fee_free": true,
+    "note": "Could not open the site (step2teaching.com is blocked in the cloud session), so the email comes only from the search snippet: verify: risky. The page gives the address as a general/admin contact for application problems. Main route is the online application. Most roles want a PGCE or teaching licence and 2+ years' experience. No candidate fees mentioned (UK safer-recruitment agency)."
+  },
+  {
+    "org": "Teach and Explore",
+    "country": "UAE",
+    "city": "Dubai (Dubai Marina)",
+    "type": "International teacher recruitment agency (supplies Dubai schools)",
+    "website": "https://teachandexplore.com",
+    "email": "kieran@teachandexplore.com",
+    "source": "https://www.educationposts.ie/post/view/131311.pdf",
+    "evidence": "2020 job advert on educationposts.ie (now marked Deactivated) for Teach and Explore, Dubai Marina, asking for CVs at kieran@teachandexplore.com with the subject 'INTERVIEW FAIR 2020'. Gulf News/Khaleej search results describe it as an agency supplying Dubai schools with teachers.",
+    "confirmed_on_own_page": false,
+    "recruits_teachers": true,
+    "fee_free": true,
+    "note": "LOW CONFIDENCE: personal consultant email from a 2020 advert; may be stale. The agency site and educationposts.ie are blocked here. Mainly recruits UK/Ireland-trained teachers. verify: risky. Needs MX check and confirmation on the agency site before use. No fee mention found."
+  }
+]
