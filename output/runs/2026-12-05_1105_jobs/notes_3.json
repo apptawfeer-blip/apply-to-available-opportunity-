@@ -1,0 +1,129 @@
+{
+ "rejected": [
+  {
+   "title": "Special Education Needs Coordinator (SENCO) - August 2027 (Female Only)",
+   "org": "Downe House Riyadh",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/special-education-needs-coordinator-senco-august-2027-female-only-saudi-arabia-2364483",
+   "reason": "Female only"
+  },
+  {
+   "title": "Director SEN School",
+   "org": "Awsaj Academy (Qatar Foundation)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/director-sen-school-doha-qatar-2365325",
+   "reason": "Senior director role: needs 10 years international education incl. 5 as school director"
+  },
+  {
+   "title": "Head of Inclusion and SENCO (UAE Based Candidates only)",
+   "org": "The Scholars School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-and-senco-uae-based-candidates-only-united-arab-emirates-2363640",
+   "reason": "UAE-based candidates only; leadership role"
+  },
+  {
+   "title": "Inclusion Teacher / Primary Head of Inclusion (SENCO)",
+   "org": "Sharjah English School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-sharjah-english-school-uae-united-arab-emirates-2360459",
+   "reason": "Posted 18 days ago (older than 14 days)"
+  },
+  {
+   "title": "Head of Inclusion",
+   "org": "The British International School of Jeddah",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-saudi-arabia-2361566",
+   "reason": "Posted 16 days ago; leadership"
+  },
+  {
+   "title": "Deputy SENDCo / Inclusion Lead",
+   "org": "Reigate Grammar School Riyadh",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/deputy-sendco-inclusion-lead-saudi-arabia-2347942",
+   "reason": "Posted 67 days ago"
+  },
+  {
+   "title": "Teacher of Inclusion",
+   "org": "Muscat International School, by Amity",
+   "country": "Oman",
+   "url": "https://www.tes.com/jobs/vacancy/teacher-of-inclusion-oman-2339595",
+   "reason": "Posted 109 days ago"
+  },
+  {
+   "title": "Pre-Prep Inclusion Teacher / Alternative Provision Teacher - August 2027",
+   "org": "Queen Elizabeth's School, Dubai Sports City",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/pre-prep-inclusion-teacher-august-2027-united-arab-emirates-2360067",
+   "reason": "Posted 22 days ago"
+  },
+  {
+   "title": "SEN Teacher - August 2027",
+   "org": "Harrow International School Abu Dhabi",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/sen-teacher-august-2027-united-arab-emirates-2356723",
+   "reason": "Posted 32 days ago"
+  },
+  {
+   "title": "Learning Support Teacher - Immediate Start",
+   "org": "Bloom World Academy",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-immediate-start-al-barsha-south-dubai-2348758",
+   "reason": "Posted 65 days ago"
+  },
+  {
+   "title": "Learning Support Teacher",
+   "org": "British School Dhahran",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-saudi-arabia-2358311",
+   "reason": "Posted 27 days ago (also already known)"
+  },
+  {
+   "title": "School Psychologist",
+   "org": "American School of Dubai",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/school-psychologist-united-arab-emirates-2363899",
+   "reason": "Psychologist role, not his profession"
+  }
+ ],
+ "blocked": [
+  {
+   "site": "Naukrigulf",
+   "reason": "HTTP 503 on WebFetch. WebSearch snippets only; listings found (Leams Education Special Educator Dubai, United School International 'Primary Class Teacher with SEN Experience', Edvectus/Teach Away clients) carry job IDs dated 2025 or could not be dated within 14 days, so none added"
+  },
+  {
+   "site": "GEMS Education careers (careers.gemseducation.com)",
+   "reason": "HTTP 503 on search and job pages. WebSearch shows a GEMS 'Inclusion Teacher - Immediate Start' (id 5481468, January 2027 start at latest) but school and post date could not be verified"
+  },
+  {
+   "site": "UAE MOE careers (careers.moe.gov.ae)",
+   "reason": "Search page JS-only ('Loading...'); no listings rendered"
+  },
+  {
+   "site": "GulfTalent",
+   "reason": "HTTP 403 (e.g. learning-support-teacher-638687 Qatar, inclusion-teacher-643600 UAE could not be opened/dated)"
+  },
+  {
+   "site": "expat.com, jobxdubai.com",
+   "reason": "Host not allowed in session network (ENOTFOUND). expat.com has two Riyadh 'Shadow Teacher / Learning Support Assistant' ads (ids 707106, 706857) that could not be verified"
+  },
+  {
+   "site": "TES via curl",
+   "reason": "Client Challenge (JS); WebFetch works and was used for /jobs/search?keywords=... (country as keyword; location param is ignored). Only first page of results readable"
+  }
+ ],
+ "login_needed": [
+  {
+   "site": "LinkedIn Jobs",
+   "reason": "Not fetchable from this cloud (login/429/blocked). site:linkedin.com/jobs WebSearch returned no LinkedIn pages"
+  }
+ ],
+ "other": [
+  {
+   "site": "SEK International School Qatar (teamtailor)",
+   "reason": "Only 1 opening: PYP Homeroom Teacher - not relevant"
+  },
+  {
+   "note": "Already in known_orgs and skipped: Qatar Academy Al Khor Special Education Teacher MS, Al Jazeera Academy Learning Support Teacher, Newton British Academy Barwa SEN Teacher, Arcadia Global LSA, JESS Associate Head Inclusion, QE School Inclusion TA, GEMS Metropole EY SEND, JBS Primary SENCO, Al Rabeeh SENDCo, BISR Support for Learning (x2), Repton Al Barsha ILSA/LSA, Regent Secondary Inclusion"
+  }
+ ]
+}
