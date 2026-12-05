@@ -1,0 +1,111 @@
+{
+ "rejected": [
+  {
+   "org": "مركز رواد التأهيل (جنوب الرياض)",
+   "url": "https://x.com/iHR_80/status/2080030720701939936",
+   "reason": "Saudi nationality only + female only; posted 2026-07-22 (older than 14 days)"
+  },
+  {
+   "org": "مجمع الأمير سلطان للتأهيل / إيفاء",
+   "url": "https://x.com/PSRC_KSA/status/1953812601621594531",
+   "reason": "Saudi nationality only; posted Aug 2025"
+  },
+  {
+   "org": "معلمة تربية خاصة – الدمام (wadhefaplus)",
+   "url": "https://x.com/wadhefaplus/status/2029642603474399656",
+   "reason": "female-only; posted 2026-03-05 (older than 14 days)"
+  },
+  {
+   "org": "مركز روّاد التمكين للرعاية النهارية (الطائف)",
+   "url": "https://x.com/Taifjobs1/status/1985832904874766839",
+   "reason": "female-only (معلمة); posted Nov 2025"
+  },
+  {
+   "org": "مركز براعم السمو",
+   "url": "https://x.com/jobsforsaudis/status/1951380565023715361",
+   "reason": "women only; posted Aug 2025"
+  },
+  {
+   "org": "عيادة (المنطقة الشرقية) – Shadow Teacher",
+   "url": "https://x.com/Fahad_Y2/status/1962471612432683282",
+   "reason": "posted Sep 2025 (older than 14 days)"
+  },
+  {
+   "org": "Dubai Shadow Teachers (private family post)",
+   "url": "https://www.facebook.com/p/Dubai-Shadow-Teachers-100057209060270/",
+   "reason": "private family shadow-teacher request, undated, requires own UAE visa; not an employer vacancy"
+  },
+  {
+   "org": "Campion USA (recruiter, Qatar SPED)",
+   "url": "https://www.facebook.com/photo/?fbid=1369535770076253&set=a.335212920175215",
+   "reason": "undated post; date could not be confirmed within 14 days"
+  },
+  {
+   "org": "Qatar MoEHE / Civil Service (general teacher vacancies)",
+   "url": "https://x.com/QatarAfedne/status/2097639766300795326",
+   "reason": "posted ~Sep 2026, general; government portal (tawtheef) – not a specific vacancy in last 14 days"
+  }
+ ],
+ "blocked": [
+  {
+   "site": "WebSearch site: operator",
+   "reason": "site:facebook.com/x.com/instagram.com/tiktok.com ignored by search engine; used allowed_domains instead"
+  },
+  {
+   "site": "all four social sites",
+   "reason": "search index surfaces almost no posts from the last 14 days; all X status IDs found decode to dates before 2026-11-21 (threshold ID ~2123929381893046272)"
+  }
+ ],
+ "login_needed": [
+  {
+   "site": "facebook.com",
+   "url": "https://www.facebook.com/p/Dubai-Shadow-Teachers-100057209060270/",
+   "why": "group/page feed requires login to see recent posts"
+  },
+  {
+   "site": "facebook.com",
+   "url": "https://www.facebook.com/TeachingJobsinDubaiUAE/",
+   "why": "page feed requires login"
+  },
+  {
+   "site": "facebook.com",
+   "url": "https://www.facebook.com/qaterjobs/",
+   "why": "page feed requires login"
+  },
+  {
+   "site": "facebook.com",
+   "url": "https://www.facebook.com/edu.jo.jobs/",
+   "why": "Jordan education jobs page; feed requires login"
+  },
+  {
+   "site": "facebook.com",
+   "url": "https://www.facebook.com/uae14teachers/",
+   "why": "page feed requires login"
+  },
+  {
+   "site": "x.com",
+   "url": "https://x.com/SPEDTeachers",
+   "why": "account timeline (وظائف تربية خاصة) requires login to browse latest"
+  },
+  {
+   "site": "x.com",
+   "url": "https://x.com/kuwait_teaching",
+   "why": "account timeline requires login"
+  },
+  {
+   "site": "instagram.com",
+   "url": "https://www.instagram.com/teachingarounddubai/",
+   "why": "profile feed requires login"
+  },
+  {
+   "site": "instagram.com",
+   "url": "https://www.instagram.com/findshadowteacher/",
+   "why": "profile feed requires login"
+  },
+  {
+   "site": "tiktok.com",
+   "url": "https://www.tiktok.com/discover/teaching-job-vacancy-in-uae",
+   "why": "discover pages are aggregates; videos/dates need app/login"
+  }
+ ]
+}
