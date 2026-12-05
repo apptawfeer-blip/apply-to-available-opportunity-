@@ -1,0 +1,44 @@
+[
+  {
+    "org": "مجموعة الرواد للتوظيف / Al-Rowad Recruitment Group",
+    "country": "الأردن",
+    "city": "عمّان – شارع المدينة المنورة",
+    "type": "مكتب توظيف أردني (يذكر ترخيصاً من القنصلية السعودية)",
+    "website": "https://al-rowad-jo.com/",
+    "email": "info@alrowad-jo.com",
+    "source": "https://al-rowad-jo.com/contactAr.aspx",
+    "evidence": "مقتطف بحث لصفحة التواصل يذكر info@alrowad-jo.com و marketing@alrowad-jo.com وهاتف +962 797099339؛ وصفحة أخرى بالموقع (SubPageAr.aspx?Page=21) تذكر ترخيصاً من القنصلية السعودية.",
+    "confirmed_on_own_page": false,
+    "recruits_teachers": "غير مؤكد (مكتب توظيف للخليج، لم يظهر قسم معلمين صريح)",
+    "fee_free": "غير مذكور",
+    "note": "انتبه: نطاق الإيميل alrowad-jo.com يختلف عن نطاق الموقع al-rowad-jo.com (بلا شرطة) – يلزم فحص MX وفتح الصفحة قبل الإرسال؛ verify: risky. الموقع محجوب في بيئة السحابة."
+  },
+  {
+    "org": "Arabian Recruitment (arabianrec.com)",
+    "country": "مصر (توظّف معلمين أردنيين لمدارس دولية في السعودية)",
+    "city": "",
+    "type": "وكالة توظيف دولية – قسم تعليم",
+    "website": "https://arabianrec.com/en/",
+    "email": "info@arabianrec.com",
+    "source": "https://arabianrec.com/en/contact-us/",
+    "evidence": "مقتطف بحث لصفحة Contact يذكر info@arabianrec.com تحت Email us. وإعلان Jordanian Teachers Jobs in Saudi Arabia (https://arabianrec.com/en/job/jordanian-teachers-jobs-in-saudi-arabia/) لمدارس دولية معتمدة بالسعودية، يُقدَّم عليه بنموذج الموقع.",
+    "confirmed_on_own_page": false,
+    "recruits_teachers": true,
+    "fee_free": "غير مذكور",
+    "note": "التقديم المفضّل للإعلان عبر نموذج الموقع (apply_url)؛ الإيميل عام. الإعلان يطلب خبرة سنتين بمدارس دولية وإنجليزية طلقة. الموقع محجوب في بيئة السحابة (لم يُفتح)."
+  },
+  {
+    "org": "Arabian Teacher Recruitment",
+    "country": "دولي (الشرق الأوسط)",
+    "city": "",
+    "type": "وكالة توظيف معلمين",
+    "website": "https://www.arabianteacherrecruitment.com/",
+    "email": "arabianteacherrecruitment@outlook.com",
+    "source": "https://www.arabianteacherrecruitment.com/",
+    "evidence": "مقتطف بحث للصفحة الرئيسية: email your cover letter & CV directly to arabianteacherrecruitment@outlook.com",
+    "confirmed_on_own_page": false,
+    "recruits_teachers": true,
+    "fee_free": "غير مذكور",
+    "note": "إيميل مجاني (outlook) ولم يُتحقق من الوكالة أو موقعها أو سمعتها – verify: risky، أولوية منخفضة."
+  }
+]
