@@ -1,0 +1,57 @@
+{
+ "rejected": [
+  {
+   "title": "Special Education Needs Coordinator (SENCO) - August 2027 (Female Only)",
+   "org": "Downe House Riyadh",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/special-education-needs-coordinator-senco-august-2027-female-only-saudi-arabia-2364483",
+   "reason": "Female only. Apply by 2026-12-12."
+  },
+  {
+   "title": "Primary Inclusion Teacher - Abu Dhabi - January 2027 start",
+   "org": "Unnamed international school (via SeekTeachers)",
+   "country": "UAE",
+   "url": "https://www.seekteachers.com/job-detail.asp?job_id=65146",
+   "reason": "Western-trained native English speaker with recognised teaching qualification required (also rejected 12-05)."
+  },
+  {
+   "title": "Director SEN School",
+   "org": "Awsaj Academy (Qatar Foundation)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/director-sen-school-doha-qatar-2365325",
+   "reason": "Requires 5 years as school director (rejected 12-05, still open to 2026-12-30)."
+  }
+ ],
+ "blocked": [
+  {
+   "site": "GulfTalent",
+   "detail": "HTTP 403 via curl and WebFetch. WebSearch snippet shows a new ID not seen before: https://www.gulftalent.com/uae/jobs/special-education-teacher-662005 (Special Education Teacher, UAE); employer/date/how to apply could not be verified. Worth a check from the user's Chrome."
+  },
+  {
+   "site": "Indeed Gulf (qa/ae/sa/kw/om/bh/jo)",
+   "detail": "HTTP 403 from cloud."
+  },
+  {
+   "site": "Qatar Foundation",
+   "detail": "careers.qf.org.qa, qfschools.qa and QF Workday unreachable (no response); qf.org.qa/careers has no listings. TES via WebFetch: QF schools show only Qatar Academy Al Khor Special Education Teacher - Middle School (known) and Awsaj Director SEN School (rejected). TES curl now returns a JS 'Client Challenge'; TES browse-by-location pages return 0/404 via WebFetch, only keyword search works."
+  },
+  {
+   "site": "Taaleem",
+   "detail": "Search page JS-only; enumerated job IDs 1100021900-1100022600. Newest posting is 1100021917 (2026-12-01); no new postings since 12-01 and no new SEN/inclusion roles (12-01 batch: Arabic, Art, Admissions, HR, Invigilators)."
+  },
+  {
+   "site": "الملحقية الثقافية السعودية – عمّان",
+   "detail": "No URL; one WebSearch found no recruitment ad from the Saudi Cultural Attache in Amman."
+  },
+  {
+   "site": "Other hosts (edarabia.com, jo.opensooq.com, naukrigulf.com, whatjobs.com)",
+   "detail": "Not resolvable in this cloud session (outside allowed network); need to be allowed in network settings to follow up WebSearch leads."
+  }
+ ],
+ "login_needed": [],
+ "coverage_notes": {
+  "SeekTeachers": "All 66 keywords (titles EN/AR, skills, ready searches) x UAE, Saudi, Qatar, Oman, Kuwait, Bahrain (site has no Jordan) = 396 searches. Newest job ID on site is 65148; enumerated 65100-65160: no new SEN/inclusion posts since 65146 (rejected). Other SEN hits are old IDs (39828-63974).",
+  "Akhtaboot": "Site ignores keywords; read all 66 active Middle East listings (posted up to 2026-12-06): no special education/inclusion/shadow/behaviour/trainer roles. Closest: Ahliyyah & Mutran Speech & Language Therapist and Counselor (Amman, 12-02) - not matching.",
+  "WebSearch": "10 calls used (Arabic job phrases for Qatar/Jordan, university faculty ads, Kuwait SEN, GulfTalent site searches, Qatar Jan-2027 learning support). No verifiable ad posted since 2026-11-22 that is not already known."
+ }
+}
