@@ -1,0 +1,152 @@
+{
+ "rejected": [
+  {
+   "org": "جامعة التقنية والعلوم التطبيقية (UTAS) – عُمان",
+   "url": "https://x.com/utas_oman/status/2119340571802349784",
+   "reason": "posted 2026-11-08 (before 2026-11-22); teaching vacancies announced with Ministry of Labour, normally Omani nationals only; registration to 2026-12-13"
+  },
+  {
+   "org": "وزارة العمل العُمانية – وظائف ديوان البلاط",
+   "url": "https://x.com/Labour_OMAN/status/2116748093345632755",
+   "reason": "citizens only; posted 2026-11-01; closed 2026-11-14"
+  },
+  {
+   "org": "Kuwait private schools call (سارة الدريس)",
+   "url": "https://x.com/saraaldrees/status/2127032098061946962",
+   "reason": "posted 2026-11-29 but not a vacancy (appeal to schools to hire displaced teachers)"
+  },
+  {
+   "org": "مركز رواد التأهيل (جنوب الرياض)",
+   "url": "https://x.com/iHR_80/status/2080030720701939936",
+   "reason": "Saudi nationality + female only; posted Jul 2026"
+  },
+  {
+   "org": "مركز أفق للتأهيل – الدمام",
+   "url": "https://x.com/af_6y/status/1942354996483277243",
+   "reason": "Saudi preferred, female (أخصائية تعديل سلوك); posted Jul 2025"
+  },
+  {
+   "org": "أخصائي تعديل سلوك ABA – جدة",
+   "url": "https://x.com/af_6y/status/1897489720722051324",
+   "reason": "Saudi nationality only; posted Mar 2025"
+  },
+  {
+   "org": "مجمع الأمير سلطان للتأهيل / إيفاء",
+   "url": "https://x.com/PSRC_KSA/status/1953812601621594531",
+   "reason": "Saudi only; Aug 2025"
+  },
+  {
+   "org": "مركز روّاد التمكين (الطائف)",
+   "url": "https://x.com/Taifjobs1/status/1985832904874766839",
+   "reason": "female only; Nov 2025"
+  },
+  {
+   "org": "تعليمية مسقط – معلمات صعوبات التعلم",
+   "url": "https://x.com/EduGovMct/status/1940337295560974678",
+   "reason": "female, internal ministry staff; Jul 2025"
+  },
+  {
+   "org": "Amman Arab University – faculty 2026/2027",
+   "url": "https://x.com/AmmanArabUni/status/2040744313198440639",
+   "reason": "posted Apr 2026 (older than 14 days); no special education specified"
+  },
+  {
+   "org": "Jordan MoE teacher recruitment 2026/2027",
+   "url": "https://x.com/edugovjo/status/2021133448103006397",
+   "reason": "posted Feb 2026; government portal, general"
+  },
+  {
+   "org": "Qatar MoEHE / Civil Service",
+   "url": "https://x.com/QatarAfedne/status/2097639766300795326",
+   "reason": "Sep 2026; general portal tawtheef.edu.gov.qa"
+  }
+ ],
+ "blocked": [
+  {
+   "site": "WebSearch index (all four sites)",
+   "reason": "index returns almost only old posts; the only X status IDs above 2124290000000000000 (after 2026-11-22) were non-job posts; Facebook/Instagram/TikTok results are page profiles or discover pages without dates"
+  }
+ ],
+ "login_needed": [
+  {
+   "site": "facebook.com",
+   "url": "https://www.facebook.com/teacherjobsinqatar/",
+   "why": "page feed requires login"
+  },
+  {
+   "site": "facebook.com",
+   "url": "https://www.facebook.com/Teaching.jobs.qatar/",
+   "why": "page feed requires login"
+  },
+  {
+   "site": "facebook.com",
+   "url": "https://www.facebook.com/qaterjobs/",
+   "why": "page feed requires login"
+  },
+  {
+   "site": "facebook.com",
+   "url": "https://www.facebook.com/QTeacherSupply/",
+   "why": "page feed requires login (Qatar supply teacher agency)"
+  },
+  {
+   "site": "facebook.com",
+   "url": "https://www.facebook.com/ShadowTeachersAD/",
+   "why": "group/page feed requires login"
+  },
+  {
+   "site": "facebook.com",
+   "url": "https://www.facebook.com/p/Dubai-Shadow-Teachers-100057209060270/",
+   "why": "group feed requires login"
+  },
+  {
+   "site": "facebook.com",
+   "url": "https://www.facebook.com/UAE.teachers.jobs/",
+   "why": "page feed requires login"
+  },
+  {
+   "site": "facebook.com",
+   "url": "https://www.facebook.com/ShadoTeaching/",
+   "why": "Jordan shadow teacher page; feed requires login"
+  },
+  {
+   "site": "facebook.com",
+   "url": "https://www.facebook.com/jobs.jordan/",
+   "why": "page feed requires login"
+  },
+  {
+   "site": "facebook.com",
+   "url": "https://www.facebook.com/WazayfOman/",
+   "why": "page feed requires login"
+  },
+  {
+   "site": "instagram.com",
+   "url": "https://www.instagram.com/teachersinkuwait/",
+   "why": "feed requires login"
+  },
+  {
+   "site": "instagram.com",
+   "url": "https://www.instagram.com/careers.om/",
+   "why": "feed requires login"
+  },
+  {
+   "site": "instagram.com",
+   "url": "https://www.instagram.com/bahrainjobs/",
+   "why": "feed requires login"
+  },
+  {
+   "site": "x.com",
+   "url": "https://x.com/SPEDTeachers",
+   "why": "profile timeline requires login"
+  },
+  {
+   "site": "x.com",
+   "url": "https://x.com/kuwait_teaching",
+   "why": "profile timeline requires login"
+  },
+  {
+   "site": "x.com",
+   "url": "https://x.com/alwaleed_center",
+   "why": "Riyadh rehab centre posting evening special-ed teacher jobs; timeline requires login to confirm date"
+  }
+ ]
+}
