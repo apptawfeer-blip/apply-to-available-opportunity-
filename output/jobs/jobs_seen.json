@@ -242,7 +242,14 @@
   "t2:head of senco|saudi|aldenham": "2026-12-05",
   "u:tes.com/jobs/vacancy/high-school-learning-support-teacher-united-arab-emirates-2364891": "2026-12-05",
   "t:american of dubai asd|high learning support teacher|uae": "2026-12-05",
-  "t2:high learning support teacher|uae|american": "2026-12-05"
+  "t2:high learning support teacher|uae|american": "2026-12-05",
+  "t:al maharat private managed by community schools ics|pastoral support officer al maharat private|uae": "2026-12-06",
+  "t2:pastoral support officer al maharat private|uae|maharat": "2026-12-06",
+  "u:tes.com/jobs/vacancy/pastoral-support-officer-al-maharat-private-school-united-arab-emirates-2362863": "2026-12-06",
+  "e:hr@almaharatschools.com|pastoral support officer al maharat private": "2026-12-06",
+  "u:tes.com/jobs/vacancy/deputy-principal-student-wellbeing-primary-school-jordan-2363300": "2026-12-06",
+  "t:academy amman iaa|deputy principal student wellbeing primary|jordan": "2026-12-06",
+  "t2:deputy principal student wellbeing primary|jordan|amman": "2026-12-06"
  },
  "jobs": [
   {
@@ -939,6 +946,22 @@
    "org": "American School of Dubai (ASD)",
    "country": "UAE",
    "url": "https://www.tes.com/jobs/vacancy/high-school-learning-support-teacher-united-arab-emirates-2364891",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Pastoral Support Officer - Al Maharat Private School",
+   "org": "Al Maharat Private School (managed by International Community Schools, ICS)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/pastoral-support-officer-al-maharat-private-school-united-arab-emirates-2362863",
+   "method": "email"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Deputy Principal Student Wellbeing - Primary School",
+   "org": "The International Academy - Amman (IAA)",
+   "country": "Jordan",
+   "url": "https://www.tes.com/jobs/vacancy/deputy-principal-student-wellbeing-primary-school-jordan-2363300",
    "method": "website"
   }
  ]

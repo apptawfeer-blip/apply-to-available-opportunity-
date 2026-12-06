@@ -1,0 +1,165 @@
+{
+ "rejected": [
+  {
+   "title": "Assistant Teacher (January 2027)",
+   "org": "LEAMS Education",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4495555337",
+   "reason": "Requires minimum 1 year UAE experience (mandatory), immediate join, sponsor/spouse visa preferred (in-country only); generic assistant role"
+  },
+  {
+   "title": "Inclusion Assistant - Abdulla Bin Otaiba Charter School - UAEN",
+   "org": "Aldar Education",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4492633349",
+   "reason": "UAE nationals only"
+  },
+  {
+   "title": "Inclusion Assistant (UAE National) - January Start - Cranleigh Abu Dhabi",
+   "org": "Aldar Education",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4493820126",
+   "reason": "UAE nationals only"
+  },
+  {
+   "title": "Teaching Assistant (UAE National) (GEMS Cambridge International School, Abu Dhabi) - Jan 2027",
+   "org": "GEMS Education",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4495011761",
+   "reason": "UAE nationals only; general TA"
+  },
+  {
+   "title": "Female Emirati Classroom Teaching Assistant - Baniyas, Abu Dhabi",
+   "org": "Al Sahraa Group",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4494385692",
+   "reason": "Female Emirati only"
+  },
+  {
+   "title": "Assistant Teacher (Immediate Start)",
+   "org": "Bukhatir Education Advancement and Management (ISCS)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4497590638",
+   "reason": "General classroom teaching assistant, not special education"
+  },
+  {
+   "title": "Assistant Professor of Applied Behavior Analysis",
+   "org": "Abu Dhabi University",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4457140382",
+   "reason": "Faculty (Assistant Professor) rank normally requires a completed doctorate; Amer's PhD is in progress (not fetched in detail)"
+  },
+  {
+   "title": "أخصائي نطق وتخاطب - مركز همة القصيم",
+   "org": "TALEMIA / Tatweer Educational (Himma Center, Qassim)",
+   "country": "Saudi",
+   "url": "https://www.linkedin.com/jobs/view/4495156760",
+   "reason": "Speech-language therapy role, not special education"
+  },
+  {
+   "title": "اخصائي نفسي - مركز همة القصيم",
+   "org": "TALEMIA / Tatweer Educational (Himma Center, Qassim)",
+   "country": "Saudi",
+   "url": "https://www.linkedin.com/jobs/view/4495170237",
+   "reason": "Psychologist role, not special education"
+  },
+  {
+   "title": "Intervention Specialist, 2 Hour Learning (Remote)",
+   "org": "Alpha School",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4496677313",
+   "reason": "Already rejected on 2026-12-03: AI/academic coaching, not special education"
+  },
+  {
+   "title": "Child and Youth Behavioral (School) Military and Family Life Counselor",
+   "org": "KBR, Inc.",
+   "country": "Bahrain",
+   "url": "https://www.linkedin.com/jobs/view/4494683685",
+   "reason": "Licensed counselor role for US military families; not special education"
+  }
+ ],
+ "blocked": [
+  {
+   "site": "Bayt",
+   "url": "https://www.bayt.com/en/international/jobs/special-education-jobs/",
+   "reason": "HTTP 403 to curl; only WebSearch snippets used (no Bayt ads dated since 2026-11-22 found)"
+  },
+  {
+   "site": "Indeed",
+   "url": "https://qa.indeed.com/jobs?q=special+education",
+   "reason": "HTTP 401; WebSearch snippets undated"
+  },
+  {
+   "site": "Aldar Education (Oracle HCM careers portal)",
+   "url": "https://fa-etxx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+   "reason": "Host blocked by sandbox proxy; Aldar ads covered via LinkedIn (all already in known_orgs)"
+  },
+  {
+   "site": "Nord Anglia careers",
+   "url": "https://careers.nordangliaeducation.com",
+   "reason": "Host not in allowed network (ENOTFOUND); nordangliaeducation.com/careers returned 429. Nord Anglia LinkedIn ads checked (no new SEN roles)"
+  },
+  {
+   "site": "Qatar MoEHE Tawtheef",
+   "url": "https://tawtheef.edu.gov.qa",
+   "reason": "Host blocked by sandbox proxy"
+  },
+  {
+   "site": "GulfTalent",
+   "url": "https://www.gulftalent.com",
+   "reason": "HTTP 403 (curl and WebFetch)"
+  },
+  {
+   "site": "Naukrigulf",
+   "url": "https://www.naukrigulf.com",
+   "reason": "Blocked by proxy (curl) / HTTP 503 (WebFetch)"
+  },
+  {
+   "site": "Sabbar (Saudi)",
+   "url": "https://sabbar.com",
+   "reason": "Blocked by proxy"
+  },
+  {
+   "site": "LinkedIn guest API (seeMoreJobPostings)",
+   "url": "https://www.linkedin.com/jobs-guest/",
+   "reason": "Heavy HTTP 429 today; switched to linkedin.com/jobs/search pages with 8s pacing (worked; keywords combined with OR in groups of 4-5)"
+  }
+ ],
+ "login_needed": [
+  {
+   "site": "Teach Away",
+   "url": "https://www.teachaway.com",
+   "reason": "Public special-education listings per country checked (only Aldar Al Danah SEN Teacher and Al Shomoukh Oman SEN Teacher, both known); full search/apply needs account login"
+  }
+ ],
+ "unverified_leads": [
+  {
+   "title": "Special Education Teacher",
+   "org": "Rashid Center for People of Determination (Al Barsha, Dubai)",
+   "country": "UAE",
+   "url": "https://ae.indeed.com/Special-Education-Teacher-jobs-in-Dubai",
+   "reason": "Indeed snippet only, undated (Indeed blocked); asks for 2 years UAE special-needs experience"
+  },
+  {
+   "title": "Special Education Teacher",
+   "org": "Success International School",
+   "country": "Saudi",
+   "url": "https://sabbar.com/en/jobs/c-riyadh-r-special-education-teacher/id-fd051f47-69aa-40a0-9dce-a09bc1cb3438",
+   "reason": "Sabbar snippet, posting date unknown; site blocked"
+  },
+  {
+   "title": "Director of Special Education",
+   "org": "Delta Schools (Riyadh)",
+   "country": "Saudi",
+   "url": "https://sabbar.com/en/jobs/c-riyadh-r-director-of-special-education/id-3ccfde8c-631c-4c45-8e45-88a11269481f",
+   "reason": "Sabbar snippet, posting date unknown; senior role"
+  },
+  {
+   "title": "Teacher of Inclusion (immediate start, AY 2026-2027)",
+   "org": "Muscat International School (Amity)",
+   "country": "Oman",
+   "url": "https://www.gulftalent.com/oman/jobs/teacher-of-inclusion-623086",
+   "reason": "GulfTalent snippet; ID suggests older posting, status unverifiable (403)"
+  }
+ ]
+}

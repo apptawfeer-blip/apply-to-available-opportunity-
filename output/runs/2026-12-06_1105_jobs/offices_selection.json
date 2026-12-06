@@ -1,0 +1,34 @@
+[
+ {
+  "id": 1,
+  "org": "Medical Genius Organization (Education Recruiters)",
+  "country": "UAE",
+  "importance": "متوسطة",
+  "rank": 0,
+  "to": "info@medicalgenius.org",
+  "trust": "غير مؤكد – من نتائج البحث، لم يُفتح موقع الجهة ولم يُفحص MX",
+  "type": "Education recruitment agency",
+  "website": "https://medicalgenius.org/education-recruiters/",
+  "city": "Dubai",
+  "notes": "Lead from yesterday. Site blocked in cloud (DNS); email only from snippet -> verify: risky. Fee policy not seen.",
+  "method": "",
+  "reminder": false,
+  "source": "https://medicalgenius.org/education-recruiters/"
+ },
+ {
+  "id": 2,
+  "org": "Elite HR Consultancy",
+  "country": "UAE",
+  "importance": "متوسطة",
+  "rank": 0,
+  "to": "jobs@elitehrconsultancy.com",
+  "trust": "غير مؤكد – من نتائج البحث، لم يُفتح موقع الجهة ولم يُفحص MX",
+  "type": "Recruitment agency (multi-sector, has education desk)",
+  "website": "https://www.elitehrconsultancy.com/education-recruitment-agency-in-dubai",
+  "city": "Dubai",
+  "notes": "Not the Jordanian 'Elite / شركة النخبة' already known (different domain). Multi-industry; verify: risky; fee policy not seen.",
+  "method": "",
+  "reminder": false,
+  "source": "https://www.elitehrconsultancy.com/education-recruitment-agency-in-dubai"
+ }
+]

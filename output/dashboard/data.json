@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 11:37",
+ "generated": "2026-12-06 12:28",
  "quota": {
   "email": {
    "allowed": 40,
@@ -19,7 +19,7 @@
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 43,
+  "email_sent": 0,
   "whatsapp_sent": 0
  },
  "totals": {
@@ -318,6 +318,12 @@
    "kind": "موافقة",
    "op": "رسالة لمدرسة Qatar Academy – الوكرة (qawjobs@qf.org.qa)",
    "need": "تشغيل Resolve-DnsName -Type MX qf.org.qa على جهازك، أو تأكيدك للإيميل"
+  },
+  {
+   "row": 10,
+   "kind": "خطأ",
+   "op": "إرسال SMTP من الجهاز (05/12)",
+   "need": "شغّل الجهاز أو smtp_hourly.bat وتحقق من Documents\\amer_smtp.log"
   }
  ]
 }
