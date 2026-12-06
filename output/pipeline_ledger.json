@@ -1096,5 +1096,41 @@
   "type": "مكتب توظيف",
   "send_day": 0,
   "sent_date": "2026-12-06"
+ },
+ {
+  "date": "2026-12-06",
+  "run": "2026-12-05-1105-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": null,
+  "name": "Education 1st Recruitment",
+  "email": "info@education1st.co.uk",
+  "phone": "",
+  "subject": "CV – Special Education / Learning Support Teacher | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-12-06"
+ },
+ {
+  "date": "2026-12-06",
+  "run": "2026-12-05-1105-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "International",
+  "row": null,
+  "name": "Worldteachers Recruitment Ltd",
+  "email": "roddy@worldteachers.net",
+  "phone": "",
+  "subject": "CV – SEN & Learning Support Teacher | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-12-06"
  }
 ]

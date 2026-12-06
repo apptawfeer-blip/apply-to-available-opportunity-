@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-06 19:14",
+ "generated": "2026-12-06 20:59",
  "quota": {
   "email": {
    "allowed": 40,
    "week": 2,
-   "used": 2
+   "used": 4
   },
   "whatsapp": {
    "allowed": 15,
@@ -13,19 +13,19 @@
   }
  },
  "today": {
-  "email_drafted": 2,
-  "email_sent": 2,
+  "email_drafted": 4,
+  "email_sent": 4,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 2,
+  "email_sent": 4,
   "whatsapp_sent": 0
  },
  "totals": {
   "drafted": 0,
   "queued": 0,
-  "sent": 51,
+  "sent": 53,
   "replied": 9,
   "bounced": 0
  },
@@ -108,8 +108,8 @@
   },
   {
    "date": "2026-12-06",
-   "email_prepared": 2,
-   "email_sent": 2,
+   "email_prepared": 4,
+   "email_sent": 4,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
@@ -325,12 +325,6 @@
    "kind": "موافقة",
    "op": "رسالة لمدرسة Qatar Academy – الوكرة (qawjobs@qf.org.qa)",
    "need": "تشغيل Resolve-DnsName -Type MX qf.org.qa على جهازك، أو تأكيدك للإيميل"
-  },
-  {
-   "row": 10,
-   "kind": "خطأ",
-   "op": "إرسال SMTP من الجهاز (05/12)",
-   "need": "شغّل الجهاز أو smtp_hourly.bat وتحقق من Documents\\amer_smtp.log"
   }
  ]
 }
