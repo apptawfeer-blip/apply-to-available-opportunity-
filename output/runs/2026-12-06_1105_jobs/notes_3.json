@@ -1,0 +1,103 @@
+{
+ "rejected": [
+  {
+   "title": "ELL Teacher - January 2027 Start",
+   "org": "Arcadia Global School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/ell-teacher-january-2027-start-dubai-2364946",
+   "reason": "Requires 3+ years as ELL teacher (TESOL/EAL role, not SEN); closes 10/12"
+  },
+  {
+   "title": "SEN Teacher - January 2027",
+   "org": "Harrow International School Dubai",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/sen-teacher-january-2027-united-arab-emirates-2361456",
+   "reason": "Posted 17 days ago (before 2026-11-22)"
+  },
+  {
+   "title": "Inclusion Teacher - Prep School - April 2027",
+   "org": "GEMS Wellington - Dubai Hills",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-prep-school-april-2027-united-arab-emirates-2361814",
+   "reason": "Posted 16 days ago (before 2026-11-22)"
+  },
+  {
+   "title": "Inclusion Learning Assistant - August 2027",
+   "org": "Dubai British School Mira",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-learning-assistant-august-2027-dubai-2358335",
+   "reason": "Posted 28 days ago"
+  },
+  {
+   "title": "Inclusion Mentor",
+   "org": "Citizens School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-mentor-citizens-school-dubai-uae-dubai-2357052",
+   "reason": "Posted 32 days ago"
+  },
+  {
+   "title": "Learning Support Teacher",
+   "org": "Canadian School Bahrain",
+   "country": "Bahrain",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-bahrain-2346718",
+   "reason": "Posting date not shown; TES id ~2346xxx is ~70 days old and it no longer appears in TES search; asks 6 years experience. Closes 30/12, immediate start - user may still apply via Schrole if interested"
+  },
+  {
+   "title": "Special Education Specialist (SES)",
+   "org": "Muscat University",
+   "country": "Oman",
+   "url": "https://muom.odoo.com/jobs/detail/special-education-specialist-ses-255",
+   "reason": "Naukrigulf copy dated 05/03/2026 (old); university site blocked in sandbox"
+  },
+  {
+   "title": "Special Education Needs Coordinator (SENCO) - August 2027 (Female Only)",
+   "org": "Downe House Riyadh",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/special-education-needs-coordinator-senco-august-2027-female-only-saudi-arabia-2364483",
+   "reason": "Female only"
+  },
+  {
+   "title": "Head of Inclusion and SENCO (UAE Based Candidates only)",
+   "org": "The Scholars School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-and-senco-uae-based-candidates-only-united-arab-emirates-2363640",
+   "reason": "UAE-based candidates only"
+  },
+  {
+   "title": "Director SEN School",
+   "org": "Awsaj Academy",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/director-sen-school-doha-qatar-2365325",
+   "reason": "Director post: 10 yrs international incl. 5 as director (rejected yesterday too)"
+  },
+  {
+   "title": "Teacher of Inclusion",
+   "org": "Muscat International School, by Amity",
+   "country": "Oman",
+   "url": "https://www.tes.com/jobs/vacancy/teacher-of-inclusion-oman-2339595",
+   "reason": "Posted 110 days ago"
+  },
+  {
+   "title": "Various snippet-only leads (Naukrigulf United School International SEN, ASQ, Queen's Intl ALN; Qureos shadow/behaviour posts; GulfTalent SENCo Lead 628238)",
+   "org": "various",
+   "country": "Qatar",
+   "url": "https://www.naukrigulf.com/special-education-jobs",
+   "reason": "Job IDs/timestamps date to 2025 or mid-2026 (older than window) or could not be opened"
+  }
+ ],
+ "blocked": [
+  "Naukrigulf: HTTP 503",
+  "GEMS careers (careers.gemseducation.com): HTTP 503",
+  "UAE MOE careers: JS-rendered, no listings in fetch",
+  "GulfTalent: 403 / safety check rate-limited",
+  "Bayt: safety check rate-limited",
+  "Hosts not resolvable in sandbox (need allowing in network settings): jobxdubai.com (GEMS 'Inclusion Teacher - Immediate Start' li-4463259303 and Aldar 'Teacher - Inclusion - Maternity Cover - January 2027' li-4458897389 leads), pravasinewsdaily.com, www.bbs.edu.kw, sabbar.com (Success International School Riyadh Special Education Teacher lead), ae.jooble.org (Dubai shadow teacher leads), jobs.uaeu.ac.ae (UAEU Instructor, Special & Gifted Education #4682, needs MA - date unknown), muom.odoo.com",
+  "TES: curl blocked by JS challenge; browse category pages return 0; pagination ignored (first 20 results only)"
+ ],
+ "login_needed": [
+  {
+   "site": "LinkedIn Jobs",
+   "reason": "Covered by agent 1; not used"
+  }
+ ]
+}
