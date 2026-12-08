@@ -223,11 +223,34 @@ def inbox(a):
     sent_to = {jload(f)["to"].lower() for f in glob.glob(os.path.join(SENT, "*.json"))}
     FREE = {"gmail.com", "googlemail.com", "yahoo.com", "hotmail.com", "outlook.com", "live.com", "icloud.com", "aol.com", "msn.com", "yahoo.co.uk"}
     domains = {t.split("@")[-1] for t in sent_to} - FREE   # never match replies by a free-mail domain
-    im = imaplib.IMAP4_SSL(os.environ.get("IMAP_HOST", "imap.gmail.com")); im.login(u, p); im.select("INBOX", readonly=True)
+    im = imaplib.IMAP4_SSL(os.environ.get("IMAP_HOST", "imap.gmail.com")); im.login(u, p)
     since = (datetime.date.today() - datetime.timedelta(days=a.days)).strftime("%d-%b-%Y")
-    _, data = im.uid("search", None, "SINCE", since); n = 0
+    # Inbox + Spam (Gmail's spam folder carries the \Junk flag; its display name can be localized)
+    spam = "[Gmail]/Spam"
+    try:
+        for line in im.list()[1] or []:
+            s = line.decode(errors="ignore")
+            if "\\Junk" in s:
+                spam = s.rsplit(' "/" ', 1)[-1].strip().strip('"'); break
+    except Exception:
+        pass
+    n = 0
+    for folder, prefix in (("INBOX", ""), (spam, "spam-")):
+        try:
+            typ, _ = im.select(f'"{folder}"' if " " in folder else folder, readonly=True)
+            if typ != "OK": continue
+        except Exception:
+            continue
+        _, data = im.uid("search", None, "SINCE", since)
+        n += _scan(im, data, prefix, u, sent_to, domains)
+    im.logout()
+    if not a.no_git: git_sync(f"smtp: صندوق الوارد {n} جديد – {now()}")
+
+
+def _scan(im, data, prefix, u, sent_to, domains):
+    n = 0
     for uid in data[0].split():
-        fn = os.path.join(INBOX, uid.decode() + ".json")
+        fn = os.path.join(INBOX, prefix + uid.decode() + ".json")
         if os.path.exists(fn): continue
         _, raw = im.uid("fetch", uid, "(BODY.PEEK[])")
         msg = BytesParser(policy=policy.default).parsebytes(raw[0][1])
@@ -235,12 +258,11 @@ def inbox(a):
         bounce = bool(re.match(r"(mailer-daemon|postmaster)@", frm)) or re.search(r"undeliver|delivery status|failure notice", subj, re.I)
         if frm == u.lower() or (not bounce and frm not in sent_to and frm.split("@")[-1] not in domains):
             continue
-        jdump({"uid": uid.decode(), "kind": "bounce" if bounce else "reply", "from": frm, "date": str(msg.get("Date", "")),
+        jdump({"uid": prefix + uid.decode(), "kind": "bounce" if bounce else "reply", "from": frm, "date": str(msg.get("Date", "")),
                "subject": subj, "message_id": str(msg.get("Message-ID", "")), "in_reply_to": str(msg.get("In-Reply-To", "")),
-               "text": _text(msg)}, fn); n += 1
-        print("INBOX", "bounce" if bounce else "reply", frm, subj[:60])
-    im.logout()
-    if not a.no_git: git_sync(f"smtp: صندوق الوارد {n} جديد – {now()}")
+               "folder": "spam" if prefix else "inbox", "text": _text(msg)}, fn); n += 1
+        print("SPAM" if prefix else "INBOX", "bounce" if bounce else "reply", frm, subj[:60])
+    return n
 
 
 def test(a):
