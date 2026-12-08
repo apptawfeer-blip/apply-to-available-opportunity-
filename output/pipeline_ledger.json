@@ -679,7 +679,7 @@
   "date": "2026-11-30",
   "run": "2026-11-29-0030-offices3",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "International",
   "row": null,
   "name": "Gulf Recruit",
@@ -691,7 +691,9 @@
   "cv": "Full",
   "type": "مكتب توظيف",
   "send_day": 0,
-  "sent_date": "2026-11-30"
+  "sent_date": "2026-11-30",
+  "reply_date": "Tue, 08 De",
+  "reply_subject": "Re: CV – Special Education Specialist | Amer AlSaaideh"
  },
  {
   "date": "2026-11-30",
@@ -1029,7 +1031,7 @@
   "date": "2026-12-03",
   "run": "2026-12-01-1105-jobs",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "International",
   "row": null,
   "name": "Teachers Hub (Teacher's Hub)",
@@ -1041,7 +1043,9 @@
   "cv": "Full",
   "type": "مكتب توظيف",
   "send_day": 0,
-  "sent_date": "2026-12-03"
+  "sent_date": "2026-12-03",
+  "reply_date": "Mon, 07 De",
+  "reply_subject": "Re: CV – Special Education Specialist | Amer AlSaaideh"
  },
  {
   "date": "2026-12-03",
