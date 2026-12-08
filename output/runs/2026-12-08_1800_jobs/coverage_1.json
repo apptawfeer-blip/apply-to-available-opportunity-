@@ -1,0 +1,1157 @@
+{
+ "date": "2026-12-08",
+ "agent": 1,
+ "recency": "posted since 2026-11-24 (LinkedIn f_TPR=r1209600)",
+ "method": "LinkedIn guest job search (jobs-guest API, same results as linkedin.com/jobs/search), keywords grouped 5-10 per OR query x 7 countries (Jordan geoId 103710677), 49 query/country combos all HTTP 200 + earlier partial run; Teach Away full jobs sitemap (449 jobs) filtered by SEN slugs + job pages checked; WebSearch snippets for Bayt/Indeed/Arabic terms (17 calls)",
+ "keywords": [
+  {
+   "keyword": "Special Education Teacher",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "SEN Teacher",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "SEND Teacher",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Learning Support Teacher",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Inclusion Teacher",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Resource Room Teacher",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Learning Disabilities Specialist",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Autism Teacher",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "ASD Teacher",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Shadow Teacher",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Learning Support Assistant (LSA)",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Inclusion Coordinator",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Inclusion Lead",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "SENCO",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Head of Inclusion",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Head of Learning Support",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Student Support Services Coordinator",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Special Education Specialist",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Educational Diagnostician",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Assessment Specialist",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Behavior Specialist",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Behavior Interventionist",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Early Intervention Specialist",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Lecturer in Special Education",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Assistant Lecturer",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Teacher Trainer",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Educational Trainer",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Instructional Coach",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "معلم تربية خاصة",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "أخصائي تربية خاصة",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "معلم غرفة مصادر",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "منسق تعليم دامج",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "منسق الدمج",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "معلم صعوبات تعلم",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "معلم توحد",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "أخصائي توحد",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "معلم ظل",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "مدرب تربوي",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "محاضر تربية خاصة",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "عضو هيئة تدريس",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "أخصائي تعديل سلوك",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "أخصائي تقييم وتشخيص",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "مركز تأهيل",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "IEP",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Individualized Education Plan",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Inclusive Education",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "SEN",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "SEND",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Learning Disabilities",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Autism Spectrum Disorder",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "ADHD",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Intellectual Disability",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Behavior Modification",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Differentiated Instruction",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Assessment and Diagnosis",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Progress Monitoring",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Resource Room",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Multidisciplinary Team",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Parent Communication",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Teacher Training",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Shadow Teaching",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  },
+  {
+   "keyword": "Early Intervention",
+   "countries": [
+    "Qatar",
+    "UAE",
+    "Saudi",
+    "Kuwait",
+    "Oman",
+    "Bahrain",
+    "Jordan"
+   ],
+   "sources": [
+    "LinkedIn",
+    "Teach Away sitemap",
+    "WebSearch (Bayt/Indeed snippets)"
+   ]
+  }
+ ],
+ "ready_searches": [
+  {
+   "keyword": "\"Special Education\" OR SEN OR SEND teacher",
+   "sources": [
+    "LinkedIn (covered via component keywords)",
+    "WebSearch"
+   ]
+  },
+  {
+   "keyword": "\"Inclusion Coordinator\" OR SENCO",
+   "sources": [
+    "LinkedIn (covered via component keywords)",
+    "WebSearch"
+   ]
+  },
+  {
+   "keyword": "\"Learning Support\" AND (Dubai OR Qatar OR Riyadh)",
+   "sources": [
+    "LinkedIn (covered via component keywords)",
+    "WebSearch"
+   ]
+  },
+  {
+   "keyword": "Lecturer \"Special Education\"",
+   "sources": [
+    "LinkedIn (covered via component keywords)",
+    "WebSearch"
+   ]
+  }
+ ],
+ "social_hints_ar": [
+  {
+   "keyword": "وظائف قطر",
+   "sources": [
+    "WebSearch only (social sites are agent 4)"
+   ]
+  },
+  {
+   "keyword": "وظائف الإمارات معلمين",
+   "sources": [
+    "WebSearch only (social sites are agent 4)"
+   ]
+  },
+  {
+   "keyword": "وظائف السعودية تربية خاصة",
+   "sources": [
+    "WebSearch only (social sites are agent 4)"
+   ]
+  },
+  {
+   "keyword": "وظائف الكويت معلمين",
+   "sources": [
+    "WebSearch only (social sites are agent 4)"
+   ]
+  },
+  {
+   "keyword": "وظائف عمان معلمين",
+   "sources": [
+    "WebSearch only (social sites are agent 4)"
+   ]
+  },
+  {
+   "keyword": "وظائف البحرين",
+   "sources": [
+    "WebSearch only (social sites are agent 4)"
+   ]
+  },
+  {
+   "keyword": "وظائف الأردن تربية خاصة",
+   "sources": [
+    "WebSearch only (social sites are agent 4)"
+   ]
+  },
+  {
+   "keyword": "مطلوب معلم تربية خاصة",
+   "sources": [
+    "WebSearch only (social sites are agent 4)"
+   ]
+  },
+  {
+   "keyword": "مطلوب معلمة ظل",
+   "sources": [
+    "WebSearch only (social sites are agent 4)"
+   ]
+  }
+ ],
+ "sites": {
+  "Bayt": "blocked (403) - WebSearch snippets only, no new post since 11-24 found",
+  "Indeed": "blocked - WebSearch snippets only, none found",
+  "Teach Away": "sitemap + job pages: SEN posts open = Horizon KG SEN (created 2026-11-07, too old), Al Shomoukh, Liwa Al Qattara, Aldar Al Danah (all known)",
+  "Nord Anglia Education": "careers page 429; LinkedIn showed NAIS Al Khor new posts, none SEN",
+  "Aldar Education": "Oracle HCM careers API blocked by proxy; Aldar posts via LinkedIn all known or not SEN",
+  "وزارة التربية والتعليم القطرية": "tawtheef.edu.gov.qa: no records (لا يوجد سجلات)",
+  "Bayt search": "403"
+ }
+}

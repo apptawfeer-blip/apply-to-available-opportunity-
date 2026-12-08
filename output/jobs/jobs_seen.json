@@ -249,7 +249,25 @@
   "e:hr@almaharatschools.com|pastoral support officer al maharat private": "2026-12-06",
   "u:tes.com/jobs/vacancy/deputy-principal-student-wellbeing-primary-school-jordan-2363300": "2026-12-06",
   "t:academy amman iaa|deputy principal student wellbeing primary|jordan": "2026-12-06",
-  "t2:deputy principal student wellbeing primary|jordan|amman": "2026-12-06"
+  "t2:deputy principal student wellbeing primary|jordan|amman": "2026-12-06",
+  "u:linkedin.com/jobs/view/special-education-teacher-at-waad-academy-schools-4496462636": "2026-12-08",
+  "t:waad academy schools|special education teacher|saudi": "2026-12-08",
+  "li:4496462636": "2026-12-08",
+  "t2:special education teacher|saudi|waad": "2026-12-08",
+  "u:linkedin.com/jobs/view/inclusion-learning-support-assistant-sunmarke-school-at-fortes-education-4499861173": "2026-12-08",
+  "t:sunmarke fortes education|inclusion learning support assistant sunmarke|uae": "2026-12-08",
+  "t2:inclusion learning support assistant sunmarke|uae|sunmarke": "2026-12-08",
+  "li:4499861173": "2026-12-08",
+  "li:4498688626": "2026-12-08",
+  "t:knowledge|independent trainer aba trainer|uae": "2026-12-08",
+  "u:linkedin.com/jobs/view/independent-trainer-aba-trainer-at-knowledge-group-4498688626": "2026-12-08",
+  "t2:independent trainer aba trainer|uae|knowledge": "2026-12-08",
+  "u:tes.com/jobs/vacancy/teacher-inclusion-yas-american-academy-ay-27-28-abu-dhabi-2366652": "2026-12-08",
+  "t2:teacher inclusion yas american academy ay 27 28|uae|yas": "2026-12-08",
+  "t:yas american academy aldar academies aldar education|teacher inclusion yas american academy ay 27 28|uae": "2026-12-08",
+  "u:tes.com/jobs/vacancy/eyfs-intervention-support-teacher-january-2027-saudi-arabia-2366134": "2026-12-08",
+  "t:king s college riyadh cognita|eyfs intervention support teacher january 2027|saudi": "2026-12-08",
+  "t2:eyfs intervention support teacher january 2027|saudi|king": "2026-12-08"
  },
  "jobs": [
   {
@@ -962,6 +980,46 @@
    "org": "The International Academy - Amman (IAA)",
    "country": "Jordan",
    "url": "https://www.tes.com/jobs/vacancy/deputy-principal-student-wellbeing-primary-school-jordan-2363300",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Special Education Teacher",
+   "org": "Waad Academy Schools",
+   "country": "Saudi",
+   "url": "https://www.linkedin.com/jobs/view/special-education-teacher-at-waad-academy-schools-4496462636",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Inclusion Learning Support Assistant - Sunmarke School",
+   "org": "Sunmarke School (Fortes Education)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/inclusion-learning-support-assistant-sunmarke-school-at-fortes-education-4499861173",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Independent Trainer- ABA Trainer",
+   "org": "Knowledge Group",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/independent-trainer-aba-trainer-at-knowledge-group-4498688626",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Teacher - Inclusion - Yas American Academy - AY 27/28",
+   "org": "Yas American Academy (Aldar Academies / Aldar Education)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/teacher-inclusion-yas-american-academy-ay-27-28-abu-dhabi-2366652",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "EYFS Intervention Support Teacher - January 2027",
+   "org": "King's College Riyadh (Cognita)",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/eyfs-intervention-support-teacher-january-2027-saudi-arabia-2366134",
    "method": "website"
   }
  ]

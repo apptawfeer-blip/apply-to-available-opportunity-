@@ -1,0 +1,96 @@
+{
+ "rejected": [
+  {
+   "title": "Inclusion Assistant (UAE National) - January Start - Cranleigh Abu Dhabi",
+   "org": "Aldar Education",
+   "url": "https://www.linkedin.com/jobs/view/4493820126",
+   "reason": "UAE nationals only"
+  },
+  {
+   "title": "SEN Teacher - Kindergarten (Inclusion)",
+   "org": "Horizon Private School - American Branch, Abu Dhabi",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/sen-teacher-kindergarten-inclusion",
+   "reason": "Posted 2026-11-07 (before window, likely same as known Horizon SEN Teacher); requires teaching licence + ADEK eligibility. Ad says apply to careers@hpsbranch.com"
+  },
+  {
+   "title": "Child and Youth Behavioral (School) Military and Family Life Counselor (CYBS/CYBC-MFLC)",
+   "org": "KBR, Inc.",
+   "url": "https://www.linkedin.com/jobs/view/4494683685",
+   "reason": "US military contract counsellor; requires US clinical licensure"
+  },
+  {
+   "title": "Faculty of Communication Sciences & Disorder (Assistant/Associate Professor)",
+   "org": "IUK Kuwait",
+   "url": "https://www.linkedin.com/jobs/view/4495259717",
+   "reason": "Speech/hearing science faculty, professor rank (PhD) - outside specialty"
+  },
+  {
+   "title": "Case Manager - Aqaba",
+   "org": "Jordan River Foundation",
+   "url": "https://www.linkedin.com/jobs/view/4497652227",
+   "reason": "Psychology/social work case management, MoSD licence preferred - not special education"
+  },
+  {
+   "title": "Pediatric Occupational Therapist / OT Team Leader / Speech & language therapist",
+   "org": "Encircle Group (Doha), Play To Say Center (Amman), Dallah Hospital (Riyadh)",
+   "url": "",
+   "reason": "Allied-health therapist licence roles"
+  }
+ ],
+ "skipped_known": [
+  "Aldar Teacher - Inclusion Alrayana (Immediate)",
+  "Aldar Head - Inclusion",
+  "Aldar Teacher - Inclusion Al Shohub AY27/28",
+  "Experts Plus Special Education Teacher (Arabic Speaker)",
+  "Ambassador School Dubai Special Education Teacher",
+  "Modern Montessori Jordan Learning Support Teacher",
+  "ISG Learning Support Teacher x2 (Al Khobar; ASD/BSD)",
+  "Nexreq Learning Support Teacher (Abu Dhabi)",
+  "GEMS Special Education Teacher Jan 2027",
+  "GEMS Inclusion Teacher Aug 2027",
+  "GEMS SEN Teacher",
+  "The Arbor School Inclusion Teacher Aug 2027",
+  "PlaySchool ABA Therapist (Shadow Teacher) Amman",
+  "UDST Head, Accessibility Services",
+  "Al Shomoukh SEN Teacher (Teach Away)",
+  "Liwa Inclusion Teacher Al Qattara (Teach Away)",
+  "Aldar SEN Teacher Al Danah (Teach Away)"
+ ],
+ "blocked": [
+  "bayt.com (403, WebSearch snippets only)",
+  "indeed (WebSearch snippets only)",
+  "Aldar Oracle HCM careers API fa-etxx-saasfaprod1.fa.ocs.oraclecloud.com (proxy refused)",
+  "kuwait.tanqeeb.com (proxy 403)",
+  "sa.linkedin.com via WebFetch (not allowed); used www.linkedin.com guest API instead",
+  "nordangliaeducation.com/careers (429)",
+  "Teach Away search filters are client-side; used sitemap instead",
+  "LinkedIn guest API rate-limited (429) repeatedly - run took ~1.5h with 60s backoffs"
+ ],
+ "login_needed": [
+  "LinkedIn Easy Apply / apply buttons (Waad, Knowledge Group)",
+  "Fortes Education online application portal (Sunmarke LSA)",
+  "Teach Away applications"
+ ],
+ "unverified_leads": [
+  {
+   "lead": "KALD (Kuwait) - Learning & Behavioral Specialist",
+   "url": "https://kuwait.tanqeeb.com/jobs/view/20608229/sid:",
+   "why": "seen only in WebSearch snippet; posting date unknown, site blocked"
+  },
+  {
+   "lead": "GulfTalent Qatar - SENCo Lead (mentions January 2027 start possible)",
+   "url": "https://www.gulftalent.com/qatar/jobs/senco-lead-628238",
+   "why": "snippet only, date/open status unknown"
+  },
+  {
+   "lead": "Apple School Dubai - SEN Teacher (Bayt, deadline 2027-01-29)",
+   "url": "https://www.bayt.com/en/uae/jobs/sen-teacher-75255042/",
+   "why": "Bayt shows '30+ days ago' - probably before 2026-11-24; Bayt blocked"
+  },
+  {
+   "lead": "AUS Academic Support Center - Academic Coach (Sharjah), posted 2026-11-24",
+   "url": "https://www.linkedin.com/jobs/view/4478579579",
+   "why": "university academic coaching, not SEN; not checked in detail"
+  }
+ ]
+}
