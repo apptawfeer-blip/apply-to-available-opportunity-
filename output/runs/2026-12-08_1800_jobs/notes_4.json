@@ -1,0 +1,71 @@
+{
+ "rejected": [
+  {
+   "org": "International Schools Group (ISG) – Al Khobar / Al Jubail",
+   "url": "https://x.com/isaudiiNews/status/2127798423290286232",
+   "reason": "posted ~2026-12-01 (recent) but generic repost of 30 openings (teachers, coordinators, counsellors), no SEN role named; ISG learning-support roles already in known_orgs (ASD/BSD)"
+  },
+  {
+   "org": "Kuwait private schools call (سارة الدريس)",
+   "url": "https://x.com/saraaldrees/status/2127032098061946962",
+   "reason": "not a vacancy (appeal to schools to hire displaced teachers); already rejected 2026-12-06"
+  },
+  {
+   "org": "مركز رواد التأهيل – جنوب الرياض",
+   "url": "https://x.com/iHR_80/status/2080030720701939936",
+   "reason": "Saudi nationality + female only; posted Jul 2026"
+  },
+  {
+   "org": "مركز أفق للتأهيل – الدمام",
+   "url": "https://x.com/af_6y/status/1942354996483277243",
+   "reason": "old (2025), Saudi preferred, female role"
+  },
+  {
+   "org": "أخصائي تعديل سلوك ABA – جدة",
+   "url": "https://x.com/af_6y/status/1897489720722051324",
+   "reason": "Saudi nationality required; old (2025)"
+  },
+  {
+   "org": "مجمع الأمير سلطان للتأهيل / إيفاء",
+   "url": "https://x.com/PSRC_KSA/status/1953812601621594531",
+   "reason": "Saudi nationality required; speech track; old (2025)"
+  },
+  {
+   "org": "وزارة العمل العُمانية – ديوان البلاط",
+   "url": "https://x.com/Labour_OMAN/status/2116748093345632755",
+   "reason": "citizens only; closed 2026-11-14"
+  },
+  {
+   "org": "وزارة التربية والتعليم الأردنية – تعبئة وظائف معلمين 2026/2027",
+   "url": "https://x.com/edugovjo/status/2021133448103006397",
+   "reason": "posted Feb 2026 (old); government teacher posts"
+  },
+  {
+   "org": "Dubai Shadow Teachers / Shadow Teacher For Schools (Facebook)",
+   "url": "https://www.facebook.com/p/Dubai-Shadow-Teachers-100057209060270/",
+   "reason": "undated parent/provider posts, no date since 2026-11-24 verifiable; require UAE visa"
+  }
+ ],
+ "blocked": [
+  "All other hits were older than 2026-11-24 (X status IDs below 2125010000000000000) or generic page/profile links without a dated post; no SEN vacancy dated since 2026-11-24 surfaced in 20 searches"
+ ],
+ "login_needed": [
+  "https://www.facebook.com/jobsqa/",
+  "https://www.facebook.com/qaterjobs/",
+  "https://www.facebook.com/Teaching.jobs.qatar/",
+  "https://www.facebook.com/dohaty.net/",
+  "https://www.facebook.com/UAE.teachers.jobs/",
+  "https://www.facebook.com/TeachingJobsinDubaiUAE/",
+  "https://www.facebook.com/DubaiTeachingJobsUAE/",
+  "https://www.facebook.com/ShadowTeachersAD/",
+  "https://www.facebook.com/kuwaitteachers/",
+  "https://www.facebook.com/edu.jo.jobs/",
+  "https://www.facebook.com/omanjobs6/",
+  "https://www.instagram.com/teachersinkuwait/",
+  "https://www.instagram.com/careers.om/",
+  "https://www.instagram.com/almuthabercom/",
+  "https://x.com/qa_teaching_job",
+  "https://x.com/SPEDTeachers",
+  "https://x.com/kuwait_teaching"
+ ]
+}
