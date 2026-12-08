@@ -1,0 +1,80 @@
+{
+ "rejected": [
+  {
+   "title": "SEN KS1 and 2 Teachers - AY27-28 (Open for ECTs)",
+   "org": "Kuwait English School",
+   "country": "Kuwait",
+   "url": "https://www.tes.com/jobs/vacancy/sen-ks1-and-2-teachers-ay27-28-open-for-ects-kuwait-2275479",
+   "reason": "Green Unit (Special Needs), Aug 2027, apply by 2027-07-31 via TES. Requires PGCE/PGDE AND QTS (strict). Same school also re-listed 'SEN Mathematics Teacher' (2323016) and 'SEN Business and Economics Teacher' (2320641) for AY27-28 with the same requirements; all re-posted 2026-12-07."
+  },
+  {
+   "title": "EYFS Intervention Support Teacher - January 2027",
+   "org": "King's College Riyadh (Cognita)",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/eyfs-intervention-support-teacher-january-2027-saudi-arabia-2366134",
+   "reason": "Posted 2026-12-07, closes 2026-12-19, start 2027-01-03. A general cover/intervention teacher role (Years 2-8), not SEN. Essential: PGCE or QTS (or equivalent) plus UK National Curriculum/EYFS experience. Weak fit, so rejected."
+  },
+  {
+   "title": "Special Education Needs Coordinator (SENCO) - August 2027 (Female Only)",
+   "org": "Downe House Riyadh",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/special-education-needs-coordinator-senco-august-2027-female-only-saudi-arabia-2364483",
+   "reason": "Female only (rejected before). Closes 2026-12-12."
+  },
+  {
+   "title": "Teacher of Inclusion",
+   "org": "Muscat International School, by Amity",
+   "country": "Oman",
+   "url": "https://www.tes.com/jobs/vacancy/teacher-of-inclusion-oman-2339595",
+   "reason": "Posted about 112 days ago, outside the window from 2026-11-24 (closes 2026-12-30). Left out on recency grounds only."
+  },
+  {
+   "title": "Deputy SENDCo / Inclusion Lead",
+   "org": "Reigate Grammar School Riyadh",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/deputy-sendco-inclusion-lead-saudi-arabia-2347942",
+   "reason": "Posted about 70 days ago, outside the window (closes 2026-12-30)."
+  }
+ ],
+ "blocked": [
+  {
+   "site": "Akhtaboot",
+   "detail": "The whole site now redirects (302) to maintenance.akhtaboot.com. No listings could be read today."
+  },
+  {
+   "site": "GulfTalent",
+   "detail": "Blocked from cloud (not tried, per known 403). WebSearch snippets showed only known or older IDs (e.g. inclusion-teacher-662012 = GEMS Metropole, known)."
+  },
+  {
+   "site": "Indeed Gulf (qa/ae/sa/kw/om/bh/jo)",
+   "detail": "Blocked from cloud (known 403)."
+  },
+  {
+   "site": "Qatar Foundation",
+   "detail": "Portal unreachable. TES checked instead: QF schools show only Qatar Academy Al Khor Special Education Teacher - Middle School (known) and Awsaj Academy Director SEN School (rejected before). TES ignores the location filter and paging, so only keyword searches were usable."
+  },
+  {
+   "site": "Taaleem",
+   "detail": "Checked job IDs 1100021918-1100022700. New IDs since 1100021917: 1100021981 School Operations Manager, 1100021999 PA to Head of Secondary, 1100022007 KG Teacher - March 2027, 1100022012 PA to Principal. Newest is now 1100022012. No SEN or inclusion roles."
+  },
+  {
+   "site": "الملحقية الثقافية السعودية – عمّان",
+   "detail": "No URL. One WebSearch found no current teaching or contracting ad from the Saudi Cultural Attache."
+  },
+  {
+   "site": "applyjobs.spac.gov.jo (Jordan government jobs platform)",
+   "detail": "Blocked by the proxy (403). A Higher Council for the Rights of Persons with Disabilities ad found by WebSearch had its application window on 2026-09-01 to 09-09 (expired), and its job cards are non-SEN roles."
+  },
+  {
+   "site": "Other hosts (app.qureos.com, wdeftksa.com, careers.arabian-edu.com, naukrigulf.com, sabbar.com, jo.opensooq.com)",
+   "detail": "Not resolvable in this cloud session. Unverified WebSearch leads with unclear dates: Qureos 'Special Education Teacher' at the Center for People with Disabilities, Qatar (app.qureos.com/jobs/special-education-teacher-1770505804549); wdeftksa 'Abtal Al-Maarifa Center, special education, Riyadh' (wdeftksa.com/sa/jobs/12126). These hosts must be allowed before the leads can be checked."
+  }
+ ],
+ "login_needed": [],
+ "coverage_notes": {
+  "SeekTeachers": "Searched all 66 keywords x UAE, Qatar, Saudi, Kuwait, Oman, Bahrain (jobs.asp?searchterm=&country_id=5/17/18/12/15/7; the site has no Jordan) = 396 searches, all completed. Every hit is an old ID (39828-61531) or one of the featured IDs 65141-65148. Checked job_id 65149-65200, 65250, 65300 and 65500: all empty. Newest is still 65148, so nothing new.",
+  "Akhtaboot": "Down for maintenance (see blocked).",
+  "TES (for QF and extra checks)": "Keyword searches: Qatar Foundation, Qatar Academy learning support, special educational needs, inclusion Riyadh, SEN Kuwait, learning support Oman, inclusion Bahrain, learning support Amman (0 results), SEN Doha, Dubai Centre for Special Needs.",
+  "WebSearch": "11 calls used: Qatar SPED Dec 2026; Arabic special education teacher ad; Kuwait/Bahrain/Oman learning support; TES Gulf SEN Jan 2027; behaviour/ABA/shadow; Arabic university lecturer in special education; Higher Council for Rights of Persons with Disabilities (Jordan); Saudi Cultural Attache contracting; Jordan shadow/resource room ads; instructional coach/teacher trainer. No verifiable new ad since 2026-11-24 that fits and is not in known_orgs."
+ }
+}
