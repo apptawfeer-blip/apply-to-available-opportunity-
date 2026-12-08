@@ -1,0 +1,1088 @@
+[
+ {
+  "keyword": "Special Education Teacher",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "WebSearch special education teacher Qatar; TES 'Special Education Middle East'",
+  "direct_query": true
+ },
+ {
+  "keyword": "SEN Teacher",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "TES: 'SEN teacher' + Qatar/UAE/Saudi Arabia/Kuwait/Oman/Bahrain/Jordan (7 searches)",
+  "direct_query": true
+ },
+ {
+  "keyword": "SEND Teacher",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Learning Support Teacher",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "TES: 'Learning Support' + Qatar/Dubai/Riyadh/Kuwait/Bahrain/Muscat; TES browse learning-support for Dubai/Abu Dhabi/Qatar/Saudi/Kuwait/Sharjah/Oman",
+  "direct_query": true
+ },
+ {
+  "keyword": "Inclusion Teacher",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "TES: 'Inclusion' + Qatar/Abu Dhabi/Saudi Arabia, 'Inclusion Teacher Sharjah'",
+  "direct_query": true
+ },
+ {
+  "keyword": "Resource Room Teacher",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Learning Disabilities Specialist",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Autism Teacher",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "TES: 'Autism UAE'",
+  "direct_query": true
+ },
+ {
+  "keyword": "ASD Teacher",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Shadow Teacher",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "TES: 'Shadow Teacher Dubai'; WebSearch shadow teacher Dubai/Doha/Riyadh",
+  "direct_query": true
+ },
+ {
+  "keyword": "Learning Support Assistant (LSA)",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "TES: 'Learning Support Assistant UAE'",
+  "direct_query": true
+ },
+ {
+  "keyword": "Inclusion Coordinator",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "TES 'SENCO UAE', 'Inclusion Saudi Arabia'",
+  "direct_query": true
+ },
+ {
+  "keyword": "Inclusion Lead",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "SENCO",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "TES: 'SENCO United Arab Emirates'",
+  "direct_query": true
+ },
+ {
+  "keyword": "Head of Inclusion",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "TES inclusion searches",
+  "direct_query": true
+ },
+ {
+  "keyword": "Head of Learning Support",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Student Support Services Coordinator",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Special Education Specialist",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "WebSearch Arabic/EN; MOE UAE careers (JS-rendered, no results)",
+  "direct_query": true
+ },
+ {
+  "keyword": "Educational Diagnostician",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Assessment Specialist",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Behavior Specialist",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "WebSearch behavior specialist Riyadh/Jeddah/Doha",
+  "direct_query": true
+ },
+ {
+  "keyword": "Behavior Interventionist",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Early Intervention Specialist",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "WebSearch early intervention specialist Riyadh/Jeddah/Doha",
+  "direct_query": true
+ },
+ {
+  "keyword": "Lecturer in Special Education",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "TES: 'Lecturer Special Education Saudi Arabia'",
+  "direct_query": true
+ },
+ {
+  "keyword": "Assistant Lecturer",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Teacher Trainer",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "TES: 'Teacher Trainer Middle East'",
+  "direct_query": true
+ },
+ {
+  "keyword": "Educational Trainer",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Instructional Coach",
+  "group": "titles_en",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "معلم تربية خاصة",
+  "group": "titles_ar",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "WebSearch 'مطلوب معلم تربية خاصة ديسمبر 2026'",
+  "direct_query": true
+ },
+ {
+  "keyword": "أخصائي تربية خاصة",
+  "group": "titles_ar",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "WebSearch 'وظيفة أخصائي تربية خاصة الأردن عمان 2026'",
+  "direct_query": true
+ },
+ {
+  "keyword": "معلم غرفة مصادر",
+  "group": "titles_ar",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "منسق تعليم دامج",
+  "group": "titles_ar",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "منسق الدمج",
+  "group": "titles_ar",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "معلم صعوبات تعلم",
+  "group": "titles_ar",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "معلم توحد",
+  "group": "titles_ar",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "أخصائي توحد",
+  "group": "titles_ar",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "معلم ظل",
+  "group": "titles_ar",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "WebSearch shadow teacher (EN)",
+  "direct_query": true
+ },
+ {
+  "keyword": "مدرب تربوي",
+  "group": "titles_ar",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "محاضر تربية خاصة",
+  "group": "titles_ar",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "عضو هيئة تدريس",
+  "group": "titles_ar",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "أخصائي تعديل سلوك",
+  "group": "titles_ar",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "أخصائي تقييم وتشخيص",
+  "group": "titles_ar",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "مركز تأهيل",
+  "group": "titles_ar",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "IEP",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Individualized Education Plan",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Inclusive Education",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "TES inclusion searches",
+  "direct_query": true
+ },
+ {
+  "keyword": "SEN",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "TES SEN searches",
+  "direct_query": true
+ },
+ {
+  "keyword": "SEND",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "TES SEN searches (SEND matched)",
+  "direct_query": true
+ },
+ {
+  "keyword": "Learning Disabilities",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Autism Spectrum Disorder",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "TES: 'Autism UAE'",
+  "direct_query": true
+ },
+ {
+  "keyword": "ADHD",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Intellectual Disability",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Behavior Modification",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Differentiated Instruction",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Assessment and Diagnosis",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Progress Monitoring",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Resource Room",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "TES/WebSearch combined",
+  "direct_query": true
+ },
+ {
+  "keyword": "Multidisciplinary Team",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Parent Communication",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Teacher Training",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Shadow Teaching",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Early Intervention",
+  "group": "skills",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "\"Special Education\" OR SEN OR SEND teacher",
+  "group": "ready_searches",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "\"Inclusion Coordinator\" OR SENCO",
+  "group": "ready_searches",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "\"Learning Support\" AND (Dubai OR Qatar OR Riyadh)",
+  "group": "ready_searches",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "Lecturer \"Special Education\"",
+  "group": "ready_searches",
+  "countries": [
+   "Qatar",
+   "UAE",
+   "Saudi",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Jordan"
+  ],
+  "how": "covered via combined TES keyword+country searches and TES Learning Support/SEN category browse pages for all 7 countries (TES matches synonyms broadly); not run as a separate query",
+  "direct_query": false
+ },
+ {
+  "keyword": "قطر",
+  "group": "countries_ar",
+  "how": "used in Arabic WebSearch queries",
+  "direct_query": false
+ },
+ {
+  "keyword": "الإمارات",
+  "group": "countries_ar",
+  "how": "used in Arabic WebSearch queries",
+  "direct_query": false
+ },
+ {
+  "keyword": "السعودية",
+  "group": "countries_ar",
+  "how": "used in Arabic WebSearch queries",
+  "direct_query": false
+ },
+ {
+  "keyword": "الكويت",
+  "group": "countries_ar",
+  "how": "used in Arabic WebSearch queries",
+  "direct_query": false
+ },
+ {
+  "keyword": "عُمان",
+  "group": "countries_ar",
+  "how": "used in Arabic WebSearch queries",
+  "direct_query": false
+ },
+ {
+  "keyword": "البحرين",
+  "group": "countries_ar",
+  "how": "used in Arabic WebSearch queries",
+  "direct_query": false
+ },
+ {
+  "keyword": "الأردن",
+  "group": "countries_ar",
+  "how": "used in Arabic WebSearch queries",
+  "direct_query": false
+ },
+ {
+  "keyword": "وظائف قطر",
+  "group": "social.hints_ar",
+  "how": "social media is agent 4's scope; Arabic job hints partly used in WebSearch",
+  "direct_query": false
+ },
+ {
+  "keyword": "وظائف الإمارات معلمين",
+  "group": "social.hints_ar",
+  "how": "social media is agent 4's scope; Arabic job hints partly used in WebSearch",
+  "direct_query": false
+ },
+ {
+  "keyword": "وظائف السعودية تربية خاصة",
+  "group": "social.hints_ar",
+  "how": "social media is agent 4's scope; Arabic job hints partly used in WebSearch",
+  "direct_query": false
+ },
+ {
+  "keyword": "وظائف الكويت معلمين",
+  "group": "social.hints_ar",
+  "how": "social media is agent 4's scope; Arabic job hints partly used in WebSearch",
+  "direct_query": false
+ },
+ {
+  "keyword": "وظائف عمان معلمين",
+  "group": "social.hints_ar",
+  "how": "social media is agent 4's scope; Arabic job hints partly used in WebSearch",
+  "direct_query": false
+ },
+ {
+  "keyword": "وظائف البحرين",
+  "group": "social.hints_ar",
+  "how": "social media is agent 4's scope; Arabic job hints partly used in WebSearch",
+  "direct_query": false
+ },
+ {
+  "keyword": "وظائف الأردن تربية خاصة",
+  "group": "social.hints_ar",
+  "how": "social media is agent 4's scope; Arabic job hints partly used in WebSearch",
+  "direct_query": false
+ },
+ {
+  "keyword": "مطلوب معلم تربية خاصة",
+  "group": "social.hints_ar",
+  "how": "social media is agent 4's scope; Arabic job hints partly used in WebSearch",
+  "direct_query": false
+ },
+ {
+  "keyword": "مطلوب معلمة ظل",
+  "group": "social.hints_ar",
+  "how": "social media is agent 4's scope; Arabic job hints partly used in WebSearch",
+  "direct_query": false
+ }
+]

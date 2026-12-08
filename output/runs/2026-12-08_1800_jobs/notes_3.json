@@ -1,0 +1,142 @@
+{
+ "rejected": [
+  {
+   "title": "Head of Inclusion and SENCO (UAE Based Candidates only)",
+   "org": "The Scholars School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-and-senco-uae-based-candidates-only-united-arab-emirates-2363640",
+   "reason": "UAE-based candidates only"
+  },
+  {
+   "title": "Special Education Needs Coordinator (SENCO) - August 2027 (Female Only)",
+   "org": "Downe House Riyadh",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/special-education-needs-coordinator-senco-august-2027-female-only-saudi-arabia-2364483",
+   "reason": "Female only"
+  },
+  {
+   "title": "SEN KS1 and 2 Teachers - AY27-28 (also SEN Maths / SEN Business)",
+   "org": "Kuwait English School",
+   "country": "Kuwait",
+   "url": "https://www.tes.com/jobs/vacancy/sen-ks1-and-2-teachers-ay27-28-open-for-ects-kuwait-2275479",
+   "reason": "Requires PGCE/PGDE AND QTS (strict); listing old (id 2275479) only refreshed"
+  },
+  {
+   "title": "Director SEN School",
+   "org": "Awsaj Academy (Qatar Foundation)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/director-sen-school-doha-qatar-2365325",
+   "reason": "Requires 10 yrs international experience incl. 5 yrs as school director"
+  },
+  {
+   "title": "Early Years Student Interventionist",
+   "org": "American School of Dubai",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/early-years-student-interventionist-united-arab-emirates-2363326",
+   "reason": "Requires valid teaching licence/credential in early childhood (special) education"
+  },
+  {
+   "title": "School Psychologist",
+   "org": "American School of Dubai",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/school-psychologist-united-arab-emirates-2363899",
+   "reason": "Psychologist role, not his profile"
+  },
+  {
+   "title": "Inclusion Teacher / Primary Head of Inclusion (SENCO)",
+   "org": "Sharjah English School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-sharjah-english-school-uae-united-arab-emirates-2360459",
+   "reason": "Posted ~2026-11-16, before 2026-11-24 window"
+  },
+  {
+   "title": "Secondary SENDCo / ELL Coordinator - August 2027",
+   "org": "GEMS Royal Dubai School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/secondary-sendco-ell-coordinator-august-2027-dubai-2362460",
+   "reason": "Posted ~2026-11-23 (before window); GEMS known"
+  },
+  {
+   "title": "Deputy SENDCo / Inclusion Lead",
+   "org": "Reigate Grammar School Riyadh",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/deputy-sendco-inclusion-lead-saudi-arabia-2347942",
+   "reason": "Posted ~70 days ago"
+  },
+  {
+   "title": "Teacher of Inclusion",
+   "org": "Muscat International School, by Amity",
+   "country": "Oman",
+   "url": "https://www.tes.com/jobs/vacancy/teacher-of-inclusion-oman-2339595",
+   "reason": "Posted ~112 days ago"
+  },
+  {
+   "title": "Inclusion Learning Assistant - August 2027",
+   "org": "Dubai British School Mira",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-learning-assistant-august-2027-dubai-2358335",
+   "reason": "Posted ~30 days ago"
+  },
+  {
+   "title": "SEN Teacher - August 2027",
+   "org": "Harrow International School Abu Dhabi",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/sen-teacher-august-2027-united-arab-emirates-2356723",
+   "reason": "Posted ~35 days ago"
+  },
+  {
+   "title": "Secondary Inclusion Teacher - JANUARY START",
+   "org": "South View School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/secondary-inclusion-teacher-january-start-dubai-2361030",
+   "reason": "Posted ~20 days ago (before window), closes 10/12"
+  },
+  {
+   "title": "Primary Learning Assistant - Immediate Start",
+   "org": "Greenfield International School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/primary-learning-assistant-immediate-start-dubai-2359067",
+   "reason": "Posted ~28 days ago; not SEN-specific"
+  },
+  {
+   "title": "Various (Al Jazeera LST Aug 2027, Newton Barwa SEN, Aldenham Head of SENCo, JESS, Arcadia, QES, Scholars Inclusion Support, ASD HS LST, BISR SfL, Arbor, Qatar Academy Al Khor, Aldar inclusion)",
+   "reason": "Already in known_orgs.txt"
+  },
+  {
+   "title": "Older WebSearch hits (Sultan's School Oman, Muscat University SES, Kuwait Green Unit, ABC Center Riyadh ABA, naukrigulf jid ...25)",
+   "reason": "Dated before 2026-11-24 or no verifiable date"
+  }
+ ],
+ "blocked": [
+  {
+   "site": "Naukrigulf",
+   "reason": "503 (per brief); not fetched"
+  },
+  {
+   "site": "GEMS Education careers",
+   "reason": "503 (per brief); not fetched"
+  },
+  {
+   "site": "careers.moe.gov.ae",
+   "reason": "JavaScript-rendered; WebFetch returns empty template ({{ totalItems }})"
+  },
+  {
+   "site": "gulftalent.com",
+   "reason": "HTTP 403"
+  },
+  {
+   "site": "apply.workable.com / jobs.workable.com",
+   "reason": "Host not allowed in cloud session network (ENOTFOUND)"
+  }
+ ],
+ "login_needed": [
+  {
+   "site": "LinkedIn",
+   "reason": "covered by agent 1"
+  }
+ ],
+ "other": {
+  "sek_qatar": "sekqatar.teamtailor.com: only 'PYP Homeroom Teacher' open – not relevant",
+  "websearch_calls_used": 6
+ }
+}
