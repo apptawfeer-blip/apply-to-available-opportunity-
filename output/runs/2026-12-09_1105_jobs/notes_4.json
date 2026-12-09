@@ -1,0 +1,36 @@
+{
+ "agent": 4,
+ "date": "2026-12-09",
+ "result": "0 jobs within the 14-day window from public social posts.",
+ "blockers": [
+  "WebFetch cannot resolve x.com, www.facebook.com, www.instagram.com, www.qatarliving.com, jo.opensooq.com, www.wdeftksa.com in this cloud session; they must be allowed in the environment network settings to read social posts directly.",
+  "Web search index barely covers recent social posts; newest X items found were from Nov 2026 and were not vacancies."
+ ],
+ "near_misses_out_of_window_or_unsuitable": [
+  {
+   "org": "Edison International Academy (Doha)",
+   "title": "Shadow Teacher",
+   "note": "aggregator gulfjobs.el7far.com, ~late Oct 2026, apply hr1@edisonqatar.com per snippet; outside window and not social; job-site agents may verify",
+   "url": "https://gulfjobs.el7far.com/2026/10/el7far-qa-en-s09-20260904-0081-26ck5k.html"
+  },
+  {
+   "org": "Qatar MoEHE / Civil Service Bureau",
+   "title": "Government school teachers & specialists",
+   "note": "Afedne X post ~Sep 2026; apply via tawtheef.edu.gov.qa; old",
+   "url": "https://x.com/QatarAfedne/status/2097639766300795326"
+  },
+  {
+   "org": "مركز رواد التأهيل - الرياض",
+   "title": "معلمة تربية خاصة",
+   "note": "Jul 2026, Saudi nationals only, women",
+   "url": "https://x.com/iHR_80/status/2080030720701939936"
+  },
+  {
+   "org": "Kuwait",
+   "title": "(not a vacancy)",
+   "note": "28 Nov 2026 X post urging private schools/nurseries to hire teachers replaced by MoE; suggests Kuwait private schools may hire soon",
+   "url": "https://x.com/saraaldrees/status/2127032098061946962"
+  }
+ ],
+ "suggestion": "Chrome search on the user's machine (logged-in Facebook/Instagram) is the realistic route for social vacancies; useful accounts/groups seen: facebook.com/jobsqa, instagram.com/workiqatar, x.com/SPEDTeachers, x.com/SpeciaEdl, facebook.com/teacherscareersuae, facebook.com/kuwaitcareers, x.com/careers_oman, facebook.com/p/Dubai-Shadow-Teachers-100057209060270."
+}
