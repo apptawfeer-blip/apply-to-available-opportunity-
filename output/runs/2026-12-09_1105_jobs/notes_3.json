@@ -1,0 +1,98 @@
+{
+ "agent": 3,
+ "date": "2026-12-09",
+ "summary": "Low new volume: TES and LinkedIn Gulf SEN listings are almost all already in known_orgs.txt. 2 new jobs found (both UAE, assistant level).",
+ "rejected": [
+  {
+   "title": "Learning Support Practitioner - EYFS - Immediate Start",
+   "org": "Sunmarke School (Fortes Education)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4499244453",
+   "reason": "Requires own/spouse/father visa (local hire only, no benefits); general EYFS support role"
+  },
+  {
+   "title": "Early Years Inclusion Teacher - Cover Role (Immediate start to Jul 2027)",
+   "org": "The Arbor School Dubai",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4490044501",
+   "reason": "Requires B.Ed or PGCE+QTS and 2 yrs KS1/2 teaching in British schools; posted ~3 weeks ago"
+  },
+  {
+   "title": "Learning Support Teacher - Immediate Start",
+   "org": "Bloom World Academy",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-immediate-start-al-barsha-south-dubai-2348758",
+   "reason": "Posted ~69 days ago (closes 2026-12-13); requires previous UAE experience; already rejected in 2026-12-05 run"
+  },
+  {
+   "title": "Assistant Professor of Applied Behavior Analysis",
+   "org": "Abu Dhabi University",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4457140382",
+   "reason": "Faculty post requiring PhD/BCBA; he has no completed PhD"
+  },
+  {
+   "title": "SEND School counsellor / Upper School Principal - Inclusive Practice",
+   "org": "Specialist SEND Group",
+   "country": "Qatar",
+   "url": "https://www.linkedin.com/jobs/view/4492219444",
+   "reason": "Counsellor / principal roles, not his profile; group's teacher roles already known"
+  },
+  {
+   "title": "Teaching Assistant - January 2027",
+   "org": "GEMS Al Barsha National School",
+   "country": "UAE",
+   "url": "https://careers.gemseducation.com/en/uae/jobs/teaching-assistant-january-2027-1100022029/",
+   "reason": "General TA role, no SEN/inclusion element"
+  },
+  {
+   "title": "Special Education Specialist (Ajman) and other MOE UAE special-education posts",
+   "org": "UAE Ministry of Education",
+   "country": "UAE",
+   "url": "https://careers.moe.gov.ae/en/uae/jobs/special-education-specialist-1100018869/",
+   "reason": "Closed/expired (posted Apr-Aug 2026)"
+  },
+  {
+   "title": "Inclusive Education Coordinator",
+   "org": "World Vision Jordan",
+   "country": "Jordan",
+   "url": "https://www.naukrigulf.com/inclusive-education-coordinator-jobs-in-jordan-in-world-vision-5-to-7-years-n-cd-10051751-jid-201125501276",
+   "reason": "Posting id indicates Nov 2025; not confirmed open"
+  }
+ ],
+ "already_known_seen": [
+  "Waad Academy Schools - Special Education Teacher",
+  "ISG Learning Support Teacher x2 (Al Khobar)",
+  "Ambassador School Dubai - Special Education Teacher",
+  "Experts Plus - Special Education Teacher (Arabic Speaker)",
+  "Nexreq - Learning Support Teacher (Middle School, Abu Dhabi)",
+  "Knowledge Group - ABA Trainer",
+  "UDST - Head, Accessibility Services",
+  "PlaySchool - ABA/Shadow (Amman)",
+  "Modern Montessori - Learning Support Teacher (Amman)",
+  "Specialist SEND Group Qatar teacher roles",
+  "Newton British Academy Barwa - SEN Teacher",
+  "Al Jazeera Academy - Learning Support Teacher",
+  "King's College Riyadh EYFS Intervention",
+  "Aldenham Prep Head of SENCo",
+  "BISR Support for Learning x2",
+  "GEMS Metropole/Founders/Inclusion roles",
+  "Aldar inclusion roles",
+  "Yas American Academy Inclusion",
+  "Arbor School inclusion roles",
+  "Sunmarke Inclusion LSA"
+ ],
+ "blocked_hosts": [
+  "www.naukrigulf.com (503)",
+  "arabic.naukrigulf.com",
+  "ae.linkedin.com (use www.linkedin.com/jobs-guest)",
+  "www.wdeftksa.com",
+  "www.talentmate.com",
+  "aau.ac.ae"
+ ],
+ "tips": [
+  "LinkedIn guest API works: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=...&location=...&f_TPR=r1209600 and /jobs-guest/jobs/api/jobPosting/<id> for details; Jordan needs geoId=103710677 (location=Jordan maps to Pennsylvania). Rate limit 429 - space calls out.",
+  "TES browse pattern: /jobs/browse/{learning-support|teaching-assistant}-{country}; keyword search ignores location param.",
+  "Naukrigulf jid encodes post date as DDMMYY (e.g. jid-271125... = 27 Nov 2025)."
+ ]
+}
