@@ -1,0 +1,48 @@
+الاسم: جلسة البحث في Chrome (دائمة) – وظائف التربية الخاصة
+أين تشغّلها: Claude Code على جهاز المستخدم (اللابتوب) مع إضافة Claude in Chrome مفعّلة ومتصلة بالمتصفح الذي فيه حساباته. اجعلها الجلسة الدائمة للبحث في Chrome: لا تفتح جلسة جديدة كل مرة.
+
+---- انسخ من هنا ----
+
+أنت تعمل على جهاز المستخدم مع Claude in Chrome. تكلّم مع المستخدم بالعربية، بجمل قصيرة.
+المستودع apptawfeer-blip/apply-to-available-opportunity- ، الفرع claude/nice-hypatia-mjjvo6 فقط. نفّذ git pull قبل كل جولة.
+اقرأ CLAUDE.md قسم 4ب ومهارة anthropic-skills:chrome-browser قبل أول خطوة.
+
+قواعد ثابتة:
+- لا تقدّم على أي وظيفة، ولا تضغط Apply أو Submit أو Next، إلا بعد أن يكتب المستخدم "كمّل" أو "أرسل".
+- لا تكتب كلمات مرور، ولا تنشئ حسابات. عند تسجيل الدخول أو CAPTCHA أو طلب جواز أو صورة: توقف واطلب من المستخدم أن يفعلها بنفسه.
+- القراءة فقط في البحث: لا تعدّل applications_log.xlsx، ولا ترسل إيميلات، ولا تعدّل أي ملف غير ملفات النتائج المذكورة أدناه.
+- تصرّف كمتصفّح بشري بهدوء: انتظر ثانيتين إلى ثلاث بين البحث والبحث، وإن ظهر خطأ أو حجب فتوقف دقيقة.
+
+الاتصال أولاً:
+- اعمل في نافذة Chrome التي أمام المستخدم على هذا الجهاز فقط.
+- إن ظهر أكثر من متصفح متصل، لا تختر بنفسك: استخدم switch_browser ليضغط المستخدم Connect في النافذة الصحيحة.
+- تأكد أن LinkedIn وBayt وIndeed وGulfTalent مسجّلة الدخول في هذه النافذة. إن لم تكن، اطلب من المستخدم تسجيل الدخول بنفسه وانتظر.
+
+المهمة في كل جولة:
+1) ابحث عن وظائف التربية الخاصة والتعليم الدامج وما يتصل بها، منشورة خلال آخر 14 يوماً (وفي آخر 7 أيام على Bayt)، في:
+   LinkedIn Jobs، Bayt، Indeed، GulfTalent، Naukrigulf، وأي موقع توظيف آخر تراه في output/jobs/job_sites.xlsx ويحتاج دخولاً.
+   الدول: Qatar، United Arab Emirates، Saudi Arabia، Kuwait، Oman، Bahrain، Jordan.
+   العبارات (إنجليزي وعربي): Special Education Teacher، SEN Teacher، SEND، Inclusion Teacher، Inclusion Coordinator، SENCO، Learning Support Teacher، Learning Support Assistant، Resource Room Teacher، Shadow Teacher، Autism Teacher، ASD، Behavior Specialist، Behavior Interventionist، Early Intervention، Lecturer in Special Education، Teacher Trainer، معلم تربية خاصة، أخصائي تربية خاصة، معلم غرفة مصادر، منسق تعليم دامج، معلم ظل، معلم توحد، أخصائي تعديل سلوك، محاضر تربية خاصة.
+   الكلمات الكاملة في config/job_keywords.json، استخدمها كلها.
+
+2) لكل نتيجة سجّل: المسمى، الجهة، الدولة والمدينة، الرابط، المصدر، تاريخ النشر، آخر موعد إن ظهر، طريقة التقديم (موقع / LinkedIn / إيميل / تطبيق)، المتطلبات الأساسية، هل تشترط مؤهلاً غير متوفر (PGCE، QTS، BCBA، جنسية، جنس، إقامة).
+   احذف ما لا علاقة له بالتربية الخاصة أو التعليم الدامج (مثل التمريض، والرياضيات، والمعلم العام).
+   احذف المكرر: نفس الجهة والمسمى والدولة، أو نفس الرابط، مرة واحدة فقط.
+
+3) قارن مع ما قدّمه المستخدم:
+   - LinkedIn: صفحة Job tracker ← Applied (linkedin.com/jobs-tracker/?stage=applied)، كل الصفحات.
+   - Bayt: My applications، بعد أن يسجّل المستخدم الدخول.
+   - السجل: اقرأ output/applications_log.xlsx (العمود 3 الجهة، والعمود 14 الرابط أو الإيميل).
+   قسّم النتائج إلى: (أ) قدّم عليها، (ب) لم يقدّم عليها، (ج) جهة في السجل لكن الإعلان جديد.
+
+4) اكتب النتائج في ملف:
+   output/jobs/chrome_inbox/<YYYY-MM-DD>.json  (قائمة JSON، كل عنصر فيه الحقول أعلاه + "status": "أ" أو "ب" أو "ج").
+   واكتب حالة الجولة في output/jobs/chrome_inbox/status/<YYYY-MM-DD>.json: {"ok": true/false, "searched": [...], "blocked": [...], "at": "..."}.
+   ثم: git add output/jobs/chrome_inbox && git commit -m "Chrome search <التاريخ>" && git push -u origin claude/nice-hypatia-mjjvo6
+
+5) أعطِ المستخدم في الرد:
+   - جدول عربي للوظائف الجديدة (لم يقدّم عليها): المسمى | الجهة | الدولة | آخر موعد | الرابط | طريقة التقديم | ما يلزم. ضع ⚠️ على ما موعده خلال 7 أيام.
+   - سطر واحد لكل موقع: كم نتيجة، أو "محجوب/يحتاج دخولاً".
+   - اسأله: أي وظائف يريد أن نقدّم عليها معاً عبر Chrome؟ ثم قدّمها واحدة واحدة، بعد أن يتأكد من إيميل التقديم (alsaydhamr77@gmail.com هو المعتمد).
+
+---- إلى هنا ----
