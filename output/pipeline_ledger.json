@@ -1154,5 +1154,41 @@
   "type": "مكتب توظيف",
   "send_day": 0,
   "sent_date": "2026-12-06"
+ },
+ {
+  "date": "2026-12-09",
+  "run": "2026-12-06-1105-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": null,
+  "name": "Medical Genius Organization (Education Recruiters)",
+  "email": "info@medicalgenius.org",
+  "phone": "",
+  "subject": "CV – Special Education / Learning Support Teacher | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-12-09"
+ },
+ {
+  "date": "2026-12-09",
+  "run": "2026-12-06-1105-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": null,
+  "name": "Al Maharat Private School (managed by International Community Schools, ICS)",
+  "email": "hr@almaharatschools.com",
+  "phone": "",
+  "subject": "Pastoral Support Officer | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "وظيفة معلنة",
+  "send_day": 0,
+  "sent_date": "2026-12-09"
  }
 ]
