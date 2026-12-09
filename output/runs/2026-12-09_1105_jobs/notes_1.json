@@ -1,0 +1,39 @@
+{
+ "blocked_hosts": [
+  "bayt.com (403)",
+  "indeed (403/unreachable)",
+  "careers.nordangliaeducation.com",
+  "nordanglia.wd3.myworkdayjobs.com",
+  "tawtheef.edu.gov.qa",
+  "gulftalent.com (403)",
+  "naukrigulf.com (503)",
+  "wdeftksa.com",
+  "jo.opensooq.com",
+  "sabbar.com",
+  "qureos.com",
+  "talentmate.com",
+  "jobs.uaeu.ac.ae",
+  "pravasinewsdaily.com",
+  "apply.workable.com",
+  "careers-page.com",
+  "tanqeeb.com"
+ ],
+ "linkedin_rate_limit": "Guest API returns 429 after ~200 fast queries; 2-3s pacing with retries works.",
+ "excluded": [
+  "Qatar Foundation - Head of School (SEN), LinkedIn 4491299282: needs 10 yrs international education incl. 5 as school director - not a fit",
+  "The Arbor School - Eco-STEAM Learning Support Assistant (4499049914): STEAM/eco role, not SEN",
+  "Aldar Teacher - Inclusion (Maternity Cover) Jan 2027 (4458897389): closed",
+  "Teach Away closed: Bloom Inclusion/SEN, Aldar Al Rayana Inclusion Teacher, HOPE School Kuwait, QAK SPED Primary, Renad Autism Teacher",
+  "Many LinkedIn hits are already in known_orgs.txt (GEMS, Aldar, Fortes Sunmarke, Arbor, Experts Plus, Waad, ISG, Ambassador, Nexreq, UDST)",
+  "Cranleigh/Abdulla Bin Otaiba Inclusion Assistant and GEMS Teaching Assistants: UAE nationals only"
+ ],
+ "leads": [
+  "Al-Bayan Bilingual School Kuwait: also an 'Elementary School Learning Support Specialist 2027-2028' reported (known list has Middle School one) - check BBS careers site; source pravasinewsdaily.com blocked",
+  "UAE University Dept of Special & Gifted Education: Instructor post for Fall 2027 (talentmate listing, jobs.uaeu.ac.ae blocked) - worth checking from user's device; Instructor rank may suit MA holder",
+  "Al Ain University: Assistant/Associate Professor in Special Education (naukrigulf, date unclear)",
+  "Center for People with Disabilities Qatar via Qureos - Special Education Teachers (likely Feb 2026, unverified)",
+  "Saudi: Esnad association centres in Sharurah - أخصائي تربية خاصة (wdeftksa, blocked, date unknown)",
+  "Success International School Riyadh - Special Education Teacher (sabbar, blocked, date unknown)"
+ ],
+ "best": "Al Sahraa Group SEN/Inclusion Assistant Abu Dhabi (email cv@asrs.ae, Arab nationals, posted 2026-12-08) and Horizon Private School KG SEN Teacher (careers@hpsbranch.com, posted 2026-12-07; may duplicate known Horizon SEN Teacher)."
+}

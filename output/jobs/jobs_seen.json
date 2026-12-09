@@ -267,7 +267,31 @@
   "t:yas american academy aldar academies aldar education|teacher inclusion yas american academy ay 27 28|uae": "2026-12-08",
   "u:tes.com/jobs/vacancy/eyfs-intervention-support-teacher-january-2027-saudi-arabia-2366134": "2026-12-08",
   "t:king s college riyadh cognita|eyfs intervention support teacher january 2027|saudi": "2026-12-08",
-  "t2:eyfs intervention support teacher january 2027|saudi|king": "2026-12-08"
+  "t2:eyfs intervention support teacher january 2027|saudi|king": "2026-12-08",
+  "u:linkedin.com/jobs/view/4499001814": "2026-12-09",
+  "t:al sahraa recruitment for a in baniyas 1 abu dhabi|special educational needs inclusion assistant arab baniyas|uae": "2026-12-09",
+  "li:4499001814": "2026-12-09",
+  "e:cv@asrs.ae|special educational needs inclusion assistant arab baniyas": "2026-12-09",
+  "t2:special educational needs inclusion assistant arab baniyas|uae|sahraa": "2026-12-09",
+  "t:regent fortes education|inclusion learning support assistant january 2027 start regent|uae": "2026-12-09",
+  "u:linkedin.com/jobs/view/4500084333": "2026-12-09",
+  "li:4500084333": "2026-12-09",
+  "t2:inclusion learning support assistant january 2027 start regent|uae|regent": "2026-12-09",
+  "t2:learning support assistant inclusion gems al barsha national|uae|gems": "2026-12-09",
+  "t:gems al barsha national gems education|learning support assistant inclusion gems al barsha national|uae": "2026-12-09",
+  "u:linkedin.com/jobs/view/4488679835": "2026-12-09",
+  "li:4488679835": "2026-12-09",
+  "t:abu dhabi university|assistant professor of applied behavior analysis|uae": "2026-12-09",
+  "li:4457140382": "2026-12-09",
+  "u:linkedin.com/jobs/view/4457140382": "2026-12-09",
+  "t2:assistant professor of applied behavior analysis|uae|abu": "2026-12-09",
+  "u:seekteachers.com/job-detail.asp": "2026-12-09",
+  "t:unnamed in abu dhabi via seekteachers agency ref stj65146|primary inclusion teacher abu dhabi january 2027 start|uae": "2026-12-09",
+  "e:win@seekteachers.com|primary inclusion teacher abu dhabi january 2027 start": "2026-12-09",
+  "t2:primary inclusion teacher abu dhabi january 2027 start|uae|unnamed": "2026-12-09",
+  "t2:special education needs teacher position 0033|saudi|king": "2026-12-09",
+  "u:jobs.kfs.sch.sa/job-applications/0033": "2026-12-09",
+  "t:king faisal|special education needs teacher position 0033|saudi": "2026-12-09"
  },
  "jobs": [
   {
@@ -1020,6 +1044,54 @@
    "org": "King's College Riyadh (Cognita)",
    "country": "Saudi",
    "url": "https://www.tes.com/jobs/vacancy/eyfs-intervention-support-teacher-january-2027-saudi-arabia-2366134",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Special Educational Needs /Inclusion Assistant (Arab), Baniyas",
+   "org": "Al Sahraa Group (recruitment, for a school in Baniyas 1, Abu Dhabi)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4499001814",
+   "method": "email"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Inclusion Learning Support Assistant - January 2027 start - Regent International School",
+   "org": "Regent International School (Fortes Education)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4500084333",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Learning Support Assistant Inclusion (GEMS Al Barsha National School)",
+   "org": "GEMS Al Barsha National School (GEMS Education)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4488679835",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Assistant Professor of Applied Behavior Analysis",
+   "org": "Abu Dhabi University",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4457140382",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Primary Inclusion Teacher - Abu Dhabi - January 2027 start",
+   "org": "Unnamed international school in Abu Dhabi (via SeekTeachers agency, ref STJ65146)",
+   "country": "UAE",
+   "url": "https://www.seekteachers.com/job-detail.asp?job_id=65146",
+   "method": "email"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Special Education Needs Teacher (position 0033)",
+   "org": "King Faisal School",
+   "country": "Saudi",
+   "url": "https://www.jobs.kfs.sch.sa/job-applications/0033?lang=en",
    "method": "website"
   }
  ]
