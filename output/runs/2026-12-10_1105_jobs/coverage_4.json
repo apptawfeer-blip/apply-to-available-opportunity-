@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-10",
+ "agent": 4,
+ "recency": "posted since ~2026-11-26 (14-day window); X post dates decoded from status IDs",
+ "method": "15 WebSearch calls (standard + extended) with site: filters for x.com, facebook.com, instagram.com, tiktok.com, linkedin.com/posts, plus unfiltered social-style Arabic/English queries and Hijri-year (1448) X queries. WebFetch not used: social domains unreachable from this session (per 2026-12-09 notes).",
+ "keywords_used": [
+  "Special Education Teacher",
+  "SEN Teacher",
+  "Shadow Teacher",
+  "Learning Support",
+  "Special Educator",
+  "Inclusion",
+  "معلم تربية خاصة",
+  "أخصائي تربية خاصة",
+  "معلمة ظل",
+  "صعوبات تعلم",
+  "توحد",
+  "مركز تأهيل",
+  "مطلوب معلم تربية خاصة",
+  "وظائف قطر",
+  "وظائف تربية خاصة"
+ ],
+ "sites": [
+  "x.com",
+  "facebook.com",
+  "instagram.com",
+  "tiktok.com",
+  "linkedin.com/posts"
+ ]
+}

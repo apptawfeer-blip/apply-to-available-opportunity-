@@ -1,0 +1,37 @@
+{
+ "agent": 4,
+ "date": "2026-12-10",
+ "result": "0 jobs within the 14-day window from public social posts (second day in a row).",
+ "blockers": [
+  "Search index returns almost no recent social posts: site:facebook.com, site:instagram.com, site:tiktok.com returned zero social URLs; site:linkedin.com/posts returned only 2022-2024 posts.",
+  "Newest X vacancy posts found decode to 2026-07-22 (iHR_80, Saudi nationals only) and ~mid-2026; nothing from late Nov/Dec 2026.",
+  "Social pages cannot be fetched from this cloud session (unchanged from 2026-12-09)."
+ ],
+ "dead_ends_dont_repeat": [
+  "site:facebook.com / site:instagram.com / site:tiktok.com with Arabic or English special-education terms (zero social results)",
+  "site:linkedin.com/posts hiring special education Gulf (only old posts)",
+  "site:x.com SPEDTeachers (account not indexed)",
+  "site:x.com ... 1448 (Hijri year) gives Saudi school posts from 2025-mid 2026 only"
+ ],
+ "near_misses_out_of_window_or_unsuitable": [
+  {
+   "org": "Private family, Lusail (Doha)",
+   "title": "Shadow Teacher for 6-year-old",
+   "url": "https://qatarjobfinder.com/job/private-family-lusail-doha-full-time-part-time-temporary-shadow-teacher-in-doha/",
+   "note": "job aggregator (not social), posting date unknown, marked expiring 2027; job-site agents may verify"
+  },
+  {
+   "org": "Center for People with Disabilities (Qatar)",
+   "title": "Shadow Teacher / Assistant Teacher",
+   "url": "https://app.qureos.com/jobs/shadow-teacher-assistant-teacher-1780710518371",
+   "note": "Qureos id suggests ~June 2026; out of window, not social"
+  },
+  {
+   "org": "مدارس أهلية - حي المونسية الرياض",
+   "title": "معلمة تربية خاصة",
+   "url": "https://x.com/jobs_km/status/1989818805128954195",
+   "note": "X post Nov 2025; old, women"
+  }
+ ],
+ "suggestion": "Social vacancy discovery should rely on the Chrome search session on the user's machine (logged-in Facebook/Instagram/LinkedIn). Consider reducing agent 4's WebSearch budget or redirecting it to job aggregators that mirror social posts (wazaeef.com, qatarjobfinder.com, el7far.com) until social domains are reachable."
+}
