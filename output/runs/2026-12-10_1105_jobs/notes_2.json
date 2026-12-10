@@ -1,0 +1,12 @@
+{
+ "agent": 2,
+ "date": "2026-12-10",
+ "notes": [
+  "Network: gulftalent (403), indeed (401), akhtaboot (maintenance host), seekteachers, bayt (403), naukrigulf, tanqeeb, edarabia, sabbar, freehire, teacherhorizons, arabacademicjobs, jordanjobs.net, aurawoo, bis.edu.kw, careers.qf.org.qa are blocked/unresolvable here. Chrome search on the user's machine should cover GulfTalent/Akhtaboot/Indeed/Bayt.",
+  "Skipped as known (known_orgs.txt): Waad Academy (SEN Teacher, Shadow Teacher), ISG/BSD + ASD Learning Support (LinkedIn Al Khobar duplicates; BSD deadline 2026-12-08 passed), GEMS, Aldar, Fortes, Arbor, Ambassador, Al Sahraa, Nexreq, UDST Head Accessibility, Al-Bayan Bilingual (Kuwait), Al Shomoukh (Oman), Downe House Muscat.",
+  "Leads not verifiable (host blocked, no date/URL confirmed): Al-Bayan International School Kuwait careers page lists Learning Support Teacher / Resource Room (bis.edu.kw blocked); Special Education Teacher at Qitar Al-Maarifa School, Jerash (jordanjobs.net, ~3 days old per search snippet, no URL found); Inclusion Coordinator Doha on aurawoo (AWJ35351); HOPE Qatar bilingual special education teacher (Qureos, undated); Future Pioneers early-intervention centre Kuwait ABA (Kuwait residents only).",
+  "Arabian Gulf University (Bahrain) special-education faculty posts require a PhD - not suitable (and PhD must not be mentioned to universities).",
+  "Expired/old: IAA Amman Secondary Learning Support (closed 14/10/2026), Universal American School Kuwait interventionist (closed 06/2026), Doha College Secondary LSA (closed 04/2026), Bloom World Academy LS (closed 06/2026), Sultan's School Muscat LS posts (2023-2026), QF Renad/QAK/QAD posts (closed).",
+  "Jordan, Oman, Bahrain: no current fitting vacancy found."
+ ]
+}

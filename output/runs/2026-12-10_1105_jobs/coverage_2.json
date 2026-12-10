@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-10",
+ "agent": 2,
+ "recency": "posted since ~2026-11-25 (LinkedIn f_TPR 15 days) or still open",
+ "method": "WebSearch (25 calls), WebFetch, curl. All keywords (titles_en, titles_ar, skills) grouped into OR-queries of 6 terms and run on LinkedIn guest job search for all 7 countries (first pass ok, later passes mostly HTTP 429). WebSearch per site + per country + Arabic queries. Most job-board hosts are blocked in this cloud session.",
+ "keywords_used": [
+  "Special Education Teacher",
+  "SEN Teacher",
+  "SEND Teacher",
+  "Learning Support Teacher",
+  "Inclusion Teacher",
+  "Resource Room Teacher",
+  "Learning Disabilities Specialist",
+  "Autism Teacher",
+  "ASD Teacher",
+  "Shadow Teacher",
+  "Learning Support Assistant (LSA)",
+  "Inclusion Coordinator",
+  "Inclusion Lead",
+  "SENCO",
+  "Head of Inclusion",
+  "Head of Learning Support",
+  "Student Support Services Coordinator",
+  "Special Education Specialist",
+  "Educational Diagnostician",
+  "Assessment Specialist",
+  "Behavior Specialist",
+  "Behavior Interventionist",
+  "Early Intervention Specialist",
+  "Lecturer in Special Education",
+  "Assistant Lecturer",
+  "Teacher Trainer",
+  "Educational Trainer",
+  "Instructional Coach",
+  "معلم تربية خاصة",
+  "أخصائي تربية خاصة",
+  "معلم غرفة مصادر",
+  "منسق تعليم دامج",
+  "منسق الدمج",
+  "معلم صعوبات تعلم",
+  "معلم توحد",
+  "أخصائي توحد",
+  "معلم ظل",
+  "مدرب تربوي",
+  "محاضر تربية خاصة",
+  "عضو هيئة تدريس",
+  "أخصائي تعديل سلوك",
+  "أخصائي تقييم وتشخيص",
+  "مركز تأهيل",
+  "IEP",
+  "Individualized Education Plan",
+  "Inclusive Education",
+  "SEN",
+  "SEND",
+  "Learning Disabilities",
+  "Autism Spectrum Disorder",
+  "ADHD",
+  "Intellectual Disability",
+  "Behavior Modification",
+  "Differentiated Instruction",
+  "Assessment and Diagnosis",
+  "Progress Monitoring",
+  "Resource Room",
+  "Multidisciplinary Team",
+  "Parent Communication",
+  "Teacher Training",
+  "Shadow Teaching",
+  "Early Intervention",
+  "\"Special Education\" OR SEN OR SEND teacher",
+  "\"Inclusion Coordinator\" OR SENCO",
+  "\"Learning Support\" AND (Dubai OR Qatar OR Riyadh)",
+  "Lecturer \"Special Education\"",
+  "وظائف قطر",
+  "وظائف الإمارات معلمين",
+  "وظائف السعودية تربية خاصة",
+  "وظائف الكويت معلمين",
+  "وظائف عمان معلمين",
+  "وظائف البحرين",
+  "وظائف الأردن تربية خاصة",
+  "مطلوب معلم تربية خاصة",
+  "مطلوب معلمة ظل"
+ ],
+ "sites": {
+  "GulfTalent": {
+   "status": "blocked - HTTP 403 for WebFetch and curl; only search snippets (old listings: Pearling Season SEN, HOPE School Kuwait, Dasman) seen, no dates confirmable",
+   "count": 0
+  },
+  "Akhtaboot": {
+   "status": "site redirects to maintenance.akhtaboot.com (host not allowed); search snippets only showed older Tanqeeb-mirrored ads",
+   "count": 0
+  },
+  "Seek Teachers": {
+   "status": "host not reachable (DNS blocked); search gave no new Gulf SEN postings",
+   "count": 0
+  },
+  "Taaleem": {
+   "status": "ok - homepage listing read via curl; search results page is JS-rendered",
+   "count": 1
+  },
+  "Qatar Foundation": {
+   "status": "qf.org.qa/careers has no listings; portal careers.qf.org.qa blocked; TES/TeachAway QF SEN posts all closed (2026 start)",
+   "count": 0
+  },
+  "الملحقية الثقافية السعودية – عمّان": {
+   "status": "no URL in sites file; no current announcement found",
+   "count": 0
+  },
+  "Indeed Gulf (qa/ae/sa/kw/om/bh/jo)": {
+   "status": "blocked - HTTP 401; covered instead by LinkedIn guest search",
+   "count": 0
+  },
+  "LinkedIn (extra)": {
+   "status": "partial - first full keyword pass returned 126 cards; second pass mostly HTTP 429",
+   "count": 3
+  },
+  "TES / TeachAway (extra)": {
+   "status": "WebFetch ok; vacancies checked were expired or already known",
+   "count": 0
+  }
+ }
+}
