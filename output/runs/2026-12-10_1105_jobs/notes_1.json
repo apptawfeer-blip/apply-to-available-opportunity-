@@ -1,0 +1,39 @@
+{
+ "blocked_hosts": [
+  "bayt.com (403)",
+  "indeed (403)",
+  "careers.nordangliaeducation.com",
+  "fa-etxx-saasfaprod1.fa.ocs.oraclecloud.com (Aldar)",
+  "tawtheef.edu.gov.qa (406)",
+  "gulftalent.com (403)",
+  "naukrigulf.com (503)",
+  "talentmate.com",
+  "jobxdubai.com",
+  "spill.org",
+  "jobs.unicef.org",
+  "antal.com",
+  "job-boards.eu.greenhouse.io",
+  "jobs.uaeu.ac.ae"
+ ],
+ "linkedin_rate_limit": "Guest API returned 429 on most calls (IP shared with other agents); 30 s back-off; ~85 grouped queries in ~70 min.",
+ "excluded": [
+  "Special Minds Kuwait - Learning Support Assistant (Shadow Teacher), LinkedIn 4483019423: closed ('No longer accepting applications'), posted ~1 month ago",
+  "Amman Academy - Learning Support Instructor (Bayt 74872760): dated 2026-11-10; agent 2 on 01/12 found Bayt returns 410 Gone (closed)",
+  "Muscat International School (Amity) - Teacher of Inclusion (GulfTalent 623086): already noted 06/12 as older posting, status unverifiable (403)",
+  "Etqan Global Academy Doha (Nord Anglia) - Student Support Specialist: posted 28 Jul 2026; Teach Away 'Support Specialist - Immediate Joining' closed, needs TESL/TEFL + certified teacher, visa citizenships CA/ZA/UK/US",
+  "Teach Away closed: Bloom Inclusion/SEN Teacher (deadline 11/06/2026, QTS), Liwa Al Mushrif SEN/Inclusion Teacher",
+  "TES: RGS Guildford Qatar SENCO (closed 22/08/2026), Doha Academy SEN Teacher (closed 30/03/2026)",
+  "UNICEF Jordan Makani Learning Support consultant (594804/594340): deadline 06/08/2026, closed",
+  "MENA Consultant client Amman - Learning Resources Department Supervisor: needs 15+ years",
+  "Australian University Kuwait Adjunct Faculty (4498155468): supply chain field, not education",
+  "Many LinkedIn hits already in known_orgs.txt (Aldar, GEMS, Fortes, Arbor, Waad, ISG, Ambassador, Nexreq, Knowledge Group, Al Sahraa, Abu Dhabi University ABA)",
+  "SSC for Empowered Minds 'Early Intervention Training & Internship' (4500262712): paid training/internship programme, not a job"
+ ],
+ "leads": [
+  "UAEU Instructor - Special & Gifted Education: confirm on jobs.uaeu.ac.ae from user's device (posting id 5440 per jobxdubai URL); include as found item",
+  "HOPE Qatar - Behavior Intervention Specialist (Qureos; Master's in Behavior Analysis/Psychology + 2 yrs) and Bilingual Special Education Teacher: dates unknown, qureos blocked - check HOPE Qatar careers",
+  "Saudi Disabled Children's Association special education specialists (July 2026, Jouf/Jeddah/Jazan/Asir): licence required, likely closed",
+  "Al Ain University Assistant/Associate Professor Special Education: PhD required - not suitable (and PhD not mentioned to universities)",
+  "Chrome session on user's device could check Bayt/Indeed/GulfTalent directly (all blocked here)"
+ ]
+}

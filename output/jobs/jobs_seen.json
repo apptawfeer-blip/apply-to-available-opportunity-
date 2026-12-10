@@ -291,7 +291,49 @@
   "t2:primary inclusion teacher abu dhabi january 2027 start|uae|unnamed": "2026-12-09",
   "t2:special education needs teacher position 0033|saudi|king": "2026-12-09",
   "u:jobs.kfs.sch.sa/job-applications/0033": "2026-12-09",
-  "t:king faisal|special education needs teacher position 0033|saudi": "2026-12-09"
+  "t:king faisal|special education needs teacher position 0033|saudi": "2026-12-09",
+  "t:american united of kuwait aus|elementary intervention specialist|kuwait": "2026-12-10",
+  "li:4497951209": "2026-12-10",
+  "u:linkedin.com/jobs/view/4497951209": "2026-12-10",
+  "t2:elementary intervention specialist|kuwait|american": "2026-12-10",
+  "t:american united of kuwait aus|secondary intervention specialist|kuwait": "2026-12-10",
+  "u:linkedin.com/jobs/view/4497940648": "2026-12-10",
+  "li:4497940648": "2026-12-10",
+  "t2:secondary intervention specialist|kuwait|american": "2026-12-10",
+  "t2:instructor special gifted education|uae|united": "2026-12-10",
+  "u:jobxdubai.com/jobs/uaeu-5440-instructor-special-gifted-education": "2026-12-10",
+  "t:united arab emirates university uaeu college of education department of special and gifted education|instructor special gifted education|uae": "2026-12-10",
+  "t2:learning assistant sen maternity cover required in january 2027|uae|dubai": "2026-12-10",
+  "t:dubai nad al sheba taaleem|learning assistant sen maternity cover required in january 2027|uae": "2026-12-10",
+  "u:careers.taaleem.ae/en/uae/jobs/learning-assistant-sen-maternity-cover-required-in-january-2027-1100022074": "2026-12-10",
+  "t:tuwaiq academy اكاديميه طويق|اخصائي القياس والتقييم assessment and evaluation specialist|saudi": "2026-12-10",
+  "t2:اخصائي القياس والتقييم assessment and evaluation specialist|saudi|tuwaiq": "2026-12-10",
+  "li:4495004677": "2026-12-10",
+  "u:linkedin.com/jobs/view/4495004677": "2026-12-10",
+  "t2:inclusion teacher maternity cover term 3|uae|repton": "2026-12-10",
+  "u:tes.com/jobs/vacancy/inclusion-teacher-maternity-cover-term-3-united-arab-emirates-2367128": "2026-12-10",
+  "t:repton al barsha cognita|inclusion teacher maternity cover term 3|uae": "2026-12-10",
+  "u:tes.com/jobs/vacancy/primary-inclusion-teacher-august-2027-united-arab-emirates-2367160": "2026-12-10",
+  "t:repton al barsha cognita|primary inclusion teacher august 2027|uae": "2026-12-10",
+  "t2:primary inclusion teacher august 2027|uae|repton": "2026-12-10",
+  "t2:secondary inclusion teacher august 2027|uae|repton": "2026-12-10",
+  "u:tes.com/jobs/vacancy/secondary-inclusion-teacher-august-2027-united-arab-emirates-2367153": "2026-12-10",
+  "t:repton al barsha cognita|secondary inclusion teacher august 2027|uae": "2026-12-10",
+  "t:dar al marefa private|pyp inclusion teacher|uae": "2026-12-10",
+  "t2:pyp inclusion teacher|uae|dar": "2026-12-10",
+  "u:tes.com/jobs/vacancy/pyp-inclusion-teacher-united-arab-emirates-2367101": "2026-12-10",
+  "t2:inclusion teacher august 2027|uae|repton": "2026-12-10",
+  "t:repton abu dhabi fry campus|inclusion teacher august 2027|uae": "2026-12-10",
+  "u:tes.com/jobs/vacancy/inclusion-teacher-august-2027-abu-dhabi-2367178": "2026-12-10",
+  "t:horizon cognita|head of inclusion primary term 3|uae": "2026-12-10",
+  "u:tes.com/jobs/vacancy/head-of-inclusion-primary-term-3-dubai-2366929": "2026-12-10",
+  "t2:head of inclusion primary term 3|uae|horizon": "2026-12-10",
+  "t:gems world academy abu dhabi|director of inclusion and student services aug 2027|uae": "2026-12-10",
+  "u:tes.com/jobs/vacancy/director-of-inclusion-and-student-services-aug-2027-united-arab-emirates-2367167": "2026-12-10",
+  "t2:director of inclusion and student services aug 2027|uae|gems": "2026-12-10",
+  "t:etqan global academy nord anglia education|student support specialist|qatar": "2026-12-10",
+  "u:bayt.com/en/qatar/jobs/student-support-specialist-75188124": "2026-12-10",
+  "t2:student support specialist|qatar|etqan": "2026-12-10"
  },
  "jobs": [
   {
@@ -1092,6 +1134,110 @@
    "org": "King Faisal School",
    "country": "Saudi",
    "url": "https://www.jobs.kfs.sch.sa/job-applications/0033?lang=en",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Elementary School Intervention Specialist",
+   "org": "American United School of Kuwait (AUS)",
+   "country": "Kuwait",
+   "url": "https://www.linkedin.com/jobs/view/4497951209",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Secondary School Intervention Specialist",
+   "org": "American United School of Kuwait (AUS)",
+   "country": "Kuwait",
+   "url": "https://www.linkedin.com/jobs/view/4497940648",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Instructor - Special & Gifted Education",
+   "org": "United Arab Emirates University (UAEU), College of Education, Department of Special and Gifted Education",
+   "country": "UAE",
+   "url": "https://jobxdubai.com/jobs/uaeu-5440-instructor-special-gifted-education",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Learning Assistant - SEN (Maternity Cover Required in January 2027)",
+   "org": "Dubai School Nad Al Sheba (Taaleem)",
+   "country": "UAE",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/learning-assistant-sen-maternity-cover-required-in-january-2027-1100022074/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "أخصائي القياس والتقييم (Assessment and Evaluation Specialist)",
+   "org": "Tuwaiq Academy | أكاديمية طويق",
+   "country": "Saudi",
+   "url": "https://www.linkedin.com/jobs/view/4495004677",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Inclusion Teacher - Maternity Cover - Term 3",
+   "org": "Repton Al Barsha (Cognita)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-maternity-cover-term-3-united-arab-emirates-2367128",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Primary Inclusion Teacher - August 2027",
+   "org": "Repton Al Barsha (Cognita)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/primary-inclusion-teacher-august-2027-united-arab-emirates-2367160",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Secondary Inclusion Teacher - August 2027",
+   "org": "Repton Al Barsha (Cognita)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/secondary-inclusion-teacher-august-2027-united-arab-emirates-2367153",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "PYP Inclusion Teacher",
+   "org": "Dar Al Marefa Private School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/pyp-inclusion-teacher-united-arab-emirates-2367101",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Inclusion Teacher - August 2027",
+   "org": "Repton School Abu Dhabi - Fry Campus",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-august-2027-abu-dhabi-2367178",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Head of Inclusion (Primary) - Term 3",
+   "org": "Horizon International School (Cognita)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-primary-term-3-dubai-2366929",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Director of Inclusion and Student Services - Aug 2027",
+   "org": "GEMS World Academy - Abu Dhabi",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/director-of-inclusion-and-student-services-aug-2027-united-arab-emirates-2367167",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Student Support Specialist",
+   "org": "Etqan Global Academy (Nord Anglia Education)",
+   "country": "Qatar",
+   "url": "https://www.bayt.com/en/qatar/jobs/student-support-specialist-75188124/",
    "method": "website"
   }
  ]
