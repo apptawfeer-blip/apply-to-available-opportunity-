@@ -1,0 +1,39 @@
+{
+ "agent": 3,
+ "date": "2026-12-10",
+ "blocked_hosts": [
+  "jobxdubai.com",
+  "app.qureos.com",
+  "qatar.tanqeeb.com",
+  "teachaway.com (bare; www works)",
+  "www.edarabia.com",
+  "sabbar.com",
+  "applyjobs.spac.gov.jo",
+  "muom.odoo.com",
+  "careers.arabian-edu.com",
+  "gamma.bayt.com",
+  "www.impactpool.org",
+  "careers.nordangliaeducation.com"
+ ],
+ "http_errors": {
+  "naukrigulf.com": "503",
+  "linkedin.com": "429",
+  "gulftalent.com": "403",
+  "bayt.com": "403"
+ },
+ "known_skipped": [
+  "Horizon Private School - American Branch SEN Teacher - Kindergarten (Inclusion), Khalifa City Abu Dhabi, Teach Away 2026-12-07: apply email verbatim careers@hpsbranch.com (subject = position title) - already in known_orgs; writer may use this email if not yet captured",
+  "Al Shomoukh International Private School SEN Teacher Muscat (Teach Away, posted 2026-11-30, QTS essential) - known",
+  "Al Jazeera Academy Learning Support Teacher Aug 2027 - known",
+  "Yas American Academy, Queen Elizabeth's School, JESS, Al Rayaheen, Arcadia - known"
+ ],
+ "leads_unverified_need_open_hosts": [
+  "Special Minds (Kuwait City) - Learning Support Assistant / Shadow Teacher, LinkedIn id 4483019423 via jobxdubai (posted ~early Dec 2026) - host blocked, not verified",
+  "ABA Recruits (Doha) - Behavioral Therapist, LinkedIn id 4481048018 via jobxdubai (~1 week old) - not verified; ABA-specific",
+  "Center for People with Disabilities (Qatar) - Shadow Teacher & Assistant Teacher / Special Education Teacher on Qureos - no date, host blocked",
+  "Arabian Education Development (Al Ittihad Schools, UAE) - Special Education Needs Teacher advert careers.arabian-edu.com/position-description?id=23 - host blocked, date unknown",
+  "Muscat University (Oman) - Special Education Specialist (SES) - Naukrigulf jid 050326 suggests posted Mar 2026; muom.odoo.com blocked",
+  "Mesaieed International School (Qatar) - Head of Inclusion Secondary - Naukrigulf jid 231225 (Dec 2025), likely old"
+ ],
+ "observations": "No current Arabic-language SEN vacancies (Saudi/Jordan/Kuwait/Bahrain) found in search indexes; Arabic results were expired (Shumua Al-Amal Dammam Jan 2026, Sanad 2024, Jordan MoE teacher call March 2026). Recommend Chrome session check LinkedIn/Bayt/Naukrigulf/Tanqeeb/Qureos directly. All found jobs are UAE/Qatar international schools via website portals (no email apply), so none feed the email queue."
+}

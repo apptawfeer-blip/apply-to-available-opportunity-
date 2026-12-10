@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-10",
+ "agent": 3,
+ "recency": "posted since ~2026-11-26 or still open (deadline in future)",
+ "method": "WebSearch (25 calls, grouped OR queries EN+AR) + WebFetch of Tes browse/vacancy pages, Teach Away, MOE UAE careers, SEK Qatar Teamtailor, GEMS careers. Many hosts DNS-blocked in this sandbox; Naukrigulf 503, LinkedIn 429, GulfTalent/Bayt 403.",
+ "keywords_used": [
+  "Special Education Teacher",
+  "SEN Teacher",
+  "SEND Teacher",
+  "Learning Support Teacher",
+  "Inclusion Teacher",
+  "Resource Room Teacher",
+  "Learning Disabilities Specialist",
+  "Autism Teacher",
+  "ASD Teacher",
+  "Shadow Teacher",
+  "Learning Support Assistant (LSA)",
+  "Inclusion Coordinator",
+  "Inclusion Lead",
+  "SENCO",
+  "Head of Inclusion",
+  "Head of Learning Support",
+  "Student Support Services Coordinator",
+  "Special Education Specialist",
+  "Educational Diagnostician",
+  "Assessment Specialist",
+  "Behavior Specialist",
+  "Behavior Interventionist",
+  "Early Intervention Specialist",
+  "Lecturer in Special Education",
+  "Assistant Lecturer",
+  "Teacher Trainer",
+  "Educational Trainer",
+  "Instructional Coach",
+  "معلم تربية خاصة",
+  "أخصائي تربية خاصة",
+  "معلم غرفة مصادر",
+  "منسق تعليم دامج",
+  "منسق الدمج",
+  "معلم صعوبات تعلم",
+  "معلم توحد",
+  "أخصائي توحد",
+  "معلم ظل",
+  "مدرب تربوي",
+  "محاضر تربية خاصة",
+  "عضو هيئة تدريس",
+  "أخصائي تعديل سلوك",
+  "أخصائي تقييم وتشخيص",
+  "مركز تأهيل",
+  "IEP",
+  "Individualized Education Plan",
+  "Inclusive Education",
+  "SEN",
+  "SEND",
+  "Learning Disabilities",
+  "Autism Spectrum Disorder",
+  "ADHD",
+  "Intellectual Disability",
+  "Behavior Modification",
+  "Differentiated Instruction",
+  "Assessment and Diagnosis",
+  "Progress Monitoring",
+  "Resource Room",
+  "Multidisciplinary Team",
+  "Parent Communication",
+  "Teacher Training",
+  "Shadow Teaching",
+  "Early Intervention",
+  "\"Special Education\" OR SEN OR SEND teacher",
+  "\"Inclusion Coordinator\" OR SENCO",
+  "\"Learning Support\" AND (Dubai OR Qatar OR Riyadh)",
+  "Lecturer \"Special Education\"",
+  "وظائف قطر",
+  "وظائف الإمارات معلمين",
+  "وظائف السعودية تربية خاصة",
+  "وظائف الكويت معلمين",
+  "وظائف عمان معلمين",
+  "وظائف البحرين",
+  "وظائف الأردن تربية خاصة",
+  "مطلوب معلم تربية خاصة",
+  "مطلوب معلمة ظل"
+ ],
+ "sites": {
+  "Naukrigulf": {
+   "status": "HTTP 503 on all fetches; only search snippets seen (all listings older: jid dates 2025 / early 2026)",
+   "count": 0
+  },
+  "TES": {
+   "status": "ok - special-needs-learning-support-asia/international browse pages fetched (pagination did not advance); Qatar-specific SEN browse pages show 0 results",
+   "count": 7
+  },
+  "SEK International School Qatar": {
+   "status": "ok - only 1 opening (PYP Homeroom Teacher), no SEN role",
+   "count": 0
+  },
+  "GEMS Education": {
+   "status": "careers.gemseducation.com reachable but listings load via JS; search URL 404. GEMS roles already in known_orgs",
+   "count": 0
+  },
+  "وزارة التربية والتعليم الإماراتية": {
+   "status": "careers.moe.gov.ae reachable; all special-ed/inclusion postings found (Special Education Specialist, Special Education Teacher Abu Dhabi, Senior Inclusion Specialist, Early Intervention Specialist etc.) are closed/expired",
+   "count": 0
+  },
+  "LinkedIn Jobs (public search)": {
+   "status": "HTTP 429; no LinkedIn job pages surfaced via search",
+   "count": 0
+  },
+  "Google Jobs via WebSearch": {
+   "status": "ok - mostly expired/older listings; 1 lead (Etqan Global Academy) unverified",
+   "count": 1
+  },
+  "Teach Away (extra)": {
+   "status": "www.teachaway.com reachable (teachaway.com bare host blocked); Horizon Private School KG SEN (known org) and Al Shomoukh (known) found",
+   "count": 0
+  }
+ }
+}
