@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-09 18:59",
+ "generated": "2026-12-10 12:15",
  "quota": {
   "email": {
    "allowed": 40,
-   "week": 2,
-   "used": 5
+   "week": 3,
+   "used": 0
   },
   "whatsapp": {
-   "allowed": 15,
-   "week": 2,
+   "allowed": 20,
+   "week": 3,
    "used": 0
   }
  },
  "today": {
-  "email_drafted": 5,
-  "email_sent": 5,
+  "email_drafted": 0,
+  "email_sent": 0,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
