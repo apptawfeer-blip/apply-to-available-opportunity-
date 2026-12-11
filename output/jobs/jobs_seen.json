@@ -333,7 +333,46 @@
   "t2:director of inclusion and student services aug 2027|uae|gems": "2026-12-10",
   "t:etqan global academy nord anglia education|student support specialist|qatar": "2026-12-10",
   "u:bayt.com/en/qatar/jobs/student-support-specialist-75188124": "2026-12-10",
-  "t2:student support specialist|qatar|etqan": "2026-12-10"
+  "t2:student support specialist|qatar|etqan": "2026-12-10",
+  "t2:learning support assistant one to one inclusion immediately|uae|arbor": "2026-12-11",
+  "t:arbor dubai|learning support assistant one to one inclusion immediately|uae": "2026-12-11",
+  "li:4501067046": "2026-12-11",
+  "u:linkedin.com/jobs/view/4501067046": "2026-12-11",
+  "t:sunmarke fortes education|learning support practitioner eyfs immediate start sunmarke|uae": "2026-12-11",
+  "t2:learning support practitioner eyfs immediate start sunmarke|uae|sunmarke": "2026-12-11",
+  "u:linkedin.com/jobs/view/4499244453": "2026-12-11",
+  "li:4499244453": "2026-12-11",
+  "u:linkedin.com/jobs/view/4499341601": "2026-12-11",
+  "t:gems winchester private fujairah gems education|learning support assistant|uae": "2026-12-11",
+  "li:4499341601": "2026-12-11",
+  "t2:learning support assistant|uae|gems": "2026-12-11",
+  "t2:sen ks1 and 2 teachers ay27 28 open for ects|kuwait|kuwait": "2026-12-11",
+  "t:kuwait english kes|sen ks1 and 2 teachers ay27 28 open for ects|kuwait": "2026-12-11",
+  "u:tes.com/jobs/vacancy/2275479": "2026-12-11",
+  "t:sheffield private|special education needs teacher maternity cover|uae": "2026-12-11",
+  "t2:special education needs teacher maternity cover|uae|sheffield": "2026-12-11",
+  "u:tes.com/jobs/vacancy/special-education-needs-teacher-maternity-cover-united-arab-emirates-2366831": "2026-12-11",
+  "t:reigate grammar riyadh|deputy sendco inclusion lead|saudi": "2026-12-11",
+  "t2:deputy sendco inclusion lead|saudi|reigate": "2026-12-11",
+  "u:tes.com/jobs/vacancy/deputy-sendco-inclusion-lead-saudi-arabia-2347942": "2026-12-11",
+  "u:tes.com/jobs/vacancy/head-of-inclusion-secondary-school-united-arab-emirates-2367071": "2026-12-11",
+  "t2:head of inclusion secondary|uae|dar": "2026-12-11",
+  "t:dar al marefa private|head of inclusion secondary|uae": "2026-12-11",
+  "u:careers.taaleem.ae/en/uae/jobs/learning-support-assistant-inclusion-january-2027-1100022151": "2026-12-11",
+  "t:dubai british emirates hills taaleem|learning support assistant inclusion january 2027|uae": "2026-12-11",
+  "t2:learning support assistant inclusion january 2027|uae|dubai": "2026-12-11",
+  "u:careers.taaleem.ae/en/uae/jobs/inclusion-learning-assistant-august-2027-1100021548": "2026-12-11",
+  "t:dubai british mira taaleem|inclusion learning assistant august 2027|uae": "2026-12-11",
+  "t2:inclusion learning assistant august 2027|uae|dubai": "2026-12-11",
+  "t2:teacher of inclusion|oman|muscat": "2026-12-11",
+  "t:muscat by amity|teacher of inclusion|oman": "2026-12-11",
+  "u:tes.com/jobs/vacancy/teacher-of-inclusion-oman-2339595": "2026-12-11",
+  "t:qatar qis|learning support practitioner january 2027|qatar": "2026-12-11",
+  "t2:learning support practitioner january 2027|qatar|qatar": "2026-12-11",
+  "u:webmaster.qis.org/learning-support-practitioner": "2026-12-11",
+  "u:tes.com/jobs/vacancy/english-teacher-special-education-high-school-ar-rayyan-2367613": "2026-12-11",
+  "t:awsaj academy qatar foundation|english teacher special education high|qatar": "2026-12-11",
+  "t2:english teacher special education high|qatar|awsaj": "2026-12-11"
  },
  "jobs": [
   {
@@ -1238,6 +1277,102 @@
    "org": "Etqan Global Academy (Nord Anglia Education)",
    "country": "Qatar",
    "url": "https://www.bayt.com/en/qatar/jobs/student-support-specialist-75188124/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Learning Support Assistant (One-to-One) - Inclusion - (immediately)",
+   "org": "The Arbor School Dubai",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4501067046",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Learning Support Practitioner - EYFS - Immediate Start - Sunmarke School",
+   "org": "Sunmarke School (Fortes Education)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4499244453",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Learning Support Assistant",
+   "org": "GEMS Winchester Private School Fujairah (GEMS Education)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4499341601",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "SEN KS1 and 2 Teachers - AY27-28 (Open for ECTs)",
+   "org": "Kuwait English School (KES)",
+   "country": "Kuwait",
+   "url": "https://www.tes.com/jobs/vacancy/2275479",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Special Education Needs Teacher - Maternity Cover",
+   "org": "The Sheffield Private School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/special-education-needs-teacher-maternity-cover-united-arab-emirates-2366831",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Deputy SENDCo / Inclusion Lead",
+   "org": "Reigate Grammar School Riyadh",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/vacancy/deputy-sendco-inclusion-lead-saudi-arabia-2347942",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Head of Inclusion - Secondary School",
+   "org": "Dar Al Marefa Private School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-inclusion-secondary-school-united-arab-emirates-2367071",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Learning Support Assistant (Inclusion) - January 2027",
+   "org": "Dubai British School Emirates Hills (Taaleem)",
+   "country": "UAE",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/learning-support-assistant-inclusion-january-2027-1100022151/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Inclusion Learning Assistant - August 2027",
+   "org": "Dubai British School Mira (Taaleem)",
+   "country": "UAE",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/inclusion-learning-assistant-august-2027-1100021548/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Teacher of Inclusion",
+   "org": "Muscat International School (by Amity)",
+   "country": "Oman",
+   "url": "https://www.tes.com/jobs/vacancy/teacher-of-inclusion-oman-2339595",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Learning Support Practitioner (January 2027)",
+   "org": "Qatar International School (QIS)",
+   "country": "Qatar",
+   "url": "https://webmaster.qis.org/learning-support-practitioner/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "English Teacher + Special Education (High School)",
+   "org": "Awsaj Academy (Qatar Foundation)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/english-teacher-special-education-high-school-ar-rayyan-2367613",
    "method": "website"
   }
  ]
