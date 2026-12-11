@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-11",
+ "agent": 1,
+ "blocked_hosts": [
+  "bayt.com",
+  "indeed",
+  "gulftalent.com",
+  "naukrigulf.com",
+  "sabbar.com (proxy 403)",
+  "pravasinewsdaily.com (DNS)",
+  "arkis.edu.bh (DNS)",
+  "muom.odoo.com (Muscat University jobs, DNS)",
+  "qatar.tanqeeb.com (DNS)",
+  "mncjobsgulf.com (DNS)",
+  "careers-page.com (DNS)",
+  "tes.com via curl (JS challenge; WebFetch works for vacancy pages)"
+ ],
+ "linkedin": "Location 'Jordan' maps to Jordan, Pennsylvania - use geoId=103710677. Guest API 429 frequent; ~128 queries took ~35 min. Gulf results are dominated by already-known Aldar/GEMS/Fortes/Arbor/Taaleem postings.",
+ "excluded": [
+  "TES expired: Doha Academy SEN Teacher (30/03/2026) and Head of Inclusion (09/06/2026), Al Jazeera Academy SEN/LS (04/05/2026), Hamilton Intl Inclusion Teacher (14/04/2026), Doha College Secondary LSA (26/04/2026), GEMS Metropole Al Waha Primary Inclusion Oct 2026 (15/10/2026), GEMS World Academy Director of Inclusion Aug 2026, RGS Guildford Muscat SEN Teacher (30/05/2026)",
+  "Teach Away Al Shomoukh Head of SEN (closed, 2022)",
+  "Our Planet Intl School Oman Head of Learning Support (Naukrigulf jid dated 01/06/2026), Muscat University Special Education Specialist (jid 05/03/2026) - old, hosts blocked",
+  "Known/duplicates on LinkedIn: AUS Kuwait intervention specialists, Waad Academy, ISG Dhahran LST, Aldar Head-Inclusion/Alrayana, Al Sahraa, Fortes Sunmarke/Regent LSA, Knowledge Group ABA trainer, GEMS Director of Inclusion, Modern Montessori LST, PlaySchool ABA, Ambassador, iCademy",
+  "Not fit: ISG/ADNOC/Modern Montessori/Waad school counselors, Arbor Eco LSA and ELL LSA, corporate/technical trainers, speech/OT/physio roles"
+ ],
+ "leads": [
+  "Kuwait English School also lists SEN Humanities/SENCO on Naukrigulf (old, Dec 2025) - check KES careers page for AY27-28 SEN roles",
+  "Al-Bayan Bilingual School Kuwait: Elementary School Learning Support (AY27-28) reported by pravasinewsdaily 08/12 - Middle School one already known; source blocked, check bbs.edu.kw careers",
+  "Abdul Rahman Kanoo Intl School Bahrain 'Teacher Associate & Learning Support' (arkis.edu.bh, joining Aug 2026 - likely old)",
+  "HOPE Qatar Centre (persons with disabilities) recurring special education teacher / shadow teacher ads on Qureos and tanqeeb - hosts blocked; Chrome session could check",
+  "Saudi Hafar Al-Batin / Al-Majmaah special education specialist ads on sabbar.com (SAR 4,000) - host blocked, dates unknown"
+ ]
+}

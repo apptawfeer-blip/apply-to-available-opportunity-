@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-11",
+ "agent": 1,
+ "recency": "LinkedIn pass 1 f_TPR=r604800 (7 days), pass 2 f_TPR=r1209600 (14 days, since ~2026-11-27); WebSearch/TES items kept only if open (closing date in future) or posted after 2026-11-27",
+ "method": "LinkedIn guest search API: pass 1 = 11 OR-grouped keyword queries (all titles_en in 4 groups, all titles_ar in 2, the 3 ready_searches, all skills in 2) x 7 countries = 77 queries; pass 2 = Jordan re-run with geoId 103710677 (location 'Jordan' resolved to Jordan, PA in pass 1) for all 11 groups + page 1-2 (start 0/10) of 4 core groups for Qatar/UAE/Saudi/Kuwait/Oman = 51 queries. 354 unique postings triaged by title regex, compared with known_orgs.txt; job detail via jobs-guest/jobPosting API. Teach Away country pages (Qatar/UAE/Saudi/Kuwait/Oman/Bahrain) scanned. TES vacancy pages read via WebFetch. 14 WebSearch queries (EN/AR per country, HOPE Qatar/Renad/Shafallah, universities, shadow teacher Qatar, Saudi autism centres, Jordan autism centres, Kuwait/Oman/Bahrain schools).",
+ "keywords_used": [
+  "Special Education Teacher",
+  "SEN Teacher",
+  "SEND Teacher",
+  "Learning Support Teacher",
+  "Inclusion Teacher",
+  "Resource Room Teacher",
+  "Learning Disabilities Specialist",
+  "Autism Teacher",
+  "ASD Teacher",
+  "Shadow Teacher",
+  "Learning Support Assistant (LSA)",
+  "Inclusion Coordinator",
+  "Inclusion Lead",
+  "SENCO",
+  "Head of Inclusion",
+  "Head of Learning Support",
+  "Student Support Services Coordinator",
+  "Special Education Specialist",
+  "Educational Diagnostician",
+  "Assessment Specialist",
+  "Behavior Specialist",
+  "Behavior Interventionist",
+  "Early Intervention Specialist",
+  "Lecturer in Special Education",
+  "Assistant Lecturer",
+  "Teacher Trainer",
+  "Educational Trainer",
+  "Instructional Coach",
+  "معلم تربية خاصة",
+  "أخصائي تربية خاصة",
+  "معلم غرفة مصادر",
+  "منسق تعليم دامج",
+  "منسق الدمج",
+  "معلم صعوبات تعلم",
+  "معلم توحد",
+  "أخصائي توحد",
+  "معلم ظل",
+  "مدرب تربوي",
+  "محاضر تربية خاصة",
+  "عضو هيئة تدريس",
+  "أخصائي تعديل سلوك",
+  "أخصائي تقييم وتشخيص",
+  "مركز تأهيل",
+  "IEP",
+  "Individualized Education Plan",
+  "Inclusive Education",
+  "SEN",
+  "SEND",
+  "Learning Disabilities",
+  "Autism Spectrum Disorder",
+  "ADHD",
+  "Intellectual Disability",
+  "Behavior Modification",
+  "Differentiated Instruction",
+  "Assessment and Diagnosis",
+  "Progress Monitoring",
+  "Resource Room",
+  "Multidisciplinary Team",
+  "Parent Communication",
+  "Teacher Training",
+  "Shadow Teaching",
+  "Early Intervention",
+  "\"Special Education\" OR SEN OR SEND teacher",
+  "\"Inclusion Coordinator\" OR SENCO",
+  "\"Learning Support\" AND (Dubai OR Qatar OR Riyadh)",
+  "Lecturer \"Special Education\"",
+  "وظائف الأردن تربية خاصة",
+  "مطلوب معلم تربية خاصة",
+  "مطلوب معلمة ظل"
+ ],
+ "sites": {
+  "LinkedIn": {
+   "status": "ok (frequent 429, backed off)",
+   "queries": 128,
+   "429_retries": 23,
+   "unique_postings": 354,
+   "new_relevant": 3
+  },
+  "Bayt": {
+   "status": "blocked (403 per previous runs; not retried)",
+   "count": 0
+  },
+  "Indeed": {
+   "status": "blocked (403 per previous runs; not retried)",
+   "count": 0
+  },
+  "Teach Away": {
+   "status": "ok - country pages scanned; only SEN listing is Al Shomoukh Oman (known)",
+   "count": 0
+  },
+  "Nord Anglia Education": {
+   "status": "careers host blocked; LinkedIn/TES searched instead - nothing new",
+   "count": 0
+  },
+  "Aldar Education": {
+   "status": "Oracle careers host blocked; LinkedIn shows only known Aldar postings",
+   "count": 0
+  },
+  "Qatar MoEHE tawtheef": {
+   "status": "blocked (406 per previous runs); WebSearch found nothing new",
+   "count": 0
+  },
+  "TES (via WebFetch)": {
+   "status": "vacancy pages readable via WebFetch, browse pages render empty; 9 postings checked, 8 expired",
+   "count": 1
+  },
+  "Bayt search": {
+   "status": "blocked",
+   "count": 0
+  }
+ }
+}
