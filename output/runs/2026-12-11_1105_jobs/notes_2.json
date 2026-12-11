@@ -1,0 +1,13 @@
+{
+ "agent": 2,
+ "date": "2026-12-11",
+ "notes": [
+  "Blocked/unresolvable today: bayt.com, wdeftksa.com, jobxdubai.com, marhaba.qa, naukrigulf (503) plus yesterday's list (gulftalent, indeed, akhtaboot, seekteachers, tanqeeb, sabbar, careers.qf.org.qa). Tes, Teachaway, careers.taaleem.ae work and are the best sources; Tes 'browse/...-<country>' pages return 0 - use tes.com/jobs/search?keywords=<term>%20<city> instead.",
+  "Excluded (requirement mismatch): Harrow International Abu Dhabi SEN Teacher Aug 2027 (UK PGCE/QTS essential); DESS Oud Metha Inclusion Teacher (PGCE + QTS); American School of Dubai Early Years Student Interventionist (teaching licence in early-childhood SPED, close 30/12); Jumeirah College (GEMS) Head of Inclusion Aug 2027 (PGCE + 3y England NC); Awsaj Academy Qatar English Teacher + Special Education (English teaching licence, 3y HS English; close 1/1/2027, Schrole); GEMS World Academy AD Director of Inclusion (GEMS known).",
+  "Excluded: Downe House Riyadh SENCO Aug 2027 - female only, closes 12/12/2026.",
+  "Known/skipped: Repton Al Barsha x3, Repton AD Fry, Dar Al Marefa PYP Inclusion, Scholars School, Arcadia, Queen Elizabeth's, JESS, ASD HS Learning Support, King's College Riyadh EYFS Intervention, Aldenham Head of SENCo, Al Shomoukh SEN (Teachaway), Aldar Al Danah SEN.",
+  "Unverified leads (host blocked / undated): Private family Amman live-in autism specialist (bayt 71938131); Kuwait part-time hyperactivity & behaviour modification specialist (bayt 5178221); Muscat International School Teacher of Inclusion (gulftalent 623086, AY 2026-27); Australian College of Kuwait Learning Disabilities Senior Coordinator (gulftalent 140674, undated, likely old); Qatar Kawader government schools (Raya 9/9/2026, Qatari priority likely). Chrome search could verify Bayt/GulfTalent ones.",
+  "Naukrigulf jid encodes date ddmmyy: United School International SEN Teacher jid 081225... = 8 Dec 2025 (old).",
+  "Jordan, Oman, Bahrain, Kuwait, Qatar: no current fitting, verifiable vacancy found on Tes/Teachaway today."
+ ]
+}
