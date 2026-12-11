@@ -1,0 +1,58 @@
+{
+ "agent": 4,
+ "date": "2026-12-11",
+ "result": "0 jobs confirmed within the 14-day window (third day in a row for agent 4).",
+ "blockers": [
+  "Arabic aggregators (sabbar.com, tanqeeb, wdeftksa.com, ewdifh.com, jobxdubai.com) cannot be fetched from this cloud session (DNS not allowed), so posting dates cannot be verified beyond search snippets.",
+  "site:x.com query returned no x.com results; social posts still not indexed.",
+  "akhtaboot, el7far, qatarjobfinder, jobs.jo: search returned no listing pages from these sites."
+ ],
+ "checked_out_of_window_or_unsuitable": [
+  {
+   "org": "جمعية الأطفال ذوي الإعاقة (Saudi, 4 cities)",
+   "url": "https://wdeftksa.com/sa/jobs/100226",
+   "note": "published 12/07/2026, deadline 11/08/2026 - closed; women only, Saudi professional licence"
+  },
+  {
+   "org": "جمعية الأطفال ذوي الإعاقة (both genders, several cities)",
+   "url": "https://wdeftksa.com/sa/jobs/100643",
+   "note": "date not visible; highest wdeftksa id seen - worth checking if wdeftksa.com is allowed or by the Chrome session"
+  },
+  {
+   "org": "شركة الفال التعليمية (Jeddah)",
+   "url": "https://wdeftksa.com/sa/jobs/100549",
+   "note": "open 26/08-25/09/2026 - closed"
+  },
+  {
+   "org": "United School International, The Pearl (Doha)",
+   "url": "https://arabic.naukrigulf.com/primary-class-teacher-with-sen-experience-jobs-in-doha-qatar-in-united-school-international-the-pearl-island-1-to-7-years-n-cd-20010268-jid-081225502390",
+   "note": "jid suggests 08/12/2025; requires UK QTS/PGCE"
+  },
+  {
+   "org": "Compass International School Doha",
+   "url": "https://www.gulftalent.com/qatar/jobs/secondary-sen-teacher-632331",
+   "note": "gulftalent id ~Sept 2026 (newer ids ~660000); job-site agents cover gulftalent"
+  },
+  {
+   "org": "Special Minds (Kuwait City)",
+   "url": "https://jobxdubai.com/jobs/li-4483019423-learning-support-assistant-shadow-teacher",
+   "note": "LinkedIn mirror said 'posted 6 days ago' but foundit copy says applications closed; date unverifiable"
+  },
+  {
+   "org": "Muscat University",
+   "url": "https://arabic.naukrigulf.com/special-education-specialist-jobs-in-muscat-oman-in-muscat-university-3-to-5-years-n-cd-10005092-jid-050326501003",
+   "note": "jid suggests 05/03/2026 - old"
+  },
+  {
+   "org": "Sek International Schools (Tabuk)",
+   "url": "https://sabbar.com/ar/jobs/c-تبوك-r-معلم-تربية-خاصة/id-7eb89594-3864-4f1c-b6b6-72f0959a43b3",
+   "note": "snippet 'posted 21 days before' (~20/11/2026, just outside window); page not fetchable; employer name and apply method unverified"
+  }
+ ],
+ "dead_ends_dont_repeat": [
+  "site:x.com with Arabic special-education terms (filter ignored)",
+  "akhtaboot/el7far/qatarjobfinder by name in query (no listing pages returned)",
+  "'December 2026' in query (no dated matches)"
+ ],
+ "suggestion": "Agent 4 yields nothing from the cloud session. Either allow sabbar.com, wdeftksa.com, tanqeeb.com, ewdifh.com in the environment network so dates can be verified, or move social/aggregator search fully to the Chrome session on the user's machine."
+}
