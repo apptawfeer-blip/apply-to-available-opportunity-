@@ -1,0 +1,44 @@
+{
+ "agent": 3,
+ "date": "2026-12-11",
+ "blocked_hosts": [
+  "naukrigulf.com (503)",
+  "m.naukrigulf.com",
+  "gulftalent.com (403)",
+  "linkedin.com (429)",
+  "jordan.tanqeeb.com",
+  "pravasinewsdaily.com",
+  "www.5wzayefi.com",
+  "www.wdeftksa.com",
+  "umbandando.com.br",
+  "www.teachingabroaddirect.co.uk",
+  "webmaster.qis.org",
+  "www.qis.org",
+  "gulfjobs.el7far.com",
+  "www.ejobsboard.com",
+  "aisj.edu.sa",
+  "www.knes.edu.kw",
+  "jobs.asq-international.com",
+  "careers.moe.gov.ae search (JS-only)",
+  "careers.gemseducation.com search (JS-only)",
+  "tes.com 'countries=' param does not filter - use 'keyword + country' in keywords instead"
+ ],
+ "excluded_not_fit": [
+  "GEMS Royal Dubai School - Secondary Inclusion Teacher Aug 2027 (posted 2026-12-11) - requires UK secondary teaching qualification with QTS",
+  "Dubai English Speaking School Oud Metha - Inclusion Teacher Aug/Sep 2027 (closes 2027-01-08) - PGCE + QTS + UK-curriculum experience required",
+  "Jumeirah College (GEMS) - Head of Inclusion Aug 2027 (closes 2027-03-25) - PGCE/PGDE + 3 yrs England NC + inclusion dept leadership; advert text mixes in visual-arts content",
+  "Awsaj Academy - Director SEN School (closes 2026-12-30) - needs 10 yrs international + 5 yrs as school director",
+  "Downe House Riyadh - SENCO Aug 2027 - Female only, closes 2026-12-12",
+  "Durham School for Girls Doha - Female Primary Teacher Assistant - female only, not SEN"
+ ],
+ "leads_unverified_need_open_hosts": [
+  "Kuwait English School (KES) - Special Education Teacher, Aug 2027, 2-yr renewable, USD 3,383-5,097/month; BA Special Education/Education/Psychology - reported by pravasinewsdaily.com 2026-12-08 (host blocked)",
+  "Kuwait National English School (KNES) - SEN Teacher, BA Special Needs Education; search summary says apply form + CV to HR@knes.edu.kw - NOT seen verbatim (knes.edu.kw blocked), date unknown",
+  "ASQ International (recruiter) - SEN Teacher Kuwait August 2027 Start, job 6118 (host blocked)",
+  "Compass International School Doha - Secondary SEN Teacher, deadline 15/12/2026 per search summary (gulftalent 403) - urgent if real",
+  "Al-Bayan International/Bilingual School Kuwait - Inclusion Lead 2027-28 and Learning Support Teacher; summary mentions recruitment@bis.edu.kw (not verified; BBS Middle School LS Specialist already known)",
+  "Himmat Day Care Centres group (مجموعة مراكز همّات، نجران، السعودية) - autism specialist / special education teacher, reported 2026-12-10 via X; likely Saudi-nationals; wdeftksa.com blocked",
+  "Qatar International School - Learning Support Practitioner Jan 2027 (included in found_3 as unverified; need qis.org to get apply email)"
+ ],
+ "observations": "Again no verifiable current Arabic-language SEN vacancies in Jordan/Saudi/Kuwait/Bahrain: Arabic aggregator hosts are blocked and indexed results were old (Jul-Oct 2026). TES remained the only reliable source; best-fit new items are Sheffield Private School Dubai (no QTS, closes 24/12) and Muscat International School Teacher of Inclusion (BA SpEd + 2 yrs, closes 30/12). No apply_email found verbatim on any posting today. Recommend Chrome session check QIS careers page, KNES, KES, Compass Doha (deadline 15/12) and Naukrigulf/GulfTalent/LinkedIn."
+}
