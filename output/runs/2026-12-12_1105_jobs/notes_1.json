@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-12",
+ "agent": 1,
+ "blocked_hosts": [
+  "bayt.com (403)",
+  "indeed",
+  "edarabia.com (DNS)",
+  "bbs.edu.kw (DNS)",
+  "pravasinewsdaily.com (DNS)",
+  "teachaway country pages beyond first 10-20 results are JS-loaded (curl gets no listings)",
+  "LinkedIn guest API: first call 429, then fine with browser UA and 2.5 s gaps"
+ ],
+ "linkedin": "7-day window very thin: 405 unique postings, almost all Gulf SEN items already in known_orgs (Aldar, Fortes, Arbor, AUS, Waad, Al Sahraa, Knowledge Group, GEMS Director). OR-queries with 'Trainer'/'Specialist'/'Lecturer' pull lots of corporate noise. Jordan/Kuwait/Oman/Bahrain/Qatar had zero new SEN postings on LinkedIn this week.",
+ "excluded": [
+  "TES expired: Doha Academy SEN Teacher (30/03/2026) and Head of Inclusions (09/06/2026), Hamilton Intl Inclusion Teacher (14/04/2026), Al Jazeera Academy SEN/LS (01/09/2026), RGS Guildford Qatar SENCO (30/05 and 22/08/2026)",
+  "Raha International School Gardens 'Learning Assistant' = lab technician (not SEN)",
+  "Arbor Eco LSA (not SEN, as yesterday)",
+  "Jobgether 'Registered Behavior Technician' UAE/Saudi (remote part-time ABA for a partner company, needs RBT credential)",
+  "UAE MoE Ajman Special Education Specialist (expired 28/06/2026)",
+  "Teach Away Al-Bayan Elementary LS (2025 start, closed)",
+  "Corporate trainer/specialist/lecturer noise (App Insights lecturer = marketing)"
+ ],
+ "leads": [
+  "Al-Bayan Bilingual School Kuwait Elementary LS Specialist: requirements and apply link need checking on bbs.edu.kw (blocked here) - good Chrome task",
+  "HOPE Qatar Centre bilingual special education teacher ads on Qureos (dates unclear) - check via Chrome/LinkedIn company page",
+  "Bayt Jordan 'Learning Support Instructor' id 74872760 (date unknown, bayt blocked)",
+  "Durham School for Girls Doha 'Female Head of Inclusion' on Naukrigulf (jid dated 08/12/2025 - probably old)",
+  "Mind Center Qatar shadow teacher and Edison International Academy Qatar SEN (aggregator pages 30-45 days old)"
+ ]
+}
