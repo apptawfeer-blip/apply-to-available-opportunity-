@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-12",
+ "agent": 3,
+ "recency": "posted since ~2026-11-28 or still open (14 days)",
+ "method": "TES keyword searches (WebFetch) by country+keyword and TES browse primary/secondary learning-support International pages; Akhtaboot (Jordan) full-text search via curl for 13 keywords; TeachAway country pages; 21 WebSearch calls with grouped OR queries (EN+AR titles, skills, social hints); spot-checks of UAE MoE careers job pages, TES vacancy pages. LinkedIn guest-API scraping was denied by the permission classifier, so LinkedIn was not searched.",
+ "keywords_used": [
+  "Special Education Teacher",
+  "SEN Teacher",
+  "SEND Teacher",
+  "Learning Support Teacher",
+  "Inclusion Teacher",
+  "Resource Room Teacher",
+  "Learning Disabilities Specialist",
+  "Autism Teacher",
+  "ASD Teacher",
+  "Shadow Teacher",
+  "Learning Support Assistant (LSA)",
+  "Inclusion Coordinator",
+  "Inclusion Lead",
+  "SENCO",
+  "Head of Inclusion",
+  "Head of Learning Support",
+  "Student Support Services Coordinator",
+  "Special Education Specialist",
+  "Educational Diagnostician",
+  "Assessment Specialist",
+  "Behavior Specialist",
+  "Behavior Interventionist",
+  "Early Intervention Specialist",
+  "Lecturer in Special Education",
+  "Assistant Lecturer",
+  "Teacher Trainer",
+  "Educational Trainer",
+  "Instructional Coach",
+  "معلم تربية خاصة",
+  "أخصائي تربية خاصة",
+  "معلم غرفة مصادر",
+  "منسق تعليم دامج",
+  "منسق الدمج",
+  "معلم صعوبات تعلم",
+  "معلم توحد",
+  "أخصائي توحد",
+  "معلم ظل",
+  "مدرب تربوي",
+  "محاضر تربية خاصة",
+  "عضو هيئة تدريس",
+  "أخصائي تعديل سلوك",
+  "أخصائي تقييم وتشخيص",
+  "مركز تأهيل",
+  "IEP",
+  "Individualized Education Plan",
+  "Inclusive Education",
+  "SEN",
+  "SEND",
+  "Learning Disabilities",
+  "Autism Spectrum Disorder",
+  "ADHD",
+  "Intellectual Disability",
+  "Behavior Modification",
+  "Differentiated Instruction",
+  "Assessment and Diagnosis",
+  "Progress Monitoring",
+  "Resource Room",
+  "Multidisciplinary Team",
+  "Parent Communication",
+  "Teacher Training",
+  "Shadow Teaching",
+  "Early Intervention",
+  "\"Special Education\" OR SEN OR SEND teacher",
+  "\"Inclusion Coordinator\" OR SENCO",
+  "\"Learning Support\" AND (Dubai OR Qatar OR Riyadh)",
+  "Lecturer \"Special Education\"",
+  "وظائف قطر",
+  "وظائف الإمارات معلمين",
+  "وظائف السعودية تربية خاصة",
+  "وظائف الكويت معلمين",
+  "وظائف عمان معلمين",
+  "وظائف البحرين",
+  "وظائف الأردن تربية خاصة",
+  "مطلوب معلم تربية خاصة",
+  "مطلوب معلمة ظل"
+ ],
+ "sites": [
+  {
+   "name": "TES",
+   "status": "ok",
+   "notes": "Main source; nearly all Gulf SEN posts already in known_orgs. New: Canadian School Bahrain LS Teacher; Harrow Abu Dhabi SEN Teacher (excluded - QTS)."
+  },
+  {
+   "name": "Naukrigulf",
+   "status": "not fetched (blocked 503/proxy in previous runs; no change expected)"
+  },
+  {
+   "name": "SEK International School Qatar (teamtailor)",
+   "status": "not reached (host not allowed)"
+  },
+  {
+   "name": "GEMS Education careers",
+   "status": "skipped - JS-only search; GEMS posts on TES already known"
+  },
+  {
+   "name": "UAE MoE careers",
+   "status": "individual job pages fetchable; SpEd posts found (1100018869, 1100018875) are closed (28/06/2026)"
+  },
+  {
+   "name": "LinkedIn Jobs",
+   "status": "not searched - automated access denied by permission classifier"
+  },
+  {
+   "name": "Google Jobs via WebSearch",
+   "status": "ok - 21 queries"
+  },
+  {
+   "name": "Akhtaboot (extra, Jordan)",
+   "status": "ok - no SpEd vacancy since 28/11 (only Ahliyyah & Mutran general teachers, NGO posts)"
+  },
+  {
+   "name": "TeachAway (extra)",
+   "status": "ok - subject filter ineffective; BBS Elementary LS Specialist found is closed (Aug 2025)"
+  },
+  {
+   "name": "GulfTalent (extra)",
+   "status": "403 on job pages"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "agent": 3,
+ "date": "2026-12-12",
+ "blocked_hosts": [
+  "naukrigulf.com",
+  "gulftalent.com job pages (403)",
+  "linkedin.com (automation denied)",
+  "sabbar.com",
+  "alqalahnews.net",
+  "jobs.teachingnomad.com",
+  "arabacademicjobs.com",
+  "agu.edu.bh",
+  "byron-recruitment.hirehive.com",
+  "www.edujordan.com",
+  "jo.opensooq.com",
+  "acesaudi.org",
+  "hope.qa",
+  "bis.edu.kw",
+  "www.bbs.edu.kw",
+  "careers.qf.org.qa",
+  "www.edarabia.com",
+  "www.drjobpro.com",
+  "www.wuzzuf.net",
+  "www.schrole.com",
+  "www.search-associates.com",
+  "qa.indeed.com (403)",
+  "bayt.com (403)",
+  "www.5wzayefi.com",
+  "pravasinewsdaily.com",
+  "tes.com via curl (bot-blocked; WebFetch works)"
+ ],
+ "reachable_hosts": [
+  "www.tes.com (WebFetch)",
+  "www.akhtaboot.com (curl; use /en/jobs/search?search[query]=...)",
+  "www.teachaway.com",
+  "careers.moe.gov.ae job detail pages"
+ ],
+ "excluded_not_fit": [
+  "Harrow International School Abu Dhabi - SEN Teacher Aug 2027 (closes 2027-03-30) - UK PGCE/QTS essential + 3 yrs NC England",
+  "Al-Bayan Bilingual School - Elementary Learning Support Specialist (TeachAway) - closed, was Aug 2025 start, certified teacher required",
+  "UAE MoE Special Education Specialist (1100018869) and Senior Specialist (1100018875), Ajman - closed 2026-06-28",
+  "Saudi SpEd centre ads (Jubail rehab centre Aug 2026, east Riyadh Sep 2026, Ajyal Al-Watan Oct 2026, Huraymila X post) - older than recency and/or women-only/Saudi nationals (localisation)",
+  "Kuwait English School SEN Maths / SEN Business teacher AY27-28 - subject-specialist SEN roles; KES already known"
+ ],
+ "leads_unverified_need_open_hosts": [
+  "Doha British School - SEN Teacher (GulfTalent job 633696, gulftalent 403); prefers National Award for SEN Coordination; date unknown",
+  "Compass International School Doha - Secondary SEN Teacher (GulfTalent 630151 / 632331), deadline 15/12/2026 per earlier summary - still unverified, urgent if real",
+  "Arabian Gulf University Bahrain - Lecturer Learning Disabilities / Lecturer Intellectual Disability, MA SpEd, deadline 28/02/2027 per arabacademicjobs summary (in found_3 as unverified)",
+  "Emirates Autism Center Abu Dhabi - female SpEd teacher (Arabic track) via Qureos/aejobs24 - female only, date unknown",
+  "IDRAK Talent Acquisition (Kuwait) - Learning Support Teacher among 15 vacancies, Dec 2026 roundup (pravasinewsdaily blocked)",
+  "Shafallah Center Lusail - SpEd teacher ad ~466 days old, probably closed",
+  "BIS/Al-Bayan Kuwait, KNES, QIS - see previous notes; still need Chrome session"
+ ],
+ "observations": "Very few new Gulf/Jordan SEN posts today beyond known_orgs. Only new verifiable fit: Canadian School Bahrain Learning Support Teacher (closes 30/12, web portal only). Arabic aggregators and centre sites remain blocked in the cloud; Akhtaboot (Jordan) is reachable but had no SpEd posts. LinkedIn automation was denied - leave LinkedIn/Naukrigulf/GulfTalent/Bayt to the Chrome session. Recommend Chrome check GulfTalent 633696 (Doha British School), 630151 (Compass Doha, deadline 15/12) and AGU vacancies page."
+}
