@@ -1,0 +1,12 @@
+{
+ "agent": 2,
+ "date": "2026-12-12",
+ "notes": [
+  "Hosts unreachable today (DNS blocked): muom.odoo.com (Muscat University jobs - had a 'Special Education Specialist' result, undated), www.talentmate.com, www.expat.com (Riyadh shadow teacher/LSA listings, start Sept 2026, unverified), www.topschooljobs.org (Kuwait 'School Inclusion Specialists (SEN) - Immediate', Edvectus, undated). Plus yesterday's blocked list.",
+  "Tes keyword+city search continues to work best. Teachaway search shows only featured jobs - no Gulf SEN roles today.",
+  "Excluded (requirement mismatch): Sharjah English School Inclusion Teacher (Aug 2027, BEd+QTS or BA+PGCE, English NC, close 4/1/2027) and Primary Head of Inclusion (SENCO) (same requirements, middle leadership) - tes 2360459 / 2360450; Awsaj Academy Director SEN School (5 years as school director, close 30/12/2026); Durham School for Girls Doha Female Primary TA (female only, not SEN).",
+  "Known/skipped (already in known_orgs): Repton Al Barsha x3, Repton AD Fry, Dar Al Marefa x2, JESS Assoc Head Inclusion, DBS Emirates Hills LSA, Arbor, QE School, Jumeira Bacc SENCO, GEMS Metropole, Sunmarke LSA, Yas American Academy, Kuwait English School SEN, Muscat International Teacher of Inclusion, Al Jazeera Academy LST, Aldenham, Reigate, King's College Riyadh, Downe House SENCO (closes today 12/12), Awsaj English+SpEd.",
+  "Possible leads not verified: American School of Dubai School Psychologist (tes 2363899, close 7/1/2027) - psychology role, likely licence needed; Kuwait Edvectus inclusion specialists (topschooljobs, undated).",
+  "Jordan, Oman, Bahrain, Kuwait, Qatar, Saudi: no new fitting verifiable vacancy today."
+ ]
+}
