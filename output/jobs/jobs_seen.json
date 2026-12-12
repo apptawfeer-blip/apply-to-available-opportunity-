@@ -372,7 +372,40 @@
   "u:webmaster.qis.org/learning-support-practitioner": "2026-12-11",
   "u:tes.com/jobs/vacancy/english-teacher-special-education-high-school-ar-rayyan-2367613": "2026-12-11",
   "t:awsaj academy qatar foundation|english teacher special education high|qatar": "2026-12-11",
-  "t2:english teacher special education high|qatar|awsaj": "2026-12-11"
+  "t2:english teacher special education high|qatar|awsaj": "2026-12-11",
+  "li:4500147089": "2026-12-12",
+  "u:linkedin.com/jobs/view/4500147089": "2026-12-12",
+  "t:gems royal dubai gems education|secondary inclusion teacher august 2027|uae": "2026-12-12",
+  "t2:secondary inclusion teacher august 2027|uae|gems": "2026-12-12",
+  "t:jumeirah college gems education|head of inclusion august 2027|uae": "2026-12-12",
+  "li:4500131814": "2026-12-12",
+  "u:linkedin.com/jobs/view/4500131814": "2026-12-12",
+  "t2:head of inclusion august 2027|uae|jumeirah": "2026-12-12",
+  "u:linkedin.com/jobs/view/4484040239": "2026-12-12",
+  "li:4484040239": "2026-12-12",
+  "t2:manager student accessibility services|uae|zayed": "2026-12-12",
+  "t:zayed university|manager student accessibility services|uae": "2026-12-12",
+  "t:awsaj academy qatar foundation|director sen|qatar": "2026-12-12",
+  "t2:director sen|qatar|awsaj": "2026-12-12",
+  "u:tes.com/jobs/vacancy/director-sen-school-doha-qatar-2365325": "2026-12-12",
+  "t2:sen mathematics teacher for ay 27 28 open for ects|kuwait|kuwait": "2026-12-12",
+  "u:tes.com/jobs/vacancy/sen-mathematics-teacher-for-ay-27-28-open-for-ects-kuwait-2323016": "2026-12-12",
+  "t:kuwait english kes|sen mathematics teacher for ay 27 28 open for ects|kuwait": "2026-12-12",
+  "t2:inclusion mentor|uae|citizens": "2026-12-12",
+  "t:citizens|inclusion mentor|uae": "2026-12-12",
+  "u:tes.com/jobs/vacancy/inclusion-mentor-citizens-school-dubai-uae-dubai-2357052": "2026-12-12",
+  "t2:inclusion teacher ksnas ay26 27 immediate start|uae|kings": "2026-12-12",
+  "t:kings nad al sheba kings education|inclusion teacher ksnas ay26 27 immediate start|uae": "2026-12-12",
+  "u:tes.com/jobs/vacancy/inclusion-teacher-ksnas-ay26-27-immediate-start-dubai-uae-2367580": "2026-12-12",
+  "u:tes.com/jobs/vacancy/learning-support-teacher-bahrain-2346718": "2026-12-12",
+  "t:canadian bahrain|learning support teacher|bahrain": "2026-12-12",
+  "t2:learning support teacher|bahrain|canadian": "2026-12-12",
+  "t:arabian gulf university agu college of graduate studies special education|lecturer learning disabilities and possibly lecturer intellectual disability|bahrain": "2026-12-12",
+  "u:arabacademicjobs.com/job/learning-disabilities-lecturer-arabian-gulf-university-bahrain": "2026-12-12",
+  "t2:lecturer learning disabilities and possibly lecturer intellectual disability|bahrain|arabian": "2026-12-12",
+  "t2:special education teacher|jordan|bayan": "2026-12-12",
+  "u:jordanjobs.net/en/jo/jobs-in-amman": "2026-12-12",
+  "t:al bayan private and kindergarten|special education teacher|jordan": "2026-12-12"
  },
  "jobs": [
   {
@@ -1373,6 +1406,86 @@
    "org": "Awsaj Academy (Qatar Foundation)",
    "country": "Qatar",
    "url": "https://www.tes.com/jobs/vacancy/english-teacher-special-education-high-school-ar-rayyan-2367613",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Secondary Inclusion Teacher - August 2027",
+   "org": "GEMS Royal Dubai School (GEMS Education)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4500147089",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Head of Inclusion - August 2027",
+   "org": "Jumeirah College (GEMS Education)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4500131814",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Manager, Student Accessibility Services",
+   "org": "Zayed University",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4484040239",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Director SEN School",
+   "org": "Awsaj Academy (Qatar Foundation)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/director-sen-school-doha-qatar-2365325",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "SEN Mathematics Teacher for AY 27-28 (Open for ECTs)",
+   "org": "Kuwait English School (KES)",
+   "country": "Kuwait",
+   "url": "https://www.tes.com/jobs/vacancy/sen-mathematics-teacher-for-ay-27-28-open-for-ects-kuwait-2323016",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Inclusion Mentor",
+   "org": "Citizens School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-mentor-citizens-school-dubai-uae-dubai-2357052",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Inclusion Teacher - KSNAS AY26/27 - Immediate Start",
+   "org": "Kings' School Nad Al Sheba (Kings' Education)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-ksnas-ay26-27-immediate-start-dubai-uae-2367580",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Learning Support Teacher",
+   "org": "Canadian School Bahrain",
+   "country": "Bahrain",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-bahrain-2346718",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Lecturer - Learning Disabilities (and possibly Lecturer - Intellectual Disability)",
+   "org": "Arabian Gulf University (AGU), College of Graduate Studies, Special Education",
+   "country": "Bahrain",
+   "url": "https://arabacademicjobs.com/job/learning-disabilities-lecturer-arabian-gulf-university-bahrain/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Special Education Teacher",
+   "org": "Al-Bayan Private School and Kindergarten",
+   "country": "Jordan",
+   "url": "https://jordanjobs.net/en/jo/jobs-in-amman",
    "method": "website"
   }
  ]
