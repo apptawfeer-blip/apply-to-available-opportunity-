@@ -1,0 +1,8 @@
+{
+ "date": "2026-12-12",
+ "agent": 4,
+ "recency": "posted since ~2026-11-28 (14-day window)",
+ "method": "WebSearch only (12 calls). Angles tried: site:linkedin.com/posts (EN + AR hiring phrases), t.me/s Telegram public channels, autism/ABA centre careers in Qatar/Kuwait/Oman, Jordan centre 'يعلن عن حاجته' announcements, Arabic 'مطلوب تربية خاصة' in Kuwait/Doha/Muscat/Manama, Amman school vacancies, follow-ups on Al-Mawhiba/Al-Riyada (Oman), Al-Bayan (Amman), KNES and ACA (Kuwait). curl/WebFetch checks: teachaway.com and tes.com reachable (covered by agents 1 and 3); t.me, naukrigulf, careerjet, jooble, gulftalent(403), wazaeef, ol.om, aldakhlya, emprego, souq-alwazaif, freehire.me, qatarliving, jordanrec, jordanjobs.net, el7far, bbs.edu.kw, pravasinewsdaily all blocked.",
+ "keywords_used": ["special education", "Special Education Teacher", "SEN Teacher", "learning support", "inclusion", "special educator", "behavior therapist", "ABA", "autism", "أخصائي تربية خاصة", "معلم تربية خاصة", "معلمة ظل", "تربية خاصة", "مطلوب", "يعلن عن حاجته"],
+ "sites": ["linkedin.com/posts", "t.me/s", "facebook/x (indirect, via search)", "jordanjobs.net", "tes.com", "teachaway.com", "gulftalent.com", "naukrigulf.com", "sabbar.com", "el7far.com", "ol.om", "aldakhlya.com", "qatarliving.com", "freehire.me", "pravasinewsdaily.com", "careers.aca.edu.kw"]
+}

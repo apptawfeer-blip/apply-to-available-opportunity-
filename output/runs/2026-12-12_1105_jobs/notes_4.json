@@ -1,0 +1,28 @@
+{
+ "agent": 4,
+ "date": "2026-12-12",
+ "result": "0 verified jobs; 1 unverified lead (Al-Bayan Private School, Amman, Special Education Teacher, deadline 15/01/2027) written to found_4.json with verified:false. Fourth day without a confirmed social/aggregator find.",
+ "blockers": [
+  "WebSearch ignores site:linkedin.com/posts and t.me/s filters: no LinkedIn posts or Telegram channel pages were returned (only profiles and job boards).",
+  "Proxy blocks t.me, jordanjobs.net, naukrigulf, careerjet, jooble, wazaeef, ol.om, aldakhlya, emprego, souq-alwazaif, freehire.me, qatarliving, jordanrec, el7far, pravasinewsdaily, bbs.edu.kw; gulftalent returns 403. Only tes.com and teachaway.com are reachable, and those belong to agents 1 and 3."
+ ],
+ "leads_for_chrome_session": [
+  {"org": "Al-Bayan Private School and Kindergarten (Amman)", "title": "Special Education Teacher", "where": "jordanjobs.net (Amman listings)", "note": "deadline 15/01/2027, '2 days ago' in snippet; open and get apply method"},
+  {"org": "American Creativity Academy (ACA), Kuwait", "title": "Special Education Teacher (Aug 2027)", "where": "https://pravasinewsdaily.com/2026/12/08/kuwait-school-jobs-2027/ (article dated 08/12/2026 says KES and ACA announced 3 teaching jobs for Aug 2027 incl. Special Education Teacher, US$3,383-5,097/month, 2-year contract, BA in Special Education/Education/Psychology)", "note": "unclear which school holds the SpEd post; KES SEN already in known_orgs; check https://www.careers.aca.edu.kw"},
+  {"org": "Applied Behavior Center of Kuwait", "title": "Arabic-speaking ABA Therapist", "where": "https://freehire.me/jobs/arabic-speaking-aba-therapist-empower-children-s-growth-applied-behavior-center-of-kuwait-p2lc76tt", "note": "posted 17/05/2026 (out of window), validity to late Dec 2026; MA + 2 yrs; may still be open"},
+  {"org": "Al-Mawhiba Private School / Al-Riyada Private School / Kino Schools (Oman)", "title": "special education teacher/specialist", "where": "https://ol.om/8216943/ , https://ol.om/8215252/", "note": "dates unknown; ol.om blocked"}
+ ],
+ "checked_out_of_window_or_unsuitable": [
+  {"org": "Kuwait National English School (KNES)", "url": "https://kuwait.el7far.com/2026/09/el7far-jobs-in-kuwait-19302.html", "note": "Sept 2026 article, SpEd teacher AY2027-28, HR@knes.edu.kw per snippet; out of window, not verified on school site"},
+  {"org": "Pearling Season International School (Doha)", "url": "https://www.tes.com/jobs/vacancy/behaviour-therapist-qatar-2313920", "note": "SEN teacher/behaviour therapist, ~4 months old, apply-by 29/06/2026"},
+  {"org": "Royal Grammar School Guildford Muscat", "url": "https://www.tes.com/jobs/vacancy/sen-teacher-oman-2278205", "note": "apply-by 30/05/2026"},
+  {"org": "Arab School for Special Education (Amman)", "url": "https://emprego.com/ar/jobs/job-3ff36d72-434b-4000-9dba-31aafba94a31", "note": "Islamic ed/social studies posts, valid to 05/12/2026 - wrong subject, expired"}
+ ],
+ "dead_ends_dont_repeat": [
+  "site:linkedin.com/posts with EN or AR hiring phrases (filter ignored, returns profiles/job boards)",
+  "t.me/s + Arabic keywords (no Telegram pages indexed; t.me blocked)",
+  "Arabic 'مطلوب تربية خاصة' + city names + 'ديسمبر 2026' (old blog posts)",
+  "Testing curl on aggregators: all Arabic aggregators and jooble/careerjet/naukrigulf blocked"
+ ],
+ "suggestion": "Cloud agent 4 is not productive. Move social/aggregator search to the Chrome session, starting with the leads above, or allow jordanjobs.net, t.me, pravasinewsdaily.com, ol.om in the environment network."
+}
