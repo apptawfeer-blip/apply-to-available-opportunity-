@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-13",
+ "agent": 4,
+ "recency": "since 2026-11-29 (14 days)",
+ "method": "WebSearch (7 calls) + direct fetch of akhtaboot.com Jordan/UAE/Saudi listing pages (pages 1-3 Jordan, page 1 UAE/Saudi, all jobs from 29/11 to 13/12 read)",
+ "keywords_used": [
+  "special education",
+  "learning support",
+  "autism",
+  "ABA / behavior therapist",
+  "shadow teacher",
+  "inclusion",
+  "وظائف مركز تأهيل توحد أخصائي تربية خاصة",
+  "Center for People with Disabilities Qatar",
+  "Ahliyyah & Mutran careers",
+  "Play School Amman"
+ ],
+ "sites": [
+  "akhtaboot.com (reachable: /en/<country>/jobs?page=N; search and RSS do not work)",
+  "tanqeeb.com, bayt.com, qureos.com, mncjobsgulf.com, workable.com, truescho.com (blocked)"
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "agent": 4,
+ "date": "2026-12-13",
+ "result": "0 verified jobs; 1 unverified lead (Center for People with Disabilities, Doha, Special Education Teacher) in found_4.json with verified:false.",
+ "akhtaboot_method_that_works": "curl -A Mozilla/5.0 https://www.akhtaboot.com/en/jordan/jobs?page=N (also /en/uae/jobs, /en/saudi-arabia/jobs). Each card has 'Ref. Number', 'Date Posted', title, org, city and link /en/jordan/jobs/<city>/<id>. Keyword search (/search, ?search[query]=) and .rss do NOT filter (search redirects to home, rss returns 500). Jordan has ~3 pages within 6 weeks; UAE/Saudi only a handful of old jobs.",
+ "akhtaboot_today": "All Jordan jobs 29/11-13/12 read: no special education/learning support/shadow teacher role. Closest: Ahliyyah & Mutran (Amman) posted 02-03/12 many teacher roles incl. Speech & Language Therapist (167872) and Counselor (167871) - not a fit. Play School Amman ABA/Behavior Therapist ads appear on tanqeeb (Akhtaboot reposts) but are not on current Akhtaboot pages and dates unknown (ABA Therapist snippet says 25/11/2025, old).",
+ "leads_for_chrome_session": [
+  {
+   "org": "Center for People with Disabilities (Doha)",
+   "title": "Special Education Teacher / Shadow Teacher / Adapted PE Teacher",
+   "where": "https://app.qureos.com/jobs/special-education-teacher-1770505804549 , https://app.qureos.com/jobs/shadow-teacher-assistant-teacher-1780710518371 , https://www.mncjobsgulf.com/jobs/special-education-teacher-doha-2277069",
+   "note": "dates unknown; qureos id 1780710518371 looks like a ms timestamp = ~June 2026; check if still open"
+  },
+  {
+   "org": "Play School (Amman)",
+   "title": "Behavior Therapist Position",
+   "where": "https://jordan.tanqeeb.com/jobs/view/20788117/sid:",
+   "note": "Akhtaboot repost, date unknown, tanqeeb blocked"
+  },
+  {
+   "org": "ABC Center (workable account abc-center)",
+   "title": "ABA Therapist in classroom settings",
+   "where": "https://apply.workable.com/abc-center/jobs/view/47C229B018",
+   "note": "country/date unknown; workable blocked"
+  }
+ ],
+ "dead_ends_dont_repeat": [
+  "akhtaboot keyword search URL and RSS (use ?page=N listing instead)",
+  "generic 'autism center careers Doha' search (returns old tes/gulftalent posts)",
+  "Arabic 'وظائف مركز تأهيل توحد' search (returns Saudi wdeftksa/ewdifh, blocked)",
+  "curl/WebFetch to tanqeeb, bayt, qureos, mncjobsgulf, workable, truescho (all blocked)"
+ ],
+ "suggestion": "Akhtaboot listing is the only reliably fetchable aggregator; keep it as a 1-minute daily scan (filter titles by SEN keywords and Date Posted). Everything else needs the Chrome session or allowing qureos.com, tanqeeb.com, bayt.com, mncjobsgulf.com, apply.workable.com in the environment network."
+}
