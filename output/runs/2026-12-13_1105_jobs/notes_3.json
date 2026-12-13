@@ -1,0 +1,46 @@
+{
+ "agent": 3,
+ "date": "2026-12-13",
+ "blocked_hosts": [
+  "naukrigulf.com",
+  "gulftalent.com job pages",
+  "linkedin.com (automation denied)",
+  "bayt.com (DNS blocked)",
+  "muom.odoo.com",
+  "irex.applytojob.com",
+  "jobs.unicef.org",
+  "jobxdubai.com",
+  "app.qureos.com",
+  "sabbar.com",
+  "wdeftksa.com (not tried; Saudi aggregator)",
+  "mncjobsgulf.com (not tried)",
+  "tes.com via curl (WebFetch works)"
+ ],
+ "reachable_hosts": [
+  "www.tes.com (WebFetch; browse slugs like /jobs/browse/learning-support-united-arab-emirates and /jobs/browse/special-education-qatar work)",
+  "www.akhtaboot.com (curl; EN only, /en/jobs/search?search[query]=...; Arabic queries return nothing)",
+  "www.teachaway.com",
+  "sekqatar.teamtailor.com",
+  "careers.gemseducation.com (JS-rendered; homepage only)",
+  "careers.moe.gov.ae (JS-rendered)"
+ ],
+ "excluded_not_fit_or_closed": [
+  "Hamilton International School Doha - Inclusion Teacher (SEN) Aug 2026 - closed 14/04/2026",
+  "Royal Grammar School Guildford Qatar - SENCO - expired 22/08/2026 (PGCE/QTS)",
+  "Raha International School Gardens - Learning Assistant - lab technician maternity cover, not SEN",
+  "Awsaj Academy Director SEN School / English+SpEd - already known",
+  "UAE learning-support TES list (Repton, Yas American, Jumeirah College, GEMS, JESS, Al Rayaheen, Arcadia, DBS Mira, Scholars, Harrow AD) - all in known_orgs",
+  "Saudi Jadarat/centre ads (Comprehensive Support Center Jeddah, Etharaa, Tamakkan, Esnad Sharurah) - closed and/or Saudi-national localisation",
+  "SEK Qatar Teamtailor - only PYP Homeroom Teacher open"
+ ],
+ "leads_unverified_need_open_hosts": [
+  "IREX Teacher Trainer Consultant, FCDO/Jordan BRIDGE (Amman, inclusive education teacher training, Jordanians) - in found_3 as UNVERIFIED; check in Chrome",
+  "Center for People with Disabilities (Doha) - 'urgently seeking' Special Education Teachers, min 3 yrs (5 preferred) - mncjobsgulf.com/jobs/special-education-teacher-doha-2277069, date unknown",
+  "Success International School Riyadh - Special Education Teacher (sabbar.com, blocked), date unknown",
+  "Misk Schools Riyadh - Learning Support Teacher (English medium, girls' schools G4-12), snippet said 'new this week' but not found on TES; likely female-only",
+  "Bayt Jordan - Learning Support Coordinator (71844761) and Inclusive Education Specialist Jordan (71845184) - bayt blocked, dates unknown",
+  "Muscat University - Special Education Specialist (SES), naukrigulf jid 050326 (~Mar 2026), probably old",
+  "Still pending from 12/12: Doha British School SEN (GulfTalent 633696), Compass Doha Secondary SEN (GulfTalent 630151, deadline 15/12 - urgent), AGU Bahrain lecturers"
+ ],
+ "observations": "Very few new Gulf/Jordan SEN vacancies beyond known_orgs. Only new verified vacancy today: Qatar Academy Al Khor Learning Support Teacher - Primary (posted 13/12, closes 27/02/2027, Schrole web apply, requires teaching licence). TES browse pages for Saudi/Kuwait/Oman/Bahrain/Jordan learning support returned 0. Arabic centre ads remain on blocked aggregators; Chrome session should check Bayt/LinkedIn/GulfTalent and the IREX portal."
+}
