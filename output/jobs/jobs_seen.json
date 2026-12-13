@@ -405,7 +405,26 @@
   "t2:lecturer learning disabilities and possibly lecturer intellectual disability|bahrain|arabian": "2026-12-12",
   "t2:special education teacher|jordan|bayan": "2026-12-12",
   "u:jordanjobs.net/en/jo/jobs-in-amman": "2026-12-12",
-  "t:al bayan private and kindergarten|special education teacher|jordan": "2026-12-12"
+  "t:al bayan private and kindergarten|special education teacher|jordan": "2026-12-12",
+  "t2:sen teacher august 2027|uae|harrow": "2026-12-13",
+  "u:tes.com/jobs/vacancy/sen-teacher-august-2027-united-arab-emirates-2356723": "2026-12-13",
+  "t:harrow abu dhabi taaleem|sen teacher august 2027|uae": "2026-12-13",
+  "li:4499579076": "2026-12-13",
+  "u:linkedin.com/jobs/view/4499579076": "2026-12-13",
+  "t:private family dubai|aba therapist rbt|uae": "2026-12-13",
+  "t2:aba therapist rbt|uae|family": "2026-12-13",
+  "u:tes.com/jobs/vacancy/learning-support-teacher-primary-school-qatar-2368008": "2026-12-13",
+  "t2:learning support teacher primary|qatar|qatar": "2026-12-13",
+  "t:qatar academy al khor qatar foundation ib pyp|learning support teacher primary|qatar": "2026-12-13",
+  "t:sherborne qatar sherborne qatar schools|hlta for learning support local hire|qatar": "2026-12-13",
+  "t2:hlta for learning support local hire|qatar|sherborne": "2026-12-13",
+  "u:tes.com/jobs/vacancy/hlta-for-learning-support-local-hire-qatar-2361075": "2026-12-13",
+  "u:irex.applytojob.com/apply/e3rhd69zjr/teacher-trainer-consultant-fcdojordan-bridge-activity": "2026-12-13",
+  "t2:teacher trainer consultant fcdo jordan bridge activity inclusive gender sensitive education|jordan|irex": "2026-12-13",
+  "t:irex|teacher trainer consultant fcdo jordan bridge activity inclusive gender sensitive education|jordan": "2026-12-13",
+  "t:center for people with disabilities|special education teacher|qatar": "2026-12-13",
+  "u:mncjobsgulf.com/jobs/special-education-teacher-doha-2277069": "2026-12-13",
+  "t2:special education teacher|qatar|center": "2026-12-13"
  },
  "jobs": [
   {
@@ -1486,6 +1505,54 @@
    "org": "Al-Bayan Private School and Kindergarten",
    "country": "Jordan",
    "url": "https://jordanjobs.net/en/jo/jobs-in-amman",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "SEN Teacher - August 2027",
+   "org": "Harrow International School - Abu Dhabi (Taaleem)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/sen-teacher-august-2027-united-arab-emirates-2356723",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "ABA Therapist (RBT)",
+   "org": "Private Family, Dubai",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4499579076",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Learning Support Teacher - Primary School",
+   "org": "Qatar Academy Al Khor (Qatar Foundation, IB PYP school)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-primary-school-qatar-2368008",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "HLTA for Learning Support - Local Hire",
+   "org": "Sherborne School Qatar (Sherborne Qatar Schools)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/hlta-for-learning-support-local-hire-qatar-2361075",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Teacher Trainer Consultant, FCDO/Jordan BRIDGE Activity (inclusive & gender-sensitive education)",
+   "org": "IREX",
+   "country": "Jordan",
+   "url": "https://irex.applytojob.com/apply/e3RhD69zjR/Teacher-Trainer-Consultant-FCDOJordan-BRIDGE-Activity",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Special Education Teacher",
+   "org": "Center for People with Disabilities",
+   "country": "Qatar",
+   "url": "https://www.mncjobsgulf.com/jobs/special-education-teacher-doha-2277069",
    "method": "website"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 11:25",
+ "generated": "2026-12-13 11:22",
  "quota": {
   "email": {
    "allowed": 40,
@@ -19,7 +19,7 @@
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 10,
+  "email_sent": 0,
   "whatsapp_sent": 0
  },
  "totals": {
