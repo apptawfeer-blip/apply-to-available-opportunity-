@@ -1244,5 +1244,23 @@
   "type": "وظيفة معلنة",
   "send_day": 0,
   "sent_date": "2026-12-09"
+ },
+ {
+  "date": "2026-12-13",
+  "run": "2026-12-13-manual",
+  "channel": "email",
+  "status": "sent",
+  "country": "Qatar",
+  "row": null,
+  "name": "Oxford English School (Doha)",
+  "email": "hr2@edisonqatar.com",
+  "phone": "",
+  "subject": "Application – SEN Teacher – Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-13"
  }
 ]
