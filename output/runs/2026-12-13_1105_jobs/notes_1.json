@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-13",
+ "agent": 1,
+ "blocked_hosts": [
+  "bayt.com 403",
+  "gulftalent.com 403",
+  "naukrigulf.com 503",
+  "jobxdubai.com 403 (proxy)",
+  "uk.jooble.org, recruitment.uob.edu.bh, aau.ac.ae (DNS)",
+  "tes.com curl blocked (WebFetch works for some browse pages; many browse pages return 0 results)",
+  "careers.moe.gov.ae search 404"
+ ],
+ "linkedin": "362 unique postings in 7 days across 7 countries; only SEN items were already in known_orgs (AUS Kuwait, Waad, Aldar, Fortes, Arbor, GEMS, Al Sahraa, Knowledge Group). New SEN-related: only a private-family ABA Therapist (RBT) in Dubai. Jordan/Qatar/Oman/Bahrain: no SEN postings this week.",
+ "excluded": [
+  "Teach Away HOPE School for Special Needs Kuwait - closed",
+  "Tiger Group/Takween Nursery 'Early Years Teacher - Specialist & Enrichment' - not SEN (music/arts/STEM enrichment)",
+  "Qureos Qatar shadow teacher/special educator posts (Center for People with Disabilities, Mind Center) - ids are 2026 timestamps Feb-Jun, old",
+  "Naukrigulf Dubai Center for Special Needs SEN assistant (jid 081225 = 08/12/2025, old)",
+  "Misk Schools TES - current posts are cover/homeroom/maths, no SEN",
+  "Al Shomoukh SEN Teacher Oman (Teach Away 30/11) - already known",
+  "TES UAE list: all other SEN items already known"
+ ],
+ "leads": [
+  "Repton Dubai 'Inclusion Teacher - Junior School - January 2027' (temporary) seen only on a Jooble aggregator snippet - verify on TES/Repton careers via Chrome",
+  "Horizon English School (Town Square, Dubai) 'Head of Inclusion - April or August 2027' from search snippet - verify",
+  "BISR 'Head of Support for Learning (SENCo) - Al Waha Campus - August 2027' (BISR already in known_orgs with other titles)",
+  "University of Bahrain Teachers College academic posts AY2026/27 (recruitment.uob.edu.bh blocked) - check if any special education post",
+  "GEMS Adrak Global School Barka Oman - expression of interest for new school Sept 2027 (not SEN-specific)",
+  "Horizon Private School American Branch KG SEN: apply email careers@hpsbranch.com on Teach Away - check vs earlier 'SEN Teacher' application to avoid double send"
+ ]
+}

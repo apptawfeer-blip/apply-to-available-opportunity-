@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-13",
+ "agent": 1,
+ "recency": "LinkedIn f_TPR=r604800 (last 7 days); TES/Teach Away listings checked for open status and posted >= 2026-11-29 or deadline still open",
+ "method": "LinkedIn guest API: 19 grouped OR queries x 7 countries (Jordan via geoId=103710677), 2 pages each, 2.5 s gaps, 362 unique postings, title-filtered and compared with known_orgs; Teach Away country pages (Qatar, UAE, Saudi, Kuwait, Oman, Bahrain, Jordan) via curl + WebFetch on SEN items; TES browse pages via WebFetch (UAE learning support list, Misk Schools employer page); 13 WebSearch queries (EN + AR) for Qatar centres, Jordan, Saudi, Oman/Bahrain/Kuwait, university lecturer posts.",
+ "keywords_used": [
+  "Special Education Teacher",
+  "SEN Teacher",
+  "SEND Teacher",
+  "Learning Support Teacher",
+  "Inclusion Teacher",
+  "Resource Room Teacher",
+  "Learning Disabilities Specialist",
+  "Autism Teacher",
+  "ASD Teacher",
+  "Shadow Teacher",
+  "Learning Support Assistant (LSA)",
+  "Inclusion Coordinator",
+  "Inclusion Lead",
+  "SENCO",
+  "Head of Inclusion",
+  "Head of Learning Support",
+  "Student Support Services Coordinator",
+  "Special Education Specialist",
+  "Educational Diagnostician",
+  "Assessment Specialist",
+  "Behavior Specialist",
+  "Behavior Interventionist",
+  "Early Intervention Specialist",
+  "Lecturer in Special Education",
+  "Assistant Lecturer",
+  "Teacher Trainer",
+  "Educational Trainer",
+  "Instructional Coach",
+  "معلم تربية خاصة",
+  "أخصائي تربية خاصة",
+  "معلم غرفة مصادر",
+  "منسق تعليم دامج",
+  "منسق الدمج",
+  "معلم صعوبات تعلم",
+  "معلم توحد",
+  "أخصائي توحد",
+  "معلم ظل",
+  "مدرب تربوي",
+  "محاضر تربية خاصة",
+  "عضو هيئة تدريس",
+  "أخصائي تعديل سلوك",
+  "أخصائي تقييم وتشخيص",
+  "مركز تأهيل",
+  "IEP",
+  "Individualized Education Plan",
+  "Inclusive Education",
+  "SEN",
+  "SEND",
+  "Learning Disabilities",
+  "Autism Spectrum Disorder",
+  "ADHD",
+  "Intellectual Disability",
+  "Behavior Modification",
+  "Differentiated Instruction",
+  "Assessment and Diagnosis",
+  "Progress Monitoring",
+  "Resource Room",
+  "Multidisciplinary Team",
+  "Parent Communication",
+  "Teacher Training",
+  "Shadow Teaching",
+  "Early Intervention",
+  "\"Special Education\" OR SEN OR SEND teacher",
+  "\"Inclusion Coordinator\" OR SENCO",
+  "\"Learning Support\" AND (Dubai OR Qatar OR Riyadh)",
+  "Lecturer \"Special Education\"",
+  "وظائف قطر",
+  "وظائف الإمارات معلمين",
+  "وظائف السعودية تربية خاصة",
+  "وظائف الكويت معلمين",
+  "وظائف عمان معلمين",
+  "وظائف البحرين",
+  "وظائف الأردن تربية خاصة",
+  "مطلوب معلم تربية خاصة",
+  "مطلوب معلمة ظل"
+ ],
+ "linkedin_query_groups": [
+  "\"Special Education Teacher\" OR \"SEN Teacher\" OR \"SEND Teacher\" OR \"Learning Support Teacher\"",
+  "\"Inclusion Teacher\" OR \"Resource Room Teacher\" OR \"Learning Disabilities Specialist\" OR \"Autism Teacher\"",
+  "\"ASD Teacher\" OR \"Shadow Teacher\" OR \"Learning Support Assistant (LSA)\" OR \"Inclusion Coordinator\"",
+  "\"Inclusion Lead\" OR \"SENCO\" OR \"Head of Inclusion\" OR \"Head of Learning Support\"",
+  "\"Student Support Services Coordinator\" OR \"Special Education Specialist\" OR \"Educational Diagnostician\" OR \"Assessment Specialist\"",
+  "\"Behavior Specialist\" OR \"Behavior Interventionist\" OR \"Early Intervention Specialist\" OR \"Lecturer in Special Education\"",
+  "\"Assistant Lecturer\" OR \"Teacher Trainer\" OR \"Educational Trainer\" OR \"Instructional Coach\"",
+  "\"IEP\" OR \"Individualized Education Plan\" OR \"Inclusive Education\" OR \"SEN\" OR \"SEND\"",
+  "\"Learning Disabilities\" OR \"Autism Spectrum Disorder\" OR \"ADHD\" OR \"Intellectual Disability\" OR \"Behavior Modification\"",
+  "\"Differentiated Instruction\" OR \"Assessment and Diagnosis\" OR \"Progress Monitoring\" OR \"Resource Room\" OR \"Multidisciplinary Team\"",
+  "\"Parent Communication\" OR \"Teacher Training\" OR \"Shadow Teaching\" OR \"Early Intervention\"",
+  "\"Special Education\" OR SEN OR SEND teacher",
+  "\"Inclusion Coordinator\" OR SENCO",
+  "\"Learning Support\" AND (Dubai OR Qatar OR Riyadh)",
+  "Lecturer \"Special Education\"",
+  "\"Special Education\"",
+  "Inclusion",
+  "\"Learning Support\"",
+  "SEN"
+ ],
+ "sites": [
+  {
+   "name": "LinkedIn (guest API)",
+   "status": "ok"
+  },
+  {
+   "name": "Bayt",
+   "status": "blocked 403 (not retried; only via search snippets)"
+  },
+  {
+   "name": "Indeed",
+   "status": "not reachable (login/blocked)"
+  },
+  {
+   "name": "Teach Away",
+   "status": "ok - country pages scanned; 1 new SEN posting (Horizon KG), HOPE Kuwait closed, Al Shomoukh known"
+  },
+  {
+   "name": "Nord Anglia Education",
+   "status": "LinkedIn only: NAIS Al Khor postings all known/non-SEN"
+  },
+  {
+   "name": "Aldar Education",
+   "status": "LinkedIn/TES: all SEN postings already known"
+  },
+  {
+   "name": "Qatar MoE tawtheef",
+   "status": "not checked (no vacancies status in sites file; gov sites unreachable here)"
+  },
+  {
+   "name": "Bayt search",
+   "status": "blocked"
+  },
+  {
+   "name": "TES",
+   "status": "partial - browse pages via WebFetch, curl blocked"
+  },
+  {
+   "name": "GulfTalent",
+   "status": "403"
+  },
+  {
+   "name": "Naukrigulf",
+   "status": "503/blocked"
+  },
+  {
+   "name": "careers.moe.gov.ae",
+   "status": "search 404"
+  },
+  {
+   "name": "recruitment.uob.edu.bh, aau.ac.ae, uk.jooble.org",
+   "status": "DNS blocked in this environment"
+  }
+ ]
+}
