@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-13",
+ "agent": 2,
+ "recency": "posted since ~2026-11-29 or still open (recency_days 14); older still-open posts flagged",
+ "method": "Tes keyword+city/country searches (location param ignored by Tes; keywords must include place): special education/inclusion/learning support/SEN/SENCO/autism/intervention/special needs + Qatar, Doha, Abu Dhabi, Dubai, Sharjah, Riyadh, Jeddah, Saudi Arabia, Kuwait, Muscat, Oman, Bahrain, Amman, Jordan; ~20 grouped-OR WebSearch queries covering all EN titles, AR titles, skills and social hints; direct fetch of site list (GulfTalent 403, Indeed 403, SeekTeachers 404, Taaleem dynamic, Akhtaboot no keyword results, QF careers no list); dedup against known_orgs.txt",
+ "keywords_used": [
+  "Special Education Teacher",
+  "SEN Teacher",
+  "SEND Teacher",
+  "Learning Support Teacher",
+  "Inclusion Teacher",
+  "Resource Room Teacher",
+  "Learning Disabilities Specialist",
+  "Autism Teacher",
+  "ASD Teacher",
+  "Shadow Teacher",
+  "Learning Support Assistant (LSA)",
+  "Inclusion Coordinator",
+  "Inclusion Lead",
+  "SENCO",
+  "Head of Inclusion",
+  "Head of Learning Support",
+  "Student Support Services Coordinator",
+  "Special Education Specialist",
+  "Educational Diagnostician",
+  "Assessment Specialist",
+  "Behavior Specialist",
+  "Behavior Interventionist",
+  "Early Intervention Specialist",
+  "Lecturer in Special Education",
+  "Assistant Lecturer",
+  "Teacher Trainer",
+  "Educational Trainer",
+  "Instructional Coach",
+  "معلم تربية خاصة",
+  "أخصائي تربية خاصة",
+  "معلم غرفة مصادر",
+  "منسق تعليم دامج",
+  "منسق الدمج",
+  "معلم صعوبات تعلم",
+  "معلم توحد",
+  "أخصائي توحد",
+  "معلم ظل",
+  "مدرب تربوي",
+  "محاضر تربية خاصة",
+  "عضو هيئة تدريس",
+  "أخصائي تعديل سلوك",
+  "أخصائي تقييم وتشخيص",
+  "مركز تأهيل",
+  "IEP",
+  "Individualized Education Plan",
+  "Inclusive Education",
+  "SEN",
+  "SEND",
+  "Learning Disabilities",
+  "Autism Spectrum Disorder",
+  "ADHD",
+  "Intellectual Disability",
+  "Behavior Modification",
+  "Differentiated Instruction",
+  "Assessment and Diagnosis",
+  "Progress Monitoring",
+  "Resource Room",
+  "Multidisciplinary Team",
+  "Parent Communication",
+  "Teacher Training",
+  "Shadow Teaching",
+  "Early Intervention",
+  "\"Special Education\" OR SEN OR SEND teacher",
+  "\"Inclusion Coordinator\" OR SENCO",
+  "\"Learning Support\" AND (Dubai OR Qatar OR Riyadh)",
+  "Lecturer \"Special Education\"",
+  "وظائف قطر",
+  "وظائف الإمارات معلمين",
+  "وظائف السعودية تربية خاصة",
+  "وظائف الكويت معلمين",
+  "وظائف عمان معلمين",
+  "وظائف البحرين",
+  "وظائف الأردن تربية خاصة",
+  "مطلوب معلم تربية خاصة",
+  "مطلوب معلمة ظل"
+ ],
+ "sites": [
+  {
+   "name": "Tes",
+   "status": "ok, primary source"
+  },
+  {
+   "name": "GulfTalent",
+   "status": "403"
+  },
+  {
+   "name": "Akhtaboot",
+   "status": "loads only featured jobs, none relevant"
+  },
+  {
+   "name": "Seek Teachers",
+   "status": "404 on fetched URLs"
+  },
+  {
+   "name": "Taaleem careers",
+   "status": "JS-loaded; homepage showed only DBS Emirates Hills LSA (known)"
+  },
+  {
+   "name": "Qatar Foundation careers",
+   "status": "no vacancy list; schools found via Tes (QAK)"
+  },
+  {
+   "name": "Saudi Cultural Attache Amman",
+   "status": "no URL; nothing found"
+  },
+  {
+   "name": "Indeed Gulf",
+   "status": "403"
+  },
+  {
+   "name": "Teach Away",
+   "status": "via search only; no new dated Gulf SEN posts"
+  },
+  {
+   "name": "LinkedIn",
+   "status": "429"
+  },
+  {
+   "name": "Bayt",
+   "status": "403"
+  },
+  {
+   "name": "Naukrigulf",
+   "status": "503"
+  }
+ ]
+}
