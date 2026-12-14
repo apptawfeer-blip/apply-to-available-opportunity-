@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-14",
+ "agent": 4,
+ "recency": "since 2026-11-30 (14 days); one older but still-open posting included",
+ "method": "WebSearch only for social/indexed posts (10 calls, standard). No direct fetch of facebook/x/instagram/tiktok/t.me (blocked 5+ days). Direct curl of result pages where allowed.",
+ "searches": [
+  "site:facebook.com \"مطلوب معلم تربية خاصة\" قطر",
+  "\"مطلوب أخصائي تربية خاصة\" الكويت 2026",
+  "\"special education teacher\" Doha hiring December 2026",
+  "Hamilton International School Doha Inclusion SEN Teacher vacancy",
+  "مطلوب معلمة ظل أو أخصائية توحد مركز الرياض ديسمبر 2026",
+  "مطلوب أخصائي تربية خاصة مركز توحد عمان الأردن وظائف",
+  "careers.moe.gov.ae special education specialist job 2026",
+  "learning support / SEN teacher Muscat or Bahrain January 2027",
+  "وظائف قطر معلم/أخصائي تربية خاصة ديسمبر 2026",
+  "Inclusion/SEN Teacher Doha or Kuwait January 2027"
+ ],
+ "sites_reachable": ["careers.moe.gov.ae (job pages readable; keyword search page is JS, no links)"],
+ "sites_blocked": ["tes.com (Client Challenge)", "gulftalent.com (403)", "bayt.com, wdeftksa.com, qatar.tanqeeb.com (proxy 403)", "facebook/x/instagram/tiktok/t.me (not attempted)"],
+ "social_media_result": "No Facebook/X/Instagram/TikTok posts are indexed for these queries; site:facebook.com returned zero posts."
+}

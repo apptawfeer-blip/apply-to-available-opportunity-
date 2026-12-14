@@ -1,0 +1,21 @@
+{
+ "agent": 4,
+ "date": "2026-12-14",
+ "result": "1 verified open posting (UAE MOE Assistant Teacher for Special Classes, posted 29/01/2026, open-ended, age<=40) + 2 unverified Doha leads (Doha British School SEN Teacher, Compass International School Secondary SEN Teacher). Zero social-media posts found.",
+ "new_useful_source": "careers.moe.gov.ae job pages are reachable by curl and show 'Closed or Expired Job Posting' banner when closed. Checked 1100018869, 1100018875, 1100018082, 1100018620, 1100018990, 1100018989: all CLOSED. 1100008867 OPEN.",
+ "skipped_as_stale_or_closed": [
+  "Hamilton International School Doha - Inclusion Teacher (SEN) Aug 2026, deadline 30/04/2026 (tes 2270107)",
+  "Qatar Academy Al Khor SPED teacher (closed, already in known_orgs)",
+  "Dasman Bilingual School Kuwait Special Needs Teacher (gulftalent 508014, old id, undated)",
+  "Salwa School Kuwait Special Needs Teacher (deadline 03/11/2025)",
+  "Riyadh autism centres on wdeftksa (2023 ads)",
+  "Bayt Jordan: Learning Support Coordinator 71844761 and live-in autism specialist for a family 71938131 (dates unknown, bayt blocked)",
+  "Tanqeeb Qatar: private home-based special needs therapist for a 12-year-old (private family, blocked, date unknown)"
+ ],
+ "leads_for_chrome_session": [
+  {"org": "Doha British School", "title": "SEN Teacher (Jan 2027 start possible)", "where": "gulftalent.com/qatar/jobs/sen-teacher-633696 or tes.com/jobs/vacancy/2286019 / 2300422", "note": "confirm employer, date and open status"},
+  {"org": "Compass International School Doha", "title": "Secondary SEN Teacher", "where": "https://www.gulftalent.com/qatar/jobs/secondary-sen-teacher-630151"},
+  {"org": "Bayt Jordan", "title": "Learning Support Coordinator", "where": "https://bayt.com/ar/jordan/jobs/learning-support-coordinator-71844761", "note": "employer and date unknown"}
+ ],
+ "dead_ends_dont_repeat": ["site:facebook.com queries (no indexed posts)", "tes.com / gulftalent / bayt / wdeftksa direct fetch"]
+}
