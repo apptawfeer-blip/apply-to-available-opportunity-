@@ -1,0 +1,41 @@
+{
+ "agent": 3,
+ "date": "2026-12-14",
+ "blocked_hosts": [
+  "naukrigulf.com (snippets only)",
+  "gulftalent.com",
+  "bayt.com",
+  "sabbar.com",
+  "wdeftksa.com",
+  "qatar.tanqeeb.com",
+  "dubaiautismcenter-2.betterteam.com",
+  "app.qureos.com, jobxdubai.com, mncjobsgulf.com (not retried)"
+ ],
+ "reachable_hosts": [
+  "LinkedIn jobs-guest API (heavy 429 rate limiting - space calls 5 s+, ~1/3 of calls failed)",
+  "www.tes.com via WebFetch (browse slugs only; search?location= is ignored)",
+  "sekqatar.teamtailor.com",
+  "careers.moe.gov.ae job pages (server-rendered; search is JS)",
+  "careers.gemseducation.com (JS search; no job URLs in sitemap)",
+  "www.teachaway.com"
+ ],
+ "excluded_not_fit_or_closed": [
+  "UAE MoE - Assistant Teacher for Special Classes (Dubai & Northern Emirates), posted 29/01/2026, 'Unlimited' - still open but already in agent 4's found_4.json today",
+  "Qatar Academy Doha - Learning Support Coordinator (TeachAway ref 2200) - closed (Aug 2026 start)",
+  "QAK SPED Teacher Primary (TeachAway) - closed 28/02/2026",
+  "Hayat Universal School Qatar - BC Program Teacher 2027/28 (LinkedIn 10/12) - mainstream BC-curriculum teacher, not SEN",
+  "IREX Amman LinkedIn post 14/12 (ultipro link) - programme implementation/coordination role, not SEN/inclusion teaching; IREX already in known_orgs",
+  "Arbor School 'Eco Learning Support Assistant' and 'LSA - English Language Learner' (LinkedIn 9-10/12) - eco/EAL, not SEN; Arbor known",
+  "TALEMIA - psychologist at Himma centre Qassim; Play To Say Center Amman - OT team leader; Jobgether RBT (UAE/Saudi) - not his profession / need RBT",
+  "Naukrigulf hits (United School International Pearl SEN Teacher jid 081225, ASQ Learning Support/SEN jid 271125, Teach Away Muscat SEN jid 271125, Edvectus Oman jid 031225, Al Ain Univ SpEd faculty jid 161225) - jid date code ddmmyy = Nov/Dec 2025, i.e. about one year old",
+  "All other LinkedIn/TES SEN hits (Aldar, GEMS, Repton, Fortes, Arbor, Waad, ISG, AUS Kuwait, Ambassador, Al Sahraa, UDST, Modern Montessori, Knowledge Group, Abu Dhabi Univ, Dar Al Marefa, JESS, Jumeirah College, Horizon, Queen Elizabeth's, DBS Mira/Emirates Hills, Harrow AD, Scholars, Awsaj, Reigate Riyadh, Canadian School Bahrain) - already in known_orgs"
+ ],
+ "leads_unverified_need_open_hosts": [
+  "GulfTalent UAE 'SEN Teacher' 661571 and 661190 - IDs newer than previous ones (633696), employer/date not in snippet; check in Chrome",
+  "Riyadh Specialized Rehabilitation Center - Teacher of Learning Difficulties (sabbar.com, blocked), date unknown; Saudi centres often Saudi-only",
+  "Dubai Autism Center - Special Educator (betterteam, blocked; snippet says apply to hr@dubaiautismcenter.ae, subject 'Special Educator Application'), undated - email seen only in a search snippet, NOT verified",
+  "HOPE School for Special Needs Kuwait - Special Needs Teacher (3 vacancies), date unknown",
+  "Still pending from earlier days: Doha British School SEN (GulfTalent 633696), Compass Doha Secondary SEN (GulfTalent 630151, deadline 15/12 - tomorrow), Center for People with Disabilities Doha, Success International School Riyadh, Bayt Jordan LS Coordinator 71844761"
+ ],
+ "observations": "The Gulf/Jordan SEN market in the last 14 days is almost fully covered by known_orgs. Only one new verified vacancy today: Arcadia British School Dubai Secondary SEN Teaching Assistant (TES, closes 26/12, Schrole). LinkedIn guest API rate-limits hard (429); location=Jordan returns Pennsylvania - always use geoId=103710677. Naukrigulf jid encodes ddmmyy posting date - useful for filtering stale snippets."
+}
