@@ -1,0 +1,13 @@
+{
+ "agent": 2,
+ "date": "2026-12-14",
+ "notes": [
+  "Hosts unreachable today (DNS blocked): hcd.gov.jo, jobs.unicef.org. HTTP blocked: gulftalent.com 403. Previously blocked still apply (jobxdubai, tanqeeb, sabbar, expat.com, bayt, indeed, linkedin, naukrigulf, applyjobs.spac.gov.jo).",
+  "Taaleem careers is crawlable by ID: curl https://careers.taaleem.ae/en/uae/jobs/x-<ID>/ returns JSON-LD with datePosted/validThrough/hiringOrganization. Latest IDs ~1100022144 (2026-12-11). Next scan should start at 1100022150.",
+  "Tes: location param ignored; put place in keywords. Today's new SEN post: Hamilton International School Qatar Inclusion Teacher Tier 3 (tes 2368025, posted 13 Dec).",
+  "Unverified leads: UNICEF Jordan 'Equity, Disability, Gender and Inclusion in Education Consultant' (jobs.unicef.org/594340, blocked, senior 8+ yrs); hcd.gov.jo Ads/2133 (Higher Council for Persons with Disabilities announcement, blocked, undated); Riyadh shadow teacher/LSA on expat.com (706857/707106, Aug 2026 start, likely stale); Doha British School Ain Khaled SEN role mentioning January 2027 start (not found on Tes today).",
+  "Stale (naukrigulf jid ddmmyy = 2025): World Vision Jordan Inclusive Education Coordinator (jid-201125), Al Ain University Asst/Assoc Prof SpEd (jid-161225, PhD), United School International SEN Teacher (jid-081225), Edvectus Bahrain/Kuwait (jid-040626 = Jun 2026). HOPE School Kuwait Special Needs Teacher on Teach Away is closed. RGS Guildford Qatar SENCO closed.",
+  "Known/excluded today: Awsaj English+SpEd, Durham Girls TA (not SEN), Aldenham Head of SENCo, Reigate Deputy SENDCo, King's College Riyadh EYFS Intervention, KES SEN KS1/2, Canadian School Bahrain LST, Muscat Intl Teacher of Inclusion, Al Shomoukh SEN, Al Jazeera LST, Repton Abu Dhabi Inclusion, Kings' Nad Al Sheba Inclusion, JESS x2, DBS Emirates Hills LSA, Dar Al Marefa HoI, Queen Elizabeth's ITA, GEMS Metropole, JBS SENCO, Scholars School HoI, Sharjah English School x2.",
+  "Saudi, Kuwait, Oman, Bahrain, Jordan: no new fitting verifiable vacancy today."
+ ]
+}
