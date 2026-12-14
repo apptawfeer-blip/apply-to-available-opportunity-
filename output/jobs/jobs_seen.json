@@ -424,7 +424,35 @@
   "t:irex|teacher trainer consultant fcdo jordan bridge activity inclusive gender sensitive education|jordan": "2026-12-13",
   "t:center for people with disabilities|special education teacher|qatar": "2026-12-13",
   "u:mncjobsgulf.com/jobs/special-education-teacher-doha-2277069": "2026-12-13",
-  "t2:special education teacher|qatar|center": "2026-12-13"
+  "t2:special education teacher|qatar|center": "2026-12-13",
+  "t:dubai autism center|special educator|uae": "2026-12-14",
+  "t2:special educator|uae|dubai": "2026-12-14",
+  "u:dubaiautismcenter-2.betterteam.com/special-educator-1": "2026-12-14",
+  "e:hr@dubaiautismcenter.ae|special educator": "2026-12-14",
+  "t2:teacher inclusion maternity cover january 2027|uae|aldar": "2026-12-14",
+  "t:aldar education|teacher inclusion maternity cover january 2027|uae": "2026-12-14",
+  "u:ae.jooble.org/jdp/-224205102263589255": "2026-12-14",
+  "t2:senco lead|qatar|doha": "2026-12-14",
+  "t:doha british ain khaled campus|senco lead|qatar": "2026-12-14",
+  "u:gulftalent.com/qatar/jobs/senco-lead-628238": "2026-12-14",
+  "t:hamilton schools partnership isp|inclusion teacher sen tier 3 teacher august 2027|qatar": "2026-12-14",
+  "u:tes.com/jobs/vacancy/inclusion-teacher-sen-tier-3-teacher-august-2027-qatar-2368025": "2026-12-14",
+  "t2:inclusion teacher sen tier 3 teacher august 2027|qatar|hamilton": "2026-12-14",
+  "t:harrow dubai taaleem|sen teacher january 2027|uae": "2026-12-14",
+  "u:careers.taaleem.ae/en/uae/jobs/sen-teacher-january-2027-1100021708": "2026-12-14",
+  "t2:sen teacher january 2027|uae|harrow": "2026-12-14",
+  "t:arcadia british|teaching assistant secondary sen department jan 2027 start secondary sen learning support assistant|uae": "2026-12-14",
+  "t2:teaching assistant secondary sen department jan 2027 start secondary sen learning support assistant|uae|arcadia": "2026-12-14",
+  "u:tes.com/jobs/vacancy/teaching-assistant-secondary-sen-department-jan-2027-start-united-arab-emirates-2356171": "2026-12-14",
+  "u:careers.moe.gov.ae/en/uae/jobs/assistant-teacher-for-special-classes-dubai-northern-emirates-1100008867": "2026-12-14",
+  "t:ministry of education uae|assistant teacher for special classes dubai northern emirates|uae": "2026-12-14",
+  "t2:assistant teacher for special classes dubai northern emirates|uae|ministry": "2026-12-14",
+  "t:doha british|sen teacher|qatar": "2026-12-14",
+  "t2:sen teacher|qatar|doha": "2026-12-14",
+  "u:gulftalent.com/qatar/jobs/sen-teacher-633696": "2026-12-14",
+  "u:gulftalent.com/qatar/jobs/secondary-sen-teacher-630151": "2026-12-14",
+  "t2:secondary sen teacher|qatar|compass": "2026-12-14",
+  "t:compass doha|secondary sen teacher|qatar": "2026-12-14"
  },
  "jobs": [
   {
@@ -1553,6 +1581,78 @@
    "org": "Center for People with Disabilities",
    "country": "Qatar",
    "url": "https://www.mncjobsgulf.com/jobs/special-education-teacher-doha-2277069",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Special Educator",
+   "org": "Dubai Autism Center",
+   "country": "UAE",
+   "url": "https://dubaiautismcenter-2.betterteam.com/special-educator-1",
+   "method": "email"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Teacher - Inclusion (Maternity Cover) - January 2027",
+   "org": "Aldar Education",
+   "country": "UAE",
+   "url": "https://ae.jooble.org/jdp/-224205102263589255",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "SENCo Lead",
+   "org": "Doha British School - Ain Khaled Campus",
+   "country": "Qatar",
+   "url": "https://www.gulftalent.com/qatar/jobs/senco-lead-628238",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Inclusion Teacher (SEN / Tier 3 Teacher) - August 2027",
+   "org": "The Hamilton International School (International Schools Partnership, ISP)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-sen-tier-3-teacher-august-2027-qatar-2368025",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "SEN Teacher - January 2027",
+   "org": "Harrow International School Dubai (Taaleem)",
+   "country": "UAE",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/sen-teacher-january-2027-1100021708/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Teaching Assistant - Secondary SEN Department - Jan 2027 Start (Secondary SEN Learning Support Assistant)",
+   "org": "Arcadia British School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/teaching-assistant-secondary-sen-department-jan-2027-start-united-arab-emirates-2356171",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Assistant Teacher for Special Classes (Dubai & Northern Emirates)",
+   "org": "Ministry of Education UAE",
+   "country": "UAE",
+   "url": "https://careers.moe.gov.ae/en/uae/jobs/assistant-teacher-for-special-classes-dubai-northern-emirates-1100008867/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "SEN Teacher",
+   "org": "Doha British School",
+   "country": "Qatar",
+   "url": "https://www.gulftalent.com/qatar/jobs/sen-teacher-633696",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Secondary SEN Teacher",
+   "org": "Compass International School Doha",
+   "country": "Qatar",
+   "url": "https://www.gulftalent.com/qatar/jobs/secondary-sen-teacher-630151",
    "method": "website"
   }
  ]
