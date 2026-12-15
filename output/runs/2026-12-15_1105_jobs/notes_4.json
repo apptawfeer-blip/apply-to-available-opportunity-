@@ -1,0 +1,44 @@
+{
+ "agent": 4,
+ "date": "2026-12-15",
+ "result": "0 verified new postings. 2 unverified new leads (United School International The Pearl, Qatar: SEN Teacher; Muscat University: Special Education Specialist). Teachaway GCC scan found only SEN jobs already in known_orgs (Al Shomoukh Muscat posted 14/12/2026, Aldar Al Danah, Horizon American Branch). UAE MOE: no new open special-education posting; 1100008867 still open (known). Zero social-media posts.",
+ "new_useful_source": "www.teachaway.com/teaching-jobs-abroad/<country>/all-positions/any-subject/any-level (?page=N) is readable by curl and shows posted dates; good daily cross-check for GCC SEN jobs.",
+ "skipped_as_stale_or_closed_or_ineligible": [
+  "Already known: Al Shomoukh International Private School SEN Teacher (Sept 2027, posted 14/12/2026), Canadian School Bahrain Learning Support Teacher (deadline 30/12/2026), Dasman Bilingual, Kuwait English School, Qatar Academy Al Khor, Hamilton, Al Jazeera Academy, Muscat International School",
+  "Nadeen School Bahrain Learning Support Teacher (August 2026 start, stale)",
+  "ASQ International: SEN Class Teacher, independent special needs school Bahrain (August 2026 start, stale)",
+  "Edvectus Kuwait Special Needs Vocational Teacher / SEN Homeroom (August 2026 start)",
+  "EPG Salwa School Kuwait (expired 03/11/2025)",
+  "HOPE School for Special Needs Kuwait (teachaway school page: 0 open positions; listings had 2025 starts)",
+  "Royal Grammar School Guildford Muscat SEN Teacher (deadline 30/05/2026)",
+  "Maarif Education Riyadh special ed teacher (Saudi nationals only)",
+  "Saudi Autism Charity Riyadh (wdeftksa 18616/18528, undated, site blocked) and Knowledge Heroes Centre (closed, Saudis only)",
+  "Bayt Jordan Learning Support Coordinator 71844761 and live-in autism specialist 71938131 (undated, repeated from 14/12)",
+  "UAE MOE Braille Specialist, Special Education Specialist Ajman, Senior Inclusion Education Specialist (all CLOSED)"
+ ],
+ "leads_for_chrome_session": [
+  {
+   "org": "United School International - The Pearl Island",
+   "title": "SEN Teacher",
+   "where": "naukrigulf jid-081225500573",
+   "note": "confirm date and open status"
+  },
+  {
+   "org": "Muscat University",
+   "title": "Special Education Specialist (SES)",
+   "where": "https://muom.odoo.com/jobs/detail/special-education-specialist-ses-255",
+   "note": "check if still open"
+  },
+  {
+   "org": "Capital School Dubai",
+   "title": "Special Education Teacher",
+   "where": "naukrigulf (from search summary, exact URL not given)",
+   "note": "undated"
+  }
+ ],
+ "dead_ends_dont_repeat": [
+  "site:facebook.com queries",
+  "naukrigulf / gulftalent / bayt / sabbar / wdeftksa direct fetch",
+  "careers.moe.gov.ae sitemap and keyword search (no job links)"
+ ]
+}

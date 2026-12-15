@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-15",
+ "agent": 4,
+ "recency": "since 2026-12-01 (14 days); older items only as unverified leads",
+ "method": "WebSearch only (10 calls, standard). No fetch of facebook/x/instagram/tiktok/t.me. curl of result pages where allowed; teachaway.com GCC country listings scraped (www host reachable).",
+ "searches": [
+  "\"مطلوب معلم تربية خاصة\" الكويت 2026",
+  "\"مطلوب أخصائي تربية خاصة\" ديسمبر 2026",
+  "مركز توحد توظيف أخصائية تربية خاصة قطر 2026",
+  "\"special education teacher\" Muscat vacancy 2027",
+  "\"special education\" OR \"learning support\" teacher Kuwait school vacancy January 2027",
+  "\"مطلوب معلمة تربية خاصة\" الرياض",
+  "وظائف أخصائي تربية خاصة الأردن عمان مركز ديسمبر 2026",
+  "SEN teacher Bahrain school vacancy 2027 learning support",
+  "HOPE School for Special Needs Kuwait teacher vacancies",
+  "careers.moe.gov.ae special education teacher job"
+ ],
+ "sites_reachable": [
+  "careers.moe.gov.ae (job pages; keyword search is JS, sitemap has no job URLs)",
+  "www.teachaway.com (job pages and country listings: Qatar 5, Kuwait 74, Oman 10, Bahrain 2, Saudi 65, UAE 178 jobs scanned)"
+ ],
+ "sites_blocked": [
+  "naukrigulf.com / arabic.naukrigulf.com / m.naukrigulf.com (proxy 403)",
+  "gulftalent.com (403)",
+  "sabbar.com, muom.odoo.com, topschooljobs.org, teachaway.com without www (proxy 403)",
+  "facebook/x/instagram/tiktok/t.me (not attempted)"
+ ],
+ "moe_uae_check": {
+  "1100008867 Assistant Teacher for Special Classes": "OPEN (no banner; already known)",
+  "1100020590 Braille Specialist (posted 2026/08/25)": "CLOSED",
+  "1100018869 Special Education Specialist (Ajman)": "CLOSED",
+  "1100018620 Senior Inclusion Education Specialist": "CLOSED"
+ },
+ "social_media_result": "No Facebook/X/Instagram/TikTok posts indexed for these queries."
+}
