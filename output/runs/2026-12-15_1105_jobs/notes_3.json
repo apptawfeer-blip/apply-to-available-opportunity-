@@ -1,0 +1,45 @@
+{
+ "agent": 3,
+ "date": "2026-12-15",
+ "blocked_hosts": [
+  "naukrigulf.com / m.naukrigulf.com (snippets only)",
+  "gulftalent.com",
+  "bayt.com",
+  "sabbar.com",
+  "teachaway.com",
+  "founditgulf.com",
+  "uk.jooble.org / ae.jooble.org",
+  "jobs.unicef.org",
+  "careers.arabian-edu.com",
+  "muom.odoo.com",
+  "topschooljobs.org"
+ ],
+ "reachable_hosts": [
+  "LinkedIn jobs-guest API (search + jobPosting/<id>; 429 on ~1/5 calls even with 6 s gaps)",
+  "www.tes.com via WebFetch (browse slugs like /jobs/browse/learning-support-united-arab-emirates; ?page=2 returns page 1)",
+  "sekqatar.teamtailor.com",
+  "careers.gemseducation.com job pages",
+  "careers.moe.gov.ae job pages",
+  "careers.taaleem.ae job pages"
+ ],
+ "excluded_not_fit_or_closed": [
+  "Aldar - Inclusion Assistant - Abdulla Bin Otaiba Charter School - UAEN (LinkedIn 15/12, SEN diploma + 2 yrs) - 'UAEN' = UAE Nationals only; Amer is Jordanian",
+  "Downe House Riyadh - SENCO August 2027 (Jooble only) - all-female working environment per TES; Amer is male",
+  "BISR Head of Support for Learning (SENCo) Al Waha Aug 2027 (jobxdubai) - closed 29/11/2026",
+  "GEMS 'Inclusion Teacher - Immediate Start' 5481468 - closed; MoE UAE Special Education Specialist Ajman 1100018869 and Special Education Teacher Al Dhafra 1100018082 - closed",
+  "Amman Baccalaureate School - Head of Additional Education Needs (TES, deadline 9/5/2026) - expired",
+  "UNICEF Amman disability-inclusive education consultancies - need 8+ yrs international experience; Disability-Inclusive Education Consultant closed 14/09/2026; jobs.unicef.org blocked",
+  "Apple School Dubai SEN Teacher (Bayt 75255042, closes 29/01/2027) - Bayt blocked, employer/posting date not verifiable (snippet countdown suggests posted ~late Nov) - lead only",
+  "Naukrigulf snippets (USI Pearl SEN 081225/031225, ASQ 271125/141025/130326, Step 2 Recruitment 241225, Teach Away Autism 271125, LEAMS Dubai 281125 etc., MoE Dubai SpEd 111225, Tawteen Oman 161225, Al Ain Univ 161225) - all 2025/early 2026 dates = stale",
+  "LinkedIn SEN hits already in known_orgs: Waad Academy SEN Teacher, AUS Kuwait Intervention Specialists, Modern Montessori LS Teacher, Aldar (Alrayana, Yas American, Head-Inclusion), Ambassador Dubai, GEMS Secondary Inclusion, Arbor (Eco LSA, 1:1 LSA), Abu Dhabi Univ ABA; TES hits already known: Repton x4, Yas American, Dar Al Marefa, GEMS Royal Dubai, Queen Elizabeth's, GEMS World Academy AD, JESS, DBS Mira, Harrow AD SEN Teacher, Horizon, Arcadia x2, Jumeirah College, Hamilton, Awsaj x2, Al Jazeera Academy, Newton Barwa",
+  "Everhires Jeddah Vice Principal Pastoral; TALEMIA psychologist/speech; corporate trainers (QatarEnergy, Orange Jordan etc.) - not his profession"
+ ],
+ "leads_unverified_need_open_hosts": [
+  "Apple School Dubai - SEN Teacher (Bayt 75255042, closes 29/01/2027) - check in Chrome",
+  "GEMS World Academy Dubai - Alternative Pathway (SEND) Teacher - January 2027 (founditgulf 69372752) - check GEMS careers in Chrome",
+  "GEMS Al Barsha National School - Inclusion Teacher, temporary 3 months from January 2027 (GulfTalent snippet) - check",
+  "Bahrain Special Needs Center - Special Needs Teacher (Male) (qureos, undated)",
+  "From earlier days: GulfTalent UAE SEN Teacher 661571/661190, Dubai Autism Center Special Educator, HOPE School Kuwait, Riyadh Specialized Rehabilitation Center"
+ ],
+ "observations": "Only 3 new verified vacancies today, all UAE (Cranleigh AD Teacher of Inclusion, ISP Dubai SpEd/Inclusion Teacher, Harrow AD Director of Inclusion - stretch). TES Gulf pages are almost fully covered by known_orgs. LinkedIn guest API: jobPosting/<id> detail endpoint works for full text and requirements. Watch for 'UAEN' (UAE Nationals) and female-only (Downe House) restrictions."
+}

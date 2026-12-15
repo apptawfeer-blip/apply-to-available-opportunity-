@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-15",
+ "agent": 3,
+ "recency": "posted since ~2026-12-01 or still open (14 days)",
+ "method": "LinkedIn guest API (curl, browser UA, 6 s gaps + 12 s retry, f_TPR=r1209600): 27 queries - special education x Qatar/UAE/Saudi/Kuwait/Oman/Bahrain/Jordan (geoId=103710677), learning support x Qatar/UAE/Saudi/Kuwait, inclusion teacher UAE, inclusion Qatar, SEN teacher UAE, SEN Saudi, SENCO Middle East, autism x UAE/Saudi/Qatar, shadow teacher UAE, teacher trainer Jordan, inclusive education Jordan, special education lecturer Middle East, 'تربية خاصة' Saudi+Jordan, special needs Oman, behavior specialist UAE; 5 got HTTP 429 (special education UAE, Bahrain; learning support UAE, Kuwait; behavior specialist UAE); 2 detail pages fetched. TES via WebFetch: special-education-{qatar,united-arab-emirates,saudi-arabia}, learning-support-{united-arab-emirates (p1=p2), qatar, saudi-arabia, oman, bahrain}, special-needs-{international,united-arab-emirates,qatar,kuwait}; 2 vacancy pages. SEK Qatar Teamtailor (curl): only PYP Homeroom Teacher. GEMS careers: 1 job page (closed). UAE MoE careers: 1 job page (closed). Taaleem careers: 1 job page. 20 WebSearch calls (EN+AR): Naukrigulf Qatar/UAE snippets, Dubai SEN, Arabic SEN, Apple School Dubai, GEMS Jan 2027, MoE UAE (EN+AR), lecturers, autism centres Kuwait/Bahrain/Oman, Jordan centres (AR), Oman, Riyadh/Jeddah SENCO, Kuwait, Qatar, Downe House Riyadh, Amman schools, Jordan NGOs/UNICEF, shadow teacher/LSA UAE, Amman Baccalaureate School, Bahrain.",
+ "keywords_used": [
+  "Special Education Teacher",
+  "SEN Teacher",
+  "SEND Teacher",
+  "Learning Support Teacher",
+  "Inclusion Teacher",
+  "SENCO",
+  "Autism Teacher",
+  "Shadow Teacher",
+  "Learning Support Assistant (LSA)",
+  "Behavior Specialist",
+  "Teacher Trainer",
+  "Lecturer in Special Education",
+  "Inclusive Education",
+  "معلم تربية خاصة",
+  "أخصائي تربية خاصة",
+  "تربية خاصة",
+  "أخصائي دمج"
+ ],
+ "sites": {
+  "Naukrigulf": "blocked; search snippets only - all jids decode to 2025 or early-mid 2026 (e.g. 081225, 241225, 270126, 161225) = stale",
+  "TES": "reachable; 3 new verified vacancies checked (Cranleigh AD, Harrow AD Director) - rest known",
+  "SEK International School Qatar": "reachable; only PYP Homeroom Teacher (not SEN)",
+  "GEMS Education": "careers job pages reachable; GEMS 'Inclusion Teacher - Immediate Start' 5481468 closed (expired 07/11/2026); founditgulf mirror of GEMS World Academy 'Alternative Pathway (SEND) Teacher - Jan' unreachable",
+  "UAE MoE": "job pages reachable; Special Education Specialist Ajman 1100018869 closed; no new SEN postings found via search",
+  "LinkedIn": "guest API reachable with 429s; 1 new verified vacancy (ISP Dubai)",
+  "Google Jobs via WebSearch": "20 searches; no further verifiable new vacancies"
+ },
+ "found_count": 3
+}
