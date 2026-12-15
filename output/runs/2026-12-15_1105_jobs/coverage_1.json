@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-15",
+ "agent": 1,
+ "method": "LinkedIn guest API (7 countries x 10 keywords, last 14 days, ~70 queries, 3 s gaps); TES via WebFetch (browse + search: special needs, inclusion, SEN, learning support, special educational needs); Teach Away category pages via WebFetch; Akhtaboot curl (7 countries, pages 1-3, Jordan 1-6); careers.moe.gov.ae curl; 17 WebSearch calls (standard) for Bayt/Indeed/GulfTalent/Naukrigulf/Sabbar snippets, Nord Anglia, Aldar, Qatar MoE/Kawader, Jordan NGOs, Kuwait/Bahrain/Oman centres.",
+ "sites": [
+  "LinkedIn",
+  "TES",
+  "Teach Away",
+  "Akhtaboot",
+  "careers.moe.gov.ae",
+  "Bayt (snippets)",
+  "Indeed (snippets)",
+  "GulfTalent (snippets)",
+  "Naukrigulf (snippets)",
+  "Sabbar (snippets)",
+  "Nord Anglia (snippets)",
+  "Aldar Education (snippets)",
+  "Qatar MoE / Kawader (snippets)",
+  "UNICEF/UN Talent (snippets)"
+ ],
+ "keywords_used": [
+  "special education",
+  "SEN teacher",
+  "SENCO",
+  "inclusion",
+  "learning support",
+  "autism",
+  "shadow teacher",
+  "behavior therapist",
+  "learning disabilities",
+  "تربية خاصة",
+  "special needs",
+  "special educational needs",
+  "Director of SEN",
+  "teacher trainer",
+  "inclusive education specialist",
+  "مطلوب أخصائي تربية خاصة",
+  "وظائف معلم تربية خاصة قطر",
+  "people of determination"
+ ]
+}

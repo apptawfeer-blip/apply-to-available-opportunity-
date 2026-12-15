@@ -1,0 +1,17 @@
+{
+ "agent": 1,
+ "date": "2026-12-15",
+ "notes": [
+  "Blocked: LinkedIn job view pages (ae/qa.linkedin.com) and jobs-guest jobPosting after first call (JS challenge); staff.cranleigh.ae (DNS); teachaway.com via curl (WebFetch works); careers.moe.gov.ae search is JS-rendered (job pages via curl work).",
+  "LinkedIn 14 days: only new SEN item = ISP 'Special Education/Inclusion Teacher' Dubai (14/12). All other SEN hits are in known_orgs. Excluded: Aldar 'Inclusion Assistant - Abdulla Bin Otaiba Charter School - UAEN' (UAE nationals only, 15/12); Arbor 'Learning Support Assistant - English Language Learner' (EAL, not SEN); Arbor 'Eco LSA' (not SEN); Jobgether RBT (remote/US); Jordan River Foundation Case Manager Aqaba (social work).",
+  "TES: new Gulf SEN postings Cranleigh AD Teacher of Inclusion (2368313), Harrow AD Director of Inclusion (2356717), TES Kuwait Head of Learning Support (2368654), DESC SENCo (2367169). Repton AD Inclusion Teacher, Sheffield SEN maternity cover, KES - known. TES country browse pages for special needs (Qatar/Saudi/Kuwait/International) show 0 results; TES pagination via page= does not work in WebFetch.",
+  "Teach Away special-education category: only Al Shomoukh (Oman) SEN Teacher 14/12 and Aldar Al Danah SEN Teacher 13/12 - both known. Learning-support category: nothing in region.",
+  "Akhtaboot (7 countries): no SEN roles. Jordan: Ahliyyah & Mutran hiring many MYP/PYP teachers and a Speech & Language Therapist (not SEN teacher); IMC psychologists (not fit).",
+  "careers.moe.gov.ae: Special Education Specialist 1100018869, Senior SpEd Specialist 1100018875, Senior Inclusion Specialist 1100018620, Braille Specialist 1100020590 - all closed/expired.",
+  "Nord Anglia: 'Director of SEN' Qatar (Compass/NAISAK) is from Dec 2025 - old, not reported. No current Nord Anglia Gulf SEN roles found.",
+  "Qatar MoE: no new tawtheef SEN posts; Kawader list (marhaba.qa, Sept 2026) mentions special education teacher roles via Kawader - government-sector, details/closing dates unknown.",
+  "Lead (unverified): Human Development Company (شركة التنمية البشرية, Riyadh, disability rehab/day-care) 'Special Education Specialist / اخصائي تربية خاصة' in many Saudi cities on sabbar.com (ids 891c6bd0..., 57db9b60..., 7e79b4c6...) - host blocked, no dates; one snippet requires GOSI registration or sponsorship transfer (likely Saudi/resident only). Check via Chrome.",
+  "Lead (unverified): kuwait.tanqeeb.com/jobs/view/20608229 'Learning & Behavioral Specialist' Kuwait - host blocked, date unknown.",
+  "Jordan NGOs (UNICEF/HI/UNRWA): no open inclusive-education/teacher-trainer posts found."
+ ]
+}
