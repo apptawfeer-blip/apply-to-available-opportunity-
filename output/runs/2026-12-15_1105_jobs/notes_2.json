@@ -1,0 +1,15 @@
+{
+ "agent": 2,
+ "date": "2026-12-15",
+ "notes": [
+  "URGENT: Sherborne Qatar Therapy Assistant - Qetaf closes 2026-12-25 (Schrole web apply + covering letter). Cranleigh Abu Dhabi Teacher of Inclusion closes 2027-01-02 (rolling). RLS Arabic LSA closes 2027-01-08.",
+  "No job today has an apply email; all 5 are web-apply.",
+  "Taaleem: next scan should start at 1100022228 (latest live ID 1100022227, posted 2026-12-15). Many IDs in 1100022160-1100022330 redirect to file-not-found (unpublished/closed).",
+  "Akhtaboot: /en/<country>/jobs?page=N and .rss now return generic pages; the working route is /en/jobs/search?page=N&per_page=25&search[query]=<kw>. Results are mostly irrelevant NGO jobs.",
+  "Seek Teachers site is migrating (jobs not available).",
+  "Blocked hosts today: gulftalent.com (403 curl+WebFetch), irex.applytojob.com, mncjobsgulf.com, naukrigulf, sabbar, topschooljobs.org, muom.odoo.com. Previously blocked still apply (bayt, indeed, linkedin, tanqeeb, expat.com, applyjobs.spac.gov.jo, hcd.gov.jo, jobs.unicef.org).",
+  "Unverified leads: GulfTalent 662005 GEMS Special Education Teacher Dubai and 662012 Inclusion Teacher UAE (blocked, may be already-known GEMS posts); IREX 'Inclusive Education Consultant' Jordan (10+ yrs, USAID-era, probably old); Bayt 'Learning Support Coordinator' Amman 71844761 (undated, blocked); Center for People with Disabilities Doha Shadow Teacher on mncjobsgulf (blocked, undated; org known); Dhofar University Lecturer CS Hearing-Impaired Programme (not SpEd lecturer, aggregator only).",
+  "Known/excluded today: Awsaj English+SpEd, QAK LST, Al Jazeera LST, Repton Abu Dhabi Inclusion, Aldenham Head of SENCo, Reigate Deputy SENDCo, King's College Riyadh EYFS Intervention, Muscat Intl Teacher of Inclusion, Sharjah English School x2, DBS Emirates Hills LSA, GEMS Cambridge temp SEN, Hamilton.",
+  "Saudi, Oman, Bahrain, Jordan: no new fitting verifiable vacancy today."
+ ]
+}
