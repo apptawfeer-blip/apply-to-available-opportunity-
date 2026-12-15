@@ -452,7 +452,35 @@
   "u:gulftalent.com/qatar/jobs/sen-teacher-633696": "2026-12-14",
   "u:gulftalent.com/qatar/jobs/secondary-sen-teacher-630151": "2026-12-14",
   "t2:secondary sen teacher|qatar|compass": "2026-12-14",
-  "t:compass doha|secondary sen teacher|qatar": "2026-12-14"
+  "t:compass doha|secondary sen teacher|qatar": "2026-12-14",
+  "t:schools partnership isp referred to as nis in ad likely nibras dubai|special education inclusion teacher|uae": "2026-12-15",
+  "li:4501249602": "2026-12-15",
+  "t2:special education inclusion teacher|uae|partnership": "2026-12-15",
+  "u:ae.linkedin.com/jobs/view/special-education-inclusion-teacher-at-international-schools-partnership-limited-4501249602": "2026-12-15",
+  "t2:teacher of inclusion august 2027|uae|cranleigh": "2026-12-15",
+  "u:tes.com/jobs/vacancy/teacher-of-inclusion-august-2027-abu-dhabi-united-arab-emirates-2368313": "2026-12-15",
+  "t:cranleigh abu dhabi|teacher of inclusion august 2027|uae": "2026-12-15",
+  "t:english tes kuwait|head of learning support|kuwait": "2026-12-15",
+  "t2:head of learning support|kuwait|english": "2026-12-15",
+  "u:tes.com/jobs/vacancy/head-of-learning-support-kuwait-2368654": "2026-12-15",
+  "t:harrow abu dhabi taaleem|director of inclusion august 2027|uae": "2026-12-15",
+  "u:tes.com/jobs/vacancy/director-of-inclusion-august-2027-united-arab-emirates-2356717": "2026-12-15",
+  "t2:director of inclusion august 2027|uae|harrow": "2026-12-15",
+  "t2:special educational needs coordinator senco|uae|dubai": "2026-12-15",
+  "t:dubai english speaking college desc|special educational needs coordinator senco|uae": "2026-12-15",
+  "u:tes.com/jobs/vacancy/special-educational-needs-coordinator-senco-united-arab-emirates-2367169": "2026-12-15",
+  "u:tes.com/jobs/vacancy/arabic-speaking-learning-support-assistant-classroom-based-united-arab-emirates-2306129": "2026-12-15",
+  "t2:arabic speaking learning support assistant classroom based|uae|rashid": "2026-12-15",
+  "t:rashid latifa schools establishment rls|arabic speaking learning support assistant classroom based|uae": "2026-12-15",
+  "u:tes.com/jobs/vacancy/therapy-assistant-qetaf-qatar-2368175": "2026-12-15",
+  "t:sherborne qatar sherborne qatar schools qetaf provision|therapy assistant qetaf|qatar": "2026-12-15",
+  "t2:therapy assistant qetaf|qatar|sherborne": "2026-12-15",
+  "u:arabic.naukrigulf.com/sen-teacher-jobs-in-qatar-in-united-school-international-the-pearl-island-2-to-6-years-n-cd-20010268-jid-081225500573": "2026-12-15",
+  "t:united pearl island|sen teacher|qatar": "2026-12-15",
+  "t2:sen teacher|qatar|united": "2026-12-15",
+  "u:muom.odoo.com/jobs/detail/special-education-specialist-ses-255": "2026-12-15",
+  "t:muscat university|special education specialist ses|oman": "2026-12-15",
+  "t2:special education specialist ses|oman|muscat": "2026-12-15"
  },
  "jobs": [
   {
@@ -1653,6 +1681,78 @@
    "org": "Compass International School Doha",
    "country": "Qatar",
    "url": "https://www.gulftalent.com/qatar/jobs/secondary-sen-teacher-630151",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Special Education/Inclusion Teacher",
+   "org": "International Schools Partnership (ISP) - school referred to as 'NIS' in the ad (likely Nibras International School, Dubai)",
+   "country": "UAE",
+   "url": "https://ae.linkedin.com/jobs/view/special-education-inclusion-teacher-at-international-schools-partnership-limited-4501249602",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Teacher of Inclusion - August 2027",
+   "org": "Cranleigh Abu Dhabi",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/teacher-of-inclusion-august-2027-abu-dhabi-united-arab-emirates-2368313",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Head of Learning Support",
+   "org": "The English School (TES), Kuwait",
+   "country": "Kuwait",
+   "url": "https://www.tes.com/jobs/vacancy/head-of-learning-support-kuwait-2368654",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Director of Inclusion - August 2027",
+   "org": "Harrow International School Abu Dhabi (Taaleem)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/director-of-inclusion-august-2027-united-arab-emirates-2356717",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Special Educational Needs Coordinator (SENCo)",
+   "org": "Dubai English Speaking School - College (DESC)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/special-educational-needs-coordinator-senco-united-arab-emirates-2367169",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Arabic Speaking Learning Support Assistant - Classroom Based",
+   "org": "Rashid & Latifa Schools Establishment (RLS)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/arabic-speaking-learning-support-assistant-classroom-based-united-arab-emirates-2306129",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Therapy Assistant - Qetaf",
+   "org": "Sherborne School Qatar (Sherborne Qatar Schools) - Qetaf provision",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/therapy-assistant-qetaf-qatar-2368175",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "SEN Teacher",
+   "org": "United School International - The Pearl Island",
+   "country": "Qatar",
+   "url": "https://arabic.naukrigulf.com/sen-teacher-jobs-in-qatar-in-united-school-international-the-pearl-island-2-to-6-years-n-cd-20010268-jid-081225500573",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Special Education Specialist (SES)",
+   "org": "Muscat University",
+   "country": "Oman",
+   "url": "https://muom.odoo.com/jobs/detail/special-education-specialist-ses-255",
    "method": "website"
   }
  ]
