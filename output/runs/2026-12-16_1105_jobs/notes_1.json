@@ -1,0 +1,16 @@
+{
+ "agent": 1,
+ "date": "2026-12-16",
+ "notes": [
+  "Only 1 new item: LEAMS Education 'Head of Inclusion' Dubai (LinkedIn 14/12) - details unverified (jobPosting blocked).",
+  "LinkedIn: search API hit the JS challenge on ~23 of 49 queries; a single retry with 12 s gaps recovered most; jobPosting/<id> blocked from the first call today. ae.linkedin.com not resolvable via WebFetch.",
+  "LinkedIn other SEN hits last 3 days all known (ISP Dubai SpEd/Inclusion, Aldar UAEN Inclusion Assistant - UAE nationals only, UDST Head Accessibility). Not fit: Everhires 'Vice Principal - Pastoral Care' Jeddah; GEMS Doha School Counsellor; Cultivay Center pre-school teacher Jeddah.",
+  "TES: no new Gulf/Jordan SEN postings beyond known (DESC SENCo, Jumeirah College Head of Inclusion, Harrow AD Director of Inclusion, Sheffield mat cover, Dar Al Marefa PYP Inclusion, Arcadia SEN TA, Reigate Deputy SENDCo, KCR EYFS Intervention, Sherborne Qetaf Therapy Assistant, Awsaj English+SpEd). TES location filter is ignored; put the country in the keywords.",
+  "Teach Away: region SEN listings only Al Shomoukh (Oman) and Aldar Al Danah - both known. Country pages list very few jobs (0-4 each).",
+  "Akhtaboot: no SEN roles in Jordan/Gulf; Arabic queries return an empty 182-byte page.",
+  "Blocked hosts today: careers.nordangliaeducation.com, iqraeducation.recruiterbox.com, jobs.unicef.org, expat.com, edarabia.com, careers.sabis.net (plus the usual list).",
+  "Nord Anglia: no current Gulf SEN roles found in snippets (only 2025 / early-2026 Dubai/Abu Dhabi ads).",
+  "Qatar MoE: no new tawtheef notice; Kawader list (Sept 2026, marhaba.qa) still the only government lead.",
+  "Leads, old or unverified (not reported): HOPE Qatar 'Bilingual Special Education Teacher' (qureos id 1769202730150 = Jan 2026, needs 3 yrs + Arabic/English); UNICEF 'Equity, Disability, Gender and Inclusion in Education Consultant' COE Amman remote #594340 (jobs.unicef.org blocked, no dates seen, likely needs international consultancy profile); Amman Baccalaureate School 'Head of Additional Education Needs Department' (TES, apply-by 2026 - expired); Edvectus Kuwait SEN homeroom (naukrigulf jid 040626 = June 2026); Sharjah Education Academy / Al Ain University special education professor roles need a PhD."
+ ]
+}

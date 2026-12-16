@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-16",
+ "agent": 1,
+ "method": "LinkedIn guest API (7 countries x 7 keywords, last 3 days, 5-12 s gaps; 23 queries hit the JS challenge first time, retried once with 12 s gaps); TES via WebFetch (keyword searches: inclusion UAE, special educational needs, learning support Qatar, SEN teacher Saudi Arabia, inclusion teacher Dubai, special needs Kuwait Bahrain Oman); Teach Away country listings via curl (7 countries) + special-education category via WebFetch; Akhtaboot curl (6 English queries; Arabic queries return empty); ~22 WebSearch calls (standard) for Bayt/Indeed/GulfTalent/Naukrigulf/Sabbar snippets, Nord Anglia, Aldar, Qatar MoE/Kawader, universities, Jordan NGOs, autism centres, Kuwait/Qatar centres.",
+ "sites": [
+  "LinkedIn",
+  "TES",
+  "Teach Away",
+  "Akhtaboot",
+  "Bayt (snippets)",
+  "Indeed (snippets - none returned)",
+  "GulfTalent (snippets)",
+  "Naukrigulf (snippets)",
+  "Sabbar (snippets)",
+  "Nord Anglia (snippets; careers site blocked)",
+  "Aldar Education (LinkedIn + snippets)",
+  "Qatar MoE / Kawader (snippets)",
+  "UNICEF/IREX/HI (snippets)"
+ ],
+ "keywords_used": [
+  "special education",
+  "SEN teacher",
+  "inclusion teacher",
+  "learning support",
+  "autism",
+  "SENCO",
+  "shadow teacher",
+  "special educational needs",
+  "special needs",
+  "behavior therapist",
+  "special educator",
+  "lecturer special education",
+  "assistant professor special education",
+  "inclusive education specialist",
+  "teacher trainer",
+  "معلم تربية خاصة",
+  "معلمة ظل",
+  "مطلوب أخصائي تربية خاصة"
+ ],
+ "counts": {
+  "linkedin_new_sen_cards_last3days": 1,
+  "tes_new_gulf_sen": 0,
+  "teachaway_new_region_sen": 0,
+  "akhtaboot_sen": 0,
+  "reported": 1
+ }
+}
