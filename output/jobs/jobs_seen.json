@@ -480,7 +480,23 @@
   "t2:sen teacher|qatar|united": "2026-12-15",
   "u:muom.odoo.com/jobs/detail/special-education-specialist-ses-255": "2026-12-15",
   "t:muscat university|special education specialist ses|oman": "2026-12-15",
-  "t2:special education specialist ses|oman|muscat": "2026-12-15"
+  "t2:special education specialist ses|oman|muscat": "2026-12-15",
+  "t:leams education leams education services gamma holdings british curriculum and cbse schools in dubai|head of inclusion|uae": "2026-12-16",
+  "u:ae.linkedin.com/jobs/view/head-of-inclusion-at-leams-education-4501936875": "2026-12-16",
+  "t2:head of inclusion|uae|leams": "2026-12-16",
+  "li:4501936875": "2026-12-16",
+  "u:tes.com/jobs/vacancy/1-1-learning-support-assistant-august-2027-dubai-2366887": "2026-12-16",
+  "t:ranches primary cognita|1 1 learning support assistant august 2027|uae": "2026-12-16",
+  "t2:1 1 learning support assistant august 2027|uae|ranches": "2026-12-16",
+  "t:horizon english town square cognita|inclusion teacher secondary august 2027|uae": "2026-12-16",
+  "t2:inclusion teacher secondary august 2027|uae|horizon": "2026-12-16",
+  "u:tes.com/jobs/vacancy/inclusion-teacher-secondary-august-2027-dubai-uae-2350682": "2026-12-16",
+  "u:tes.com/jobs/vacancy/learning-support-assistant-classroom-based-august-2027-united-arab-emirates-2262832": "2026-12-16",
+  "t2:learning support assistant classroom based august 2027|uae|rashid": "2026-12-16",
+  "t:rashid latifa schools establishment rls|learning support assistant classroom based august 2027|uae": "2026-12-16",
+  "u:edarabia.com/english-teacher-international-school-choueifat-muscat-oman": "2026-12-16",
+  "t:of choueifat muscat sabis|sabis learning support teacher|oman": "2026-12-16",
+  "t2:sabis learning support teacher|oman|choueifat": "2026-12-16"
  },
  "jobs": [
   {
@@ -1753,6 +1769,46 @@
    "org": "Muscat University",
    "country": "Oman",
    "url": "https://muom.odoo.com/jobs/detail/special-education-specialist-ses-255",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Head of Inclusion",
+   "org": "LEAMS Education (LEAMS Education Services / Gamma Holdings - British curriculum and CBSE schools in Dubai)",
+   "country": "UAE",
+   "url": "https://ae.linkedin.com/jobs/view/head-of-inclusion-at-leams-education-4501936875",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "1:1 Learning Support Assistant - August 2027",
+   "org": "Ranches Primary School (Cognita)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/1-1-learning-support-assistant-august-2027-dubai-2366887",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Inclusion Teacher - Secondary - August 2027",
+   "org": "Horizon English School Town Square (Cognita)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-secondary-august-2027-dubai-uae-2350682",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Learning Support Assistant - Classroom Based (August 2027)",
+   "org": "Rashid & Latifa Schools Establishment (RLS)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-assistant-classroom-based-august-2027-united-arab-emirates-2262832",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "SABIS Learning Support Teacher",
+   "org": "The International School of Choueifat - Muscat (SABIS)",
+   "country": "Oman",
+   "url": "https://www.edarabia.com/english-teacher-international-school-choueifat-muscat-oman/",
    "method": "website"
   }
  ]
