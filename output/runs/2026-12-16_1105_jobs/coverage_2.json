@@ -1,0 +1,131 @@
+{
+ "date": "2026-12-16",
+ "agent": 2,
+ "recency": "posted since ~2026-12-02 or still open (recency_days 14)",
+ "method": "Tes: new working route - curl https://www.tes.com/jobs/search?keywords=<kw>&sort=date and parse __NEXT_DATA__ initialData.jobs (gives employer, location, advert start/close dates); 57 date-sorted keyword searches (all EN titles/skills + place words for all 7 countries) -> 512 unique jobs, filtered to Gulf/Jordan + SEN titles; dedup against known_orgs.txt. Taaleem careers ID scan 1100022100-1100022600 (JSON-LD). TeachAway country pages (7 countries x 4 pages). Akhtaboot keyword search (15 EN/AR keywords). GEMS careers (Bayt) page check. 19 WebSearch queries (GulfTalent x2, Qatar Foundation, Saudi cultural attache Oman and Jordan, Indeed Qatar/UAE, Kuwait Arabic, Bahrain, Jordan Amman, SeekTeachers, autism centres Qatar, SpEd university lecturer, shadow teacher/LSA Doha, Arabic Qatar, Saudi autism centres Arabic, Oman Muscat, LinkedIn Kuwait/Qatar, inclusive education NGO Jordan).",
+ "keywords_used": [
+  "Special Education Teacher",
+  "SEN Teacher",
+  "SEND Teacher",
+  "Learning Support Teacher",
+  "Inclusion Teacher",
+  "Resource Room Teacher",
+  "Learning Disabilities Specialist",
+  "Autism Teacher",
+  "ASD Teacher",
+  "Shadow Teacher",
+  "Learning Support Assistant (LSA)",
+  "Inclusion Coordinator",
+  "Inclusion Lead",
+  "SENCO",
+  "Head of Inclusion",
+  "Head of Learning Support",
+  "Student Support Services Coordinator",
+  "Special Education Specialist",
+  "Educational Diagnostician",
+  "Assessment Specialist",
+  "Behavior Specialist",
+  "Behavior Interventionist",
+  "Early Intervention Specialist",
+  "Lecturer in Special Education",
+  "Assistant Lecturer",
+  "Teacher Trainer",
+  "Educational Trainer",
+  "Instructional Coach",
+  "معلم تربية خاصة",
+  "أخصائي تربية خاصة",
+  "معلم غرفة مصادر",
+  "منسق تعليم دامج",
+  "منسق الدمج",
+  "معلم صعوبات تعلم",
+  "معلم توحد",
+  "أخصائي توحد",
+  "معلم ظل",
+  "مدرب تربوي",
+  "محاضر تربية خاصة",
+  "عضو هيئة تدريس",
+  "أخصائي تعديل سلوك",
+  "أخصائي تقييم وتشخيص",
+  "مركز تأهيل",
+  "IEP",
+  "Individualized Education Plan",
+  "Inclusive Education",
+  "SEN",
+  "SEND",
+  "Learning Disabilities",
+  "Autism Spectrum Disorder",
+  "ADHD",
+  "Intellectual Disability",
+  "Behavior Modification",
+  "Differentiated Instruction",
+  "Assessment and Diagnosis",
+  "Progress Monitoring",
+  "Resource Room",
+  "Multidisciplinary Team",
+  "Parent Communication",
+  "Teacher Training",
+  "Shadow Teaching",
+  "Early Intervention",
+  "\"Special Education\" OR SEN OR SEND teacher",
+  "\"Inclusion Coordinator\" OR SENCO",
+  "\"Learning Support\" AND (Dubai OR Qatar OR Riyadh)",
+  "Lecturer \"Special Education\"",
+  "وظائف قطر",
+  "وظائف الإمارات معلمين",
+  "وظائف السعودية تربية خاصة",
+  "وظائف الكويت معلمين",
+  "وظائف عمان معلمين",
+  "وظائف البحرين",
+  "وظائف الأردن تربية خاصة",
+  "مطلوب معلم تربية خاصة",
+  "مطلوب معلمة ظل"
+ ],
+ "sites": [
+  {
+   "name": "GulfTalent",
+   "status": "blocked",
+   "detail": "403 via curl. Snippets only: 662005 SpEd Teacher Dubai (GEMS, seen yesterday), 661190/661571 3-month SEN Jan 2027 (GEMS Cambridge, known), 643600 inclusion teacher (old). Nothing new verifiable."
+  },
+  {
+   "name": "Akhtaboot",
+   "status": "ok (no result)",
+   "detail": "/en/jobs/search returns the same generic NGO/medical list for every keyword (query ignored). Only education posts: Ahliyyah & Mutran PYP/MYP teachers and Counselor (167871) - no SEN role."
+  },
+  {
+   "name": "Seek Teachers",
+   "status": "down",
+   "detail": "Still migrating; no SeekTeachers results in search."
+  },
+  {
+   "name": "Taaleem",
+   "status": "ok (no new SEN)",
+   "detail": "IDs 1100022100-1100022600 scanned. Only new live IDs: 1100022226 Receptionist (2026-12-16), 1100022227 Male Islamic Teacher (2026-12-15). Nothing above 1100022227. Next start: 1100022228."
+  },
+  {
+   "name": "Qatar Foundation",
+   "status": "no new",
+   "detail": "Tes shows only known QF posts (QAK LST 2368008, Awsaj English+SpEd 2367613). TeachAway QF autism/LS posts are closed (2025/early 2026)."
+  },
+  {
+   "name": "Indeed Gulf",
+   "status": "blocked",
+   "detail": "No Indeed listings returned by search; site blocked."
+  },
+  {
+   "name": "Saudi cultural attache (Amman/Muscat)",
+   "status": "no result",
+   "detail": "No 2026 contracting announcement for special education faculty found."
+  },
+  {
+   "name": "Tes",
+   "status": "ok",
+   "detail": "3 new (Ranches Primary 1:1 LSA, Horizon English School Town Square Inclusion Teacher, RLS LSA classroom-based). Rest of Gulf SEN posts in last 14 days already in known_orgs."
+  },
+  {
+   "name": "TeachAway",
+   "status": "ok (no new)",
+   "detail": "Only Gulf SEN post: Al Shomoukh SEN Teacher Muscat (2026-12-14) - already known."
+  }
+ ],
+ "results_count": 3
+}

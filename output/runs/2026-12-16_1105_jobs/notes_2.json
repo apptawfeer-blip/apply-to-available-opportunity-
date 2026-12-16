@@ -1,0 +1,14 @@
+{
+ "agent": 2,
+ "date": "2026-12-16",
+ "notes": [
+  "No job today has an apply email; all 3 are web-apply (Tes/Schrole or Jotform). Nearest deadline: RLS LSA 2027-01-08; Ranches 1:1 LSA 2027-01-30; Horizon Town Square Inclusion Teacher 2027-01-31.",
+  "Taaleem: next scan should start at 1100022228 (latest live ID 1100022226/1100022227; nothing published above 1100022227 as of 2026-12-16).",
+  "Tes tip (new, works with curl): https://www.tes.com/jobs/search?keywords=<kw>&sort=date returns the 20 newest matches; parse <script id=__NEXT_DATA__> props.pageProps.initialData.jobs for employer, displayLocation, advert.startDate (posted) and application.closeDate. &page=N and &locations= are ignored server-side; /jobs/browse/<country> works but is relevance-sorted, page 1 only.",
+  "Checked and skipped: GEMS Royal Dubai Secondary SENDCo/ELL Coordinator (Tes 2362460) - GEMS careers page says closed/expired, and needs QTS; The Scholars School Head of Inclusion & SENCO (Tes 2363640) - UAE-based candidates only + QTS; American School of Dubai School Psychologist - psychologist role.",
+  "Unverified/blocked leads: UNICEF Equity, Disability, Gender and Inclusion in Education Consultant (job 594340, Amman/remote, 8+ yrs international disability-inclusive education - probably above his profile; jobs.unicef.org blocked); Nadeen School Bahrain Learning Support Teacher (naukrigulf, Aug 2026 start, blocked); ASQ International SEN Class Teacher Bahrain special school (naukrigulf, blocked, undated); Al Ain University Assistant/Associate Professor Special Education (naukrigulf jid 161225..., likely Dec 2025, blocked, also needs PhD); Saudi autism centres on wdeftksa (Saudi nationality usually required).",
+  "Blocked hosts today: gulftalent.com, aau.ac.ae, eteach.com, arkis.edu.bh, app.qureos.com, careers.nordangliaeducation.com, bbs.edu.kw, iqraeducation.recruiterbox.com, careers.sabis.net, expat.com, edarabia.com (plus previously blocked bayt, indeed, linkedin, naukrigulf, tanqeeb, jobs.unicef.org).",
+  "Known/excluded today (already in known_orgs): Sherborne Qetaf Therapy Assistant, Cranleigh Teacher of Inclusion, TES Kuwait Head of LS, Harrow AD Director of Inclusion, Jumeirah College Head of Inclusion, Hamilton Inclusion Teacher, QAK LST, Awsaj, King's College Riyadh, Repton AD/Al Barsha, DESC SENCo, Dar Al Marefa, Sharjah English School, Jumeira Bacc SENCO, Scholars Inclusion Support Teacher, Reigate Deputy SENDCo, Queen Elizabeth's Inclusion TA, Al Rabeeh SENDCO, Al Shomoukh SEN Teacher, IAA Deputy Principal Wellbeing.",
+  "Saudi, Kuwait (new), Oman, Bahrain, Jordan, Qatar (new): no new fitting verifiable vacancy today."
+ ]
+}
