@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-16",
+ "agent": 3,
+ "recency": "posted since ~2026-12-02 or still open (14 days)",
+ "method": "LinkedIn guest API search (curl, browser UA, 6-9 s gaps + 12 s retry; f_TPR=r604800 for the first 24 queries, r1209600 for the rest): 34 queries - special education x Qatar/UAE/Saudi/Kuwait/Bahrain/Oman/Jordan (geoId=103710677), special needs x Kuwait/UAE/Bahrain/Jordan, learning support x UAE/Qatar/Saudi/Kuwait/Oman/Bahrain, inclusion x Qatar/Saudi/Kuwait/Oman, inclusion teacher UAE, SEN teacher UAE, SEN Qatar, SENCO x Middle East/UAE/Qatar, shadow teacher x UAE/Qatar, ABA UAE, autism x UAE/Saudi, behavior Saudi, behaviour UAE, special educator UAE, special education teacher Saudi, special education lecturer Middle East, inclusive education Jordan, teacher trainer Jordan, 'تربية خاصة' Saudi + Jordan. 429 on: SEN Qatar, SENCO UAE, SENCO Qatar, inclusion Saudi, teacher trainer Jordan, 'تربية خاصة' Saudi (learning support Saudi and ABA UAE succeeded on retry). jobs-guest jobPosting/<id> returned a JS challenge page today; the public www.linkedin.com/jobs/view/<id> page via curl worked for details. TES via WebFetch: subject browse pages special-educational-needs-{united-arab-emirates,saudi-arabia,qatar,kuwait}, special-needs-{united-arab-emirates,international}, special-education-united-arab-emirates, learning-support-{united-arab-emirates,qatar,saudi-arabia,kuwait,oman,bahrain,abu-dhabi}, special-needs-learning-support-dubai, sendco-united-arab-emirates - all 0 results except learning-support-qatar (2 known); united-arab-emirates main page (1,405 jobs, only Harrow AD Director of Inclusion relevant, known); keyword search 'inclusion' (location ignored, only known Harrow/Jumeirah College for UAE). SEK Qatar Teamtailor (curl): only PYP Homeroom Teacher. GEMS careers: job page JB5491082 (closed); keyword search results are JS-rendered (no listings returned). UAE MoE careers: 3 job pages (1100018875, 1100018620 expired; 1100008867 open/unlimited but already known). 20 WebSearch calls (EN+AR).",
+ "keywords_used": [
+  "Special Education Teacher", "SEN Teacher", "SEND Teacher", "Learning Support Teacher", "Inclusion Teacher", "SENCO",
+  "Autism Teacher", "Shadow Teacher", "Behavior Specialist", "Teacher Trainer", "Lecturer in Special Education",
+  "Special Education Specialist", "Inclusive Education", "ABA", "special educator", "special needs",
+  "معلم تربية خاصة", "أخصائي تربية خاصة", "تربية خاصة", "مركز توحد"
+ ],
+ "sites": {
+  "Naukrigulf": "blocked; snippets only - every jid seen decodes to 2025 or early-mid 2026 (e.g. Arbor Inclusion 261225, MoE SpEd 111225, Al Ain Univ 161225, Teach Away 271125, Edvectus Oman/Bahrain 040626, Tawteen 010626) = stale",
+  "TES": "reachable but SEN/learning-support subject filters return 0 for UAE/Saudi/Kuwait/Oman/Bahrain today (looks like a TES filter fault, not an empty market); Qatar learning-support page works (2 known). No new vacancies",
+  "SEK International School Qatar": "reachable; only PYP Homeroom Teacher (not SEN)",
+  "GEMS Education": "job pages reachable, search listing JS-only; GEMS Al Barsha National 'Inclusion Teacher - January 2027' JB5491082 expired 05/12/2026",
+  "UAE MoE": "job pages reachable; no open SEN posting found apart from known 'Assistant Teacher for Special Classes'",
+  "LinkedIn": "reachable with 429s; all SEN hits already in known_orgs except LEAMS Head of Inclusion (excluded - must already be in UAE, CBSE experience)",
+  "Google Jobs via WebSearch": "20 searches; no further verifiable new vacancies"
+ },
+ "found_count": 0
+}

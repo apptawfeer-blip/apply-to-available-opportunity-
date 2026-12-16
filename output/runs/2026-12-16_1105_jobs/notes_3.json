@@ -1,0 +1,33 @@
+{
+ "agent": 3,
+ "date": "2026-12-16",
+ "blocked_hosts": [
+  "naukrigulf.com (snippets only)", "gulftalent.com", "bayt.com", "jobxdubai.com", "pravasinewsdaily.com",
+  "ae.linkedin.com (WebFetch DNS) - use www.linkedin.com via curl instead", "jobs.uaeu.ac.ae", "bbs.edu.kw",
+  "careers.nordangliaeducation.com", "app.qureos.com", "eteach.com", "aau.ac.ae", "arkis.edu.bh", "expat.com", "edarabia.com", "careers.sabis.net"
+ ],
+ "reachable_hosts": [
+  "LinkedIn jobs-guest search API (429 on ~1/6 calls even with 9 s gaps)",
+  "www.linkedin.com/jobs/view/<id> via curl (full description, posted-time-ago, applicants) - jobs-guest jobPosting/<id> returned a JS challenge today",
+  "www.tes.com via WebFetch (but subject filters broken for most Gulf countries today)",
+  "sekqatar.teamtailor.com", "careers.gemseducation.com job pages", "careers.moe.gov.ae job pages"
+ ],
+ "excluded_not_fit_or_closed": [
+  "LEAMS Education - Head of Inclusion, CBSE school Dubai (LinkedIn 4501936875, https://www.linkedin.com/jobs/view/head-of-inclusion-at-leams-education-4501936875, posted 14/12, 45 applicants) - 'Must be currently available in the UAE and available to join by January 2027', proven CBSE inclusion experience, UAE SENCO leadership preferred, no distance/open-university degrees. Amer is not in the UAE and has no CBSE experience -> not eligible",
+  "GEMS Al Barsha National School - Inclusion Teacher January 2027 (GEMS JB5491082 / LinkedIn 4474689999) - expired 05/12/2026, 200+ applicants",
+  "UAE MoE Special Education Senior Specialist 1100018875 (exp 28/06/2026) and Senior Inclusion Education Specialist 1100018620 (exp 13/06/2026) - closed",
+  "Aldar 'Inclusion Assistant - Abdulla Bin Otaiba - UAEN' - UAE nationals only",
+  "Naukrigulf snippets all stale (2025 / early-mid 2026 jids)",
+  "LinkedIn SEN hits already in known_orgs: ISP Dubai SpEd/Inclusion, Arbor (LSA 1:1, Eco LSA), Aldar (Head-Inclusion, Alrayana, Yas American), GEMS Secondary Inclusion + Director of Inclusion AD + Fujairah LSA, Fortes (Sunmarke, Regent LSAs), Al Sahraa Baniyas, Ambassador Dubai, Waad Academy SpEd + Shadow, Modern Montessori LS Teacher, Zayed Univ, UDST, Abu Dhabi Univ ABA",
+  "Non-SEN roles seen: Arbor 'Learning Support Assistant - English Language Learner' (EAL), Hayat Universal 'BC Program Teacher' (British Columbia curriculum), Waad 'Teacher Assistant', Modern Montessori 'Expression of Interest - Academic Teaching 2027/28', Tiger Group 'Early Years Teacher - Specialist & Enrichment'"
+ ],
+ "leads_unverified_need_open_hosts": [
+  "Al-Bayan Bilingual School Kuwait - Elementary School Learning Support Specialist SY2027-2028 (news article pravasinewsdaily 27/11 per search snippet; the Middle School one is already known) - check bbs.edu.kw careers in Chrome",
+  "GEMS Wellington Dubai Hills - Inclusion Teacher from January 2027 (GulfTalent snippet, undated) - check GEMS careers in Chrome",
+  "GEMS International School Dubai Hills - Primary Inclusion Teacher January 2027 (GulfTalent 639587 / jobxdubai li-4470013177, undated; LinkedIn page blocked) - check",
+  "Dubai Autism Center Special Educator / ABA Therapist (betterteam, undated) - org already known",
+  "World Vision Jordan - Inclusive Education Coordinator (Naukrigulf jid 201125 = 20/11/2025, likely stale)",
+  "Carried over: Apple School Dubai SEN Teacher (Bayt 75255042), GEMS World Academy Alternative Pathway (SEND) Jan 2027"
+ ],
+ "observations": "No new verified vacancies today. LinkedIn Gulf SEN results are now almost fully covered by known_orgs; the only new one (LEAMS Head of Inclusion) requires candidates already in the UAE. TES subject-filter pages return 0 for UAE/Saudi/Kuwait/Oman/Bahrain - re-test tomorrow or use Chrome on the user's machine. GulfTalent/Bayt/jobxdubai (blocked here) carry several undated GEMS January 2027 inclusion roles worth checking from Chrome."
+}
