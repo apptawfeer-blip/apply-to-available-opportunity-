@@ -1,0 +1,28 @@
+{
+ "agent": 4,
+ "date": "2026-12-16",
+ "result": "0 verified new postings. 1 unverified new lead: ISC Muscat (SABIS) Learning Support Teacher (Edarabia, ~13/12/2026). UAE MOE: no new special-education posting; only 1100008867 open (known). Zero social-media posts.",
+ "new_useful_source": "careers.moe.gov.ae/en/uae/jobs/x-<numeric id>/ opens any MOE job by id; newest special-ed id seen is 1100020590. Future runs can scan ids above that.",
+ "skipped_as_stale_or_closed_or_ineligible": [
+  "Already known: Kuwait English School Special Education Teacher Aug 2027 (pravasinewsdaily 08/12/2026), Canadian School Bahrain (deadline 30/12/2026), Al Shomoukh Muscat SEN, Muscat International School Teacher of Inclusion, Muscat University SES, United School International SEN Teacher",
+  "United School International Pearl Island: Primary Class Teacher with SEN Experience (Aug 2026 start, stale; naukrigulf jid-081225502390)",
+  "Pearling Season International School Al Gharrafa SEN teacher (undated; older TES ad expired 2023)",
+  "Sultan's School Muscat Primary Additional Educational Needs Teacher (deadline 04/01/2026), Knowledge Gate SENDco (01/01/2026), RGS Guildford Muscat (Aug 2026)",
+  "جمعية الأطفال ذوي الإعاقة السعودية أخصائيات تربية خاصة (12/07/2026, female, Saudi license/Noor)",
+  "جمعية إسناد شرورة، مركز أجيال، مركز أبطال المعرفة، شعاع الأمل، شموع الأمل (wdeftksa, undated, mostly Saudi nationals)",
+  "Opensooq Jordan: معلمة تربية خاصة عمّان (23/09/2026) and معلم تربية خاصة وتعديل سلوك إربد (02/06/2026) - older than 14 days",
+  "Jordan MoE teacher hiring 2026/2027 (closed 29/03/2026)",
+  "ASQ International SEN Class Teacher Bahrain (Aug 2026 start), Edvectus Bahrain SEN roles (jid 0406265..., undated)",
+  "UAE MOE: 10 special-ed/inclusion postings all CLOSED (see coverage_4.json)"
+ ],
+ "leads_for_chrome_session": [
+  {"org": "The International School of Choueifat - Muscat (SABIS)", "title": "SABIS Learning Support Teacher", "where": "https://www.edarabia.com/english-teacher-international-school-choueifat-muscat-oman/ or careers.sabis.net", "note": "confirm date, open status and whether it is SEN-related"},
+  {"org": "Unnamed employer, Qurtouba district Riyadh", "title": "Shadow Teacher / Learning Support Assistant", "where": "https://www.expat.com/en/jobs/middle-east/saudi-arabia/riyadh/179-other-teaching/707106-shadow-teacher---learning-support-assistant.html", "note": "undated, assistant-level role, host blocked here"},
+  {"org": "Pearling Season International School (Al Gharrafa, Qatar)", "title": "SEN Teacher", "where": "search summary only, no exact current URL", "note": "undated"}
+ ],
+ "dead_ends_dont_repeat": [
+  "site:facebook.com queries",
+  "edarabia, expat.com, careers.sabis.net direct fetch (403)",
+  "careers.moe.gov.ae keyword search (JS-rendered, returns no job links)"
+ ]
+}

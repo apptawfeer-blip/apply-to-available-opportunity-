@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-16",
+ "agent": 4,
+ "recency": "since 2026-12-02 (14 days); older items only as skipped/leads",
+ "method": "WebSearch only (9 calls, standard). No fetch of facebook/x/instagram/tiktok/t.me. curl of careers.moe.gov.ae job pages by id.",
+ "searches": [
+  "\"مطلوب معلمة تربية خاصة\" قطر ديسمبر 2026",
+  "\"مطلوب أخصائي تربية خاصة\" 2026",
+  "مركز توحد توظيف أخصائي تربية خاصة الإمارات السعودية ديسمبر 2026",
+  "\"special education teacher\" Muscat vacancy December 2026",
+  "\"special education teacher\" Kuwait school vacancy 2027",
+  "site:careers.moe.gov.ae special education OR inclusion OR \"special classes\" 2026",
+  "وظائف معلم تربية خاصة الأردن مركز ديسمبر 2026 مطلوب",
+  "SEN teacher OR \"learning support teacher\" Bahrain OR Riyadh vacancy posted December 2026",
+  "International School of Choueifat Muscat \"Learning Support\" teacher SABIS"
+ ],
+ "uae_moe_check": {
+  "method": "careers.moe.gov.ae/en/uae/jobs/x-<id>/ resolves any job by numeric id (slug not needed). Checked 11 special-ed/inclusion ids from search plus an id scan 1100020560-1100020640 and spot probes up to 1100025000.",
+  "open": ["1100008867 Assistant Teacher for Special Classes (Dubai & Northern Emirates) - already known"],
+  "closed": ["1100018082 Special Education Teacher Abu Dhabi/Al Dhafra", "1100018875 أخصائي أول تربية خاصة (exp 2026-06-28)", "1100018990 Early Intervention Specialist (exp 2026-07-05)", "1100018991 Measurement and Evaluation Specialist", "1100018993 Section Head Inclusive Education Policies", "1100018537 Section Head Curriculum Support/Individualization", "1100018994 Principal Project Manager Inclusive Education", "1100020106 Senior Specialist Visual Impairment", "1100020107 Senior Policy Development Specialist", "1100020589 Sign Language Interpreter", "1100018869 Special Education Specialist Ajman"],
+  "newest_id_seen": "1100020590 (Braille Specialist, closed per 15/12 notes); no job pages found above it"
+ },
+ "sites_reachable": ["careers.moe.gov.ae"],
+ "sites_blocked": ["www.edarabia.com (403)", "careers.sabis.net (403)", "www.expat.com (403)", "naukrigulf/gulftalent/bayt/wdeftksa (per earlier runs, not retried)", "facebook/x/instagram/tiktok/t.me (not fetched by rule)"]
+}
