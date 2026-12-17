@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-17",
+ "agent": 2,
+ "recency": "posted since ~2026-12-03 or still open (recency_days 14)",
+ "method": "Tes: curl to /jobs/search now returns a bot-challenge page (3 KB, no __NEXT_DATA__) so the curl route did NOT work today; used WebFetch on Tes date-sorted search (SEN, inclusion, learning support; keyword filtering weak) and Tes browse pages (learning-support-teaching-and-lecturing-dubai/qatar/saudi-arabia/abu-dhabi, special-needs-learning-support-dubai/abu-dhabi, special-needs-teacher-qatar, special-needs-teaching-and-lecturing-united-arab-emirates) plus Cognita ME employer page. Taaleem careers ID scan 1100022220-1100022420 via /en/uae/jobs/x-<ID>/ (JSON-LD). GEMS careers: job pages readable by curl but search results load by JS. 19 WebSearch queries.",
+ "keywords_used": [
+  "SEN",
+  "SEN Teacher",
+  "SEND",
+  "Inclusion Teacher",
+  "Learning Support Teacher",
+  "Learning Support Assistant",
+  "Special Education Teacher",
+  "SENCO",
+  "Head of Inclusion",
+  "Autism / special educator",
+  "Lecturer in Special Education",
+  "Inclusive Education",
+  "Teacher Trainer",
+  "Shadow Teacher",
+  "Intervention",
+  "معلم تربية خاصة",
+  "أعضاء هيئة تدريس تربية خاصة",
+  "الملحقية الثقافية السعودية"
+ ],
+ "sites": [
+  {
+   "name": "Tes",
+   "status": "partial",
+   "detail": "curl blocked by bot challenge today; WebFetch worked. New: Taaleem Al Khawaneej SEN Teacher, Virginia American School Inclusion Teacher, ASD Early Years Student Interventionist. Rest already in known_orgs (Repton Al Barsha x3, Dar Al Marefa PYP, Jumeirah College HoI, JESS HoI, GEMS Royal Dubai x2, Arcadia TAs, Scholars, ASD HS LST, Harrow AD, TES Kuwait, Cranleigh, QE School, DBS Mira, Al Jazeera Academy, Newton Barwa City). Saudi/Abu Dhabi browse pages: 0 results."
+  },
+  {
+   "name": "Taaleem",
+   "status": "ok",
+   "detail": "Scanned 1100022220-1100022420. Live new IDs: 1100022308-1100022326 (Dubai Schools Al Khawaneej Aug 2027 batch); only SEN role = 1100022326 SEN Teacher (posted 2026-12-17). Nothing live above 1100022326."
+  },
+  {
+   "name": "GulfTalent",
+   "status": "blocked (snippets only)",
+   "detail": "Snippets show only known/old IDs (661571, 662005, 655654, 656158, 643600...). Nothing new verifiable."
+  },
+  {
+   "name": "Seek Teachers",
+   "status": "no result",
+   "detail": "Search engines return no seekteachers.com listings; site still not indexed."
+  },
+  {
+   "name": "Qatar Foundation",
+   "status": "no new",
+   "detail": "TeachAway/Tes QF listings (QAK, QAD, ACAD, Awsaj) are Aug 2026 and closed or already known."
+  },
+  {
+   "name": "Saudi cultural attache (Amman/Oman)",
+   "status": "no result",
+   "detail": "No 1448H special-education faculty contracting notice found."
+  },
+  {
+   "name": "Indeed Gulf",
+   "status": "blocked",
+   "detail": "No indeed results in search; host blocked previously."
+  },
+  {
+   "name": "Cognita",
+   "status": "no new",
+   "detail": "Tes Cognita ME employer page: only Football Coach and Admissions roles. Ranches/Horizon/Repton/King's Riyadh already known."
+  },
+  {
+   "name": "ISP",
+   "status": "no new",
+   "detail": "Only Hamilton (known) and old/undated Dubai roles on blocked aggregators."
+  },
+  {
+   "name": "Aldar",
+   "status": "new 1",
+   "detail": "Virginia American School Inclusion Teacher (Tes). Other Aldar inclusion roles already known."
+  },
+  {
+   "name": "GEMS",
+   "status": "checked",
+   "detail": "Inclusion Teacher - Immediate Start JB5481468 is closed (expired 2026-11-07). GEMS Wellington Dubai Hills / Al Barsha National Inclusion Teacher Jan 2027 seen only in aggregator snippets, not verified."
+  }
+ ],
+ "results_count": 3
+}

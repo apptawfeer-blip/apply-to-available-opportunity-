@@ -1,0 +1,13 @@
+{
+ "agent": 2,
+ "date": "2026-12-17",
+ "notes": [
+  "3 new jobs, all web-apply (Taaleem portal / Schrole), no apply email. URGENT: American School of Dubai Early Years Student Interventionist closes 2026-12-30. Then Taaleem Al Khawaneej SEN Teacher 2027-01-30; Virginia American School Inclusion Teacher 2027-03-31.",
+  "Taaleem: next scan should start at 1100022327 (Taaleem jumped from 1100022227 to 1100022308-1100022326 on 2026-12-17; nothing live 1100022228-1100022307 or 1100022327-1100022420). URL pattern https://careers.taaleem.ae/en/uae/jobs/x-<ID>/ still works with curl (JSON-LD title/datePosted).",
+  "Tes: curl of /jobs/search now returns a 3 KB bot-challenge page (no __NEXT_DATA__); do not try to bypass it. WebFetch works on Tes search and browse pages. Best page: https://www.tes.com/jobs/browse/learning-support-teaching-and-lecturing-dubai (19 UAE SEN jobs with posted/closing dates) and /jobs/browse/learning-support-teaching-and-lecturing-qatar. special-needs-learning-support-* pages show a global list (same for every city). Saudi/Abu Dhabi/UAE special-needs browse pages return 0.",
+  "GEMS careers (careers.gemseducation.com) job pages are readable by curl (shows Posted/Expires/closed status) but /en/job-search-results/?keyword= loads results by JS - only direct job URLs are useful.",
+  "Unverified leads (not reported): GEMS Wellington Dubai Hills Inclusion Teacher Jan 2027 and GEMS Al Barsha National Inclusion Teacher Jan 2027 (aggregator snippets jobxdubai/talentmate only); ABC Center Riyadh English Special Educator (jobs.workable.com blocked, undated); Sabbar Saudi special education specialist posts (sabbar.com blocked, undated, often Saudi-only); World Vision Amman Inclusive Education Coordinator (5+ yrs as IE coordinator, undated).",
+  "Blocked hosts today: jobs.workable.com, sabbar.com, job-boards.eu.greenhouse.io, qatar.tanqeeb.com, www.antal.com (plus previously gulftalent, bayt, indeed, linkedin, naukrigulf, jobs.unicef.org).",
+  "Saudi, Kuwait, Oman, Bahrain, Jordan, Qatar: no new fitting verifiable vacancy today."
+ ]
+}
