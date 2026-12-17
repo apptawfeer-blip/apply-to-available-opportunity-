@@ -496,7 +496,35 @@
   "t:rashid latifa schools establishment rls|learning support assistant classroom based august 2027|uae": "2026-12-16",
   "u:edarabia.com/english-teacher-international-school-choueifat-muscat-oman": "2026-12-16",
   "t:of choueifat muscat sabis|sabis learning support teacher|oman": "2026-12-16",
-  "t2:sabis learning support teacher|oman|choueifat": "2026-12-16"
+  "t2:sabis learning support teacher|oman|choueifat": "2026-12-16",
+  "u:linkedin.com/jobs/view/4501166008": "2026-12-17",
+  "t2:assistant principal inclusion|uae|shohub": "2026-12-17",
+  "li:4501166008": "2026-12-17",
+  "t:al shohub private aldar education|assistant principal inclusion|uae": "2026-12-17",
+  "li:4501654553": "2026-12-17",
+  "u:linkedin.com/jobs/view/4501654553": "2026-12-17",
+  "t:vernus vis dubai silicon oasis|special education teacher|uae": "2026-12-17",
+  "t2:special education teacher|uae|vernus": "2026-12-17",
+  "t:dubai schools al khawaneej taaleem public private partnership|sen teacher dubai schools al khawaneej august 2027|uae": "2026-12-17",
+  "u:tes.com/jobs/vacancy/sen-teacher-dubai-schools-al-khawaneej-august-2027-united-arab-emirates-2369508": "2026-12-17",
+  "t2:sen teacher dubai schools al khawaneej august 2027|uae|dubai": "2026-12-17",
+  "u:linkedin.com/jobs/view/4501615638": "2026-12-17",
+  "li:4501615638": "2026-12-17",
+  "t:virginia american aldar education|inclusion teacher virginia american ay 2027 28|uae": "2026-12-17",
+  "t2:inclusion teacher virginia american ay 2027 28|uae|virginia": "2026-12-17",
+  "u:tes.com/jobs/vacancy/inclusion-teacher-virginia-american-school-ay2027-28-united-arab-emirates-2369407": "2026-12-17",
+  "t:virginia american aldar education|inclusion teacher virginia american ay2027 28|uae": "2026-12-17",
+  "t2:inclusion teacher virginia american ay2027 28|uae|virginia": "2026-12-17",
+  "t2:early years student interventionist|uae|american": "2026-12-17",
+  "u:tes.com/jobs/vacancy/early-years-student-interventionist-united-arab-emirates-2363326": "2026-12-17",
+  "t:american of dubai asd|early years student interventionist|uae": "2026-12-17",
+  "t2:sen teacher august 2027|uae|taaleem": "2026-12-17",
+  "u:careers.taaleem.ae/en/uae/jobs/sen-teacher-august-2027-1100022326": "2026-12-17",
+  "t:taaleem dubai schools al khawaneej|sen teacher august 2027|uae": "2026-12-17",
+  "u:sa.linkedin.com/jobs/view/%d8%a3%d8%ae%d8%b5%d8%a7%d8%a6%d9%8a%d9%8a%d9%86-%d8%b3%d9%84%d9%88%d9%83-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d9%8a-%d9%88%d8%aa%d8%ae%d8%a7%d8%b7%d8%a8-%d9%88%d8%b9%d9%84%d8%a7%d8%ac-%d9%88%d8%b8%d9%8a%d9%81%d9%8a-at-%d9%86%d9%82%d8%b7%d8%a9-%d8%b1%d8%b9%d8%a7%d9%8a%d8%a9-care-point-4499904644": "2026-12-17",
+  "t:نقطه رعايه care point|اخصائيين سلوك تطبيقي وتخاطب وعلاج وظيفي applied behaviour speech and occupational therapy specialists|saudi": "2026-12-17",
+  "t2:اخصائيين سلوك تطبيقي وتخاطب وعلاج وظيفي applied behaviour speech and occupational therapy specialists|saudi|نقطه": "2026-12-17",
+  "li:4499904644": "2026-12-17"
  },
  "jobs": [
   {
@@ -1809,6 +1837,70 @@
    "org": "The International School of Choueifat - Muscat (SABIS)",
    "country": "Oman",
    "url": "https://www.edarabia.com/english-teacher-international-school-choueifat-muscat-oman/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Assistant Principal - Inclusion",
+   "org": "Al Shohub Private School (Aldar Education)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4501166008",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Special Education Teacher",
+   "org": "Vernus International School (VIS), Dubai Silicon Oasis",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4501654553",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "SEN Teacher - Dubai Schools Al Khawaneej - August 2027",
+   "org": "Dubai Schools Al Khawaneej (Taaleem, public-private partnership school)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/sen-teacher-dubai-schools-al-khawaneej-august-2027-united-arab-emirates-2369508",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Inclusion Teacher - Virginia American School (AY 2027-28)",
+   "org": "Virginia American School (Aldar Education)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4501615638",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Inclusion Teacher - Virginia American School - AY2027/28",
+   "org": "Virginia American School (Aldar Education)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-virginia-american-school-ay2027-28-united-arab-emirates-2369407",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Early Years Student Interventionist",
+   "org": "American School of Dubai (ASD)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/early-years-student-interventionist-united-arab-emirates-2363326",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "SEN Teacher - August 2027",
+   "org": "Taaleem - Dubai Schools Al Khawaneej",
+   "country": "UAE",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/sen-teacher-august-2027-1100022326/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "أخصائيين سلوك تطبيقي وتخاطب وعلاج وظيفي (Applied behaviour, speech and occupational therapy specialists)",
+   "org": "نقطة رعاية | Care Point",
+   "country": "Saudi",
+   "url": "https://sa.linkedin.com/jobs/view/%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A%D9%8A%D9%86-%D8%B3%D9%84%D9%88%D9%83-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-%D9%88%D8%AA%D8%AE%D8%A7%D8%B7%D8%A8-%D9%88%D8%B9%D9%84%D8%A7%D8%AC-%D9%88%D8%B8%D9%8A%D9%81%D9%8A-at-%D9%86%D9%82%D8%B7%D8%A9-%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-care-point-4499904644",
    "method": "website"
   }
  ]
