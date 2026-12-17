@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-17",
+ "agent": 3,
+ "recency": "posted since ~2026-12-03 or still open (14 days)",
+ "method": "LinkedIn guest API search (curl, 13 s gaps, 20 s retry on 429, f_TPR=r1209600): 33 queries - special education x Qatar/UAE/Saudi/Kuwait/Oman/Bahrain/Jordan (geoId=103710677); learning support x Qatar/UAE/Saudi/Kuwait/Oman/Bahrain; inclusion Qatar, inclusion teacher UAE, inclusion Saudi; SEN Qatar; SENCO UAE; shadow teacher UAE/Qatar; autism UAE/Saudi/Qatar; ABA therapist UAE; behavior specialist Saudi; 'تربية خاصة' Saudi + Jordan; teacher trainer Jordan; inclusive education Jordan; special needs Kuwait; special educator UAE; special education lecturer Saudi; early intervention UAE. 5 queries hit 429 twice and were all re-run successfully afterwards. Details via www.linkedin.com/jobs/view/<id> (2 of 3 succeeded; Care Point got 429). TES: curl gets a JS 'Client Challenge' page; WebFetch of /jobs/search?keywords=SEN|inclusion&sort=date works but ignores keyword relevance (shows newest jobs of all kinds) - found Taaleem SEN Teacher Al Khawaneej. careers.taaleem.ae job page via curl (posted 17/12). SEK Qatar Teamtailor (curl): only PYP Homeroom Teacher. UAE MoE careers: 1100018082 Special Education Teacher Al Dhafra and 1100018869 SpEd Specialist Ajman both show 'Closed or Expired Job Posting'. GEMS careers: JB5467173 Director of Inclusion Wellington expired 17/11. ~20 WebSearch calls (EN + AR) incl. Naukrigulf/GulfTalent snippets.",
+ "keywords_used": ["special education", "learning support", "inclusion", "inclusion teacher", "SEN", "SENCO", "shadow teacher", "autism", "ABA therapist", "behavior specialist", "teacher trainer", "inclusive education", "special needs", "special educator", "special education lecturer", "early intervention", "Learning Support Teacher", "Lecturer special education", "معلم تربية خاصة", "أخصائي تربية خاصة", "تربية خاصة", "معلمة ظل"],
+ "sites": {
+  "Naukrigulf": "blocked; snippets only. Newest jids seen: LEAMS SEN Teacher 281125 (28/11/2025), USI Pearl 081225 (08/12/2025), Al Ain Univ 161225 (16/12/2025), Edvectus 040626 (04/06/2026), Teach Away Kuwait 110326 - all stale or known",
+  "TES": "curl blocked by JS challenge; WebFetch works. Keyword search returns newest jobs regardless of keyword. 1 new: Taaleem SEN Teacher - Dubai Schools Al Khawaneej (closes 30/01/2027)",
+  "SEK International School Qatar": "reachable; only PYP Homeroom Teacher (not SEN)",
+  "GEMS Education": "careers search JS-only; LinkedIn GEMS SEN hits all known. GulfTalent 662005 'Special Education Teacher' GEMS Dubai (ref LP414-7090) seen only as snippet, school unnamed - probably the known GEMS SpEd Teacher",
+  "UAE MoE": "checked 1100018082 + 1100018869 - closed. No new open SEN posting",
+  "LinkedIn": "33 queries done. New: Vernus International School SpEd Teacher (17/12), Aldar Virginia American School Inclusion Teacher (16/12), Care Point Jeddah behaviour/speech/OT specialists (16/12, details not seen). Rest known or non-SEN",
+  "Google Jobs via WebSearch": "~20 searches; no further verifiable new vacancies"
+ },
+ "found_count": 4
+}

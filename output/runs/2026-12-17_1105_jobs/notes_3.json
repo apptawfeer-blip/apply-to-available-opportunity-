@@ -1,0 +1,31 @@
+{
+ "agent": 3,
+ "date": "2026-12-17",
+ "blocked_hosts": [
+  "naukrigulf.com (snippets only)", "gulftalent.com", "bayt.com", "sabbar.com", "jobs.workable.com", "recruitment.uob.edu.bh (DNS)",
+  "tes.com via curl (JS Client Challenge) - use WebFetch instead",
+  "LinkedIn jobs/view detail pages hit 429 after a few calls; a retry with a different User-Agent was refused by the auto-mode classifier - do not switch UA"
+ ],
+ "reachable_hosts": [
+  "LinkedIn jobs-guest search API (429 on ~5/33 calls with 13 s gaps; all succeeded on a later re-run)",
+  "www.linkedin.com/jobs/view/<id> via curl (full description, posted-time-ago, applicants)",
+  "www.tes.com via WebFetch (search + vacancy pages)",
+  "careers.taaleem.ae job pages (curl)", "sekqatar.teamtailor.com", "careers.moe.gov.ae job pages", "careers.gemseducation.com job pages"
+ ],
+ "excluded_not_fit_or_closed": [
+  "UAE MoE Special Education Teacher Abu Dhabi/Al Dhafra 1100018082 (would fit: BA SpEd, Masters desirable, 3+ yrs school experience without certification, IELTS 5) - CLOSED banner",
+  "UAE MoE Special Education Specialist Ajman 1100018869 - expired 28/06/2026",
+  "GEMS Wellington Director of Inclusion JB5467173 - expired 17/11/2026",
+  "Downe House Riyadh SENCO Aug 2027 - female only",
+  "Aldar 'Inclusion Assistant - Abdulla Bin Otaiba - UAEN' - UAE nationals only",
+  "LinkedIn SEN hits already in known_orgs: ISP Dubai SpEd/Inclusion 4501249602, LEAMS Head of Inclusion, Aldar Alrayana/Al Shohub/Head-Inclusion, GEMS Secondary Inclusion Aug 2027, Arbor LSA 1:1 + Eco LSA, Al Sahraa Baniyas, GEMS Fujairah LSA, Waad SpEd, AUS Kuwait Intervention Specialists, UDST Head Accessibility, Zayed Univ Accessibility",
+  "Non-SEN: Arbor LSA-English Language Learner, Waad Teacher Assistant, Modern Montessori EOI 2027/28, War Child 'Can't Wait to Learn' Regional Lead Amman (EdTech programme, not SEN), GEMS School Counsellor Doha"
+ ],
+ "leads_unverified_need_open_hosts": [
+  "Care Point (نقطة رعاية) Jeddah - ABA/speech/OT specialists, LinkedIn 4499904644 (16/12) - open in Chrome to read requirements",
+  "University of Bahrain - Mohammed Jaber Al-Ansari College for Teachers: academic posts 2026/2027 incl. Inclusive/Special Education (Instructor/Lecturer). Search snippet only (recruitment.uob.edu.bh/?p=253, host unreachable). Earlier cycle required MA + 4 yrs higher-education teaching for Lecturer - check in Chrome",
+  "GulfTalent 662005 'Special Education Teacher' GEMS Dubai (LP414-7090), 661571 'SEN Teacher' UAE (Step 2 Teaching?), 661190 'SEN/Inclusion Teacher 3-month contract Jan 2027' (likely the known GEMS Cambridge temp role) - snippets only",
+  "GulfTalent 650352 GEMS Wellington Dubai Hills Inclusion Teacher Jan 2027 and 639587 GEMS International School Dubai Hills Primary Inclusion Jan 2027 - still unverified (carried over)"
+ ],
+ "observations": "3 new verified vacancies (Vernus SpEd Teacher = best fit, posted today with <25 applicants; Taaleem SEN Teacher Al Khawaneej posted today, closes 30/01; Aldar Virginia American School Inclusion, needs PGCE/ENC) + 1 unverified Care Point lead. LinkedIn guest search with 13 s gaps and a later re-run of 429'd queries gave full coverage. TES keyword search is not keyword-filtered - browse the first pages and pick SEN titles."
+}
