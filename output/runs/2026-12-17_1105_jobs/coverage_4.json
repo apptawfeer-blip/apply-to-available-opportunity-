@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-17",
+ "agent": 4,
+ "recency": "since 2026-12-03 (14 days); older or undated items only as skipped/leads",
+ "method": "WebSearch only (10 calls, standard). No fetch of facebook/x/instagram/tiktok/t.me. curl of careers.moe.gov.ae and careers.gemseducation.com job pages by id.",
+ "searches": [
+  "\"مطلوب\" \"تربية خاصة\" قطر وظيفة ديسمبر 2026",
+  "وظائف أخصائي تربية خاصة الأردن مركز توحد ديسمبر 2026",
+  "\"special education\" OR \"learning support\" teacher vacancy Doha school January 2027",
+  "tes \"secondary learning support assistant\" Qatar 2308640",
+  "وظائف معلمة تربية خاصة الكويت أو البحرين أو عمان مطلوب ديسمبر 2026",
+  "مركز تأهيل يعلن عن وظائف أخصائي تربية خاصة السعودية ديسمبر 2026",
+  "tes \"learning support teacher\" bahrain 2346718",
+  "\"inclusion\" OR \"SEN\" teacher vacancy Dubai OR Sharjah OR \"Abu Dhabi\" posted December 2026 apply",
+  "\"special education\" teacher OR specialist job Jordan Amman December 2026",
+  "\"SEN\" OR \"learning support\" OR \"special needs\" teacher Kuwait OR Muscat OR Riyadh school vacancy \"January 2027\" OR \"immediate start\"",
+  "\"معلم ظل\" OR \"أخصائي تعديل سلوك\" مطلوب الإمارات OR قطر OR الكويت 2026"
+ ],
+ "search_count_note": "11 queries listed (one more than the ~10 budget).",
+ "uae_moe_check": {
+  "method": "curl https://careers.moe.gov.ae/en/uae/jobs/x-<id>/ for ids 1100020585-1100020660 plus probes 1100020700, 1100020800, 1100021000, 1100021500, 1100022000.",
+  "result": "No job page above 1100020590. 1100020589 (Sign language Interpreter) and 1100020590 (Braille Specialist) still show 'Closed or Expired Job Posting'. Other ids return empty or the generic 'Job Search Results' page.",
+  "newest_id_seen": "1100020590 (unchanged)"
+ },
+ "gems_check": {
+  "method": "careers.gemseducation.com/en/uae/jobs/x-<id>/ also resolves any GEMS job by id (same platform as MOE). Opened ids from search results.",
+  "closed": ["5481468 Inclusion Teacher - Immediate Start (posted 2026/09/08, expired 2026-11-07)", "5480192 Inclusion Teacher - ASAP Start (expired 2026-11-01)", "5449275 Special Educator (expired 2026-06-13)", "5414016 Inclusion Teacher - September'26 start (expired 2026-08-19)"],
+  "id_frontier": "Sparse probe every 1000 ids from 5481500 to 5519500: newest real job found 5491500 (Librarian, posted 2026/10/07). Ids are sparse, so a full scan was not done. GEMS keyword search pages are JS-rendered (no job links)."
+ },
+ "sites_reachable": ["careers.moe.gov.ae", "careers.gemseducation.com"],
+ "sites_blocked": ["www.tes.com (Client Challenge)", "www.gulftalent.com (Cloudflare 'Just a moment')", "qatar.tanqeeb.com (proxy 403)", "www.antal.com (proxy 403)", "job-boards.eu.greenhouse.io (proxy 403)", "facebook/x/instagram/tiktok/t.me (not fetched by rule)"]
+}

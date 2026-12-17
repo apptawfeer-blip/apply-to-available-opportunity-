@@ -1,0 +1,31 @@
+{
+ "agent": 4,
+ "date": "2026-12-17",
+ "result": "0 new postings (verified or unverified) dated in the last 14 days. UAE MOE: no new job ids above 1100020590. Zero social-media posts (not fetchable). Only undated/unverified leads below.",
+ "new_useful_source": "careers.gemseducation.com/en/uae/jobs/x-<id>/ opens any GEMS job by id with Posted/Expires dates and 'Closed or Expired' flag (reachable here). Useful for checking open status of GEMS links found by other agents.",
+ "skipped_as_stale_or_closed_or_known": [
+  "Already known: Canadian School Bahrain Learning Support Teacher (TES 2346718, deadline 30/12/2026), Doha British School Ain Khaled SEN Teacher (Jan 2027), Etqan Global Academy Student Support Specialist, GEMS Cambridge International School SEN temporary Jan 2027 (GulfTalent 661190), United School International Pearl Island, Al Shomoukh Muscat, Muscat University SES, Aldar Abdulla Bin Otaiba SEN, IREX Jordan",
+  "Doha College Secondary Learning Support Assistant (TES 2308640) - August 2026 start, deadline 26/04/2026, closed",
+  "GEMS Inclusion Teacher ids 5481468, 5480192, 5449275, 5414016 - all closed/expired (opened)",
+  "Amman Baccalaureate School Head of Additional Education Needs (deadline 09/05/2026), IAA Speech and Language Therapist (April 2026) - closed",
+  "Salwa School Kuwait Special Needs Teacher (deadline 03/11/2025), RGS Guildford Muscat SEN (deadline 30/05/2026), Misk Schools Riyadh (Aug 2025) - stale",
+  "SAMA Educational Company Kuwait/Bahrain/Oman SEN (posted April 2026, Aug 2026 start) - stale",
+  "مراكز عبور للرعاية والتأهيل (wdeftksa 18951, 1447هـ), مركز أبطال المعرفة (2023) - stale / Saudi nationals",
+  "Randstad Inclusion/SEN Teacher Sharjah (Aug 2026 start) - stale",
+  "Private family Doha special needs therapist (tanqeeb 20664669) - private home role, undated, blocked"
+ ],
+ "leads_for_chrome_session": [
+  {"org": "Antal (recruiter) - client in Amman", "title": "Learning Support Coordinator", "where": "https://www.antal.com/job/learning-support-coordinator", "note": "Jordan; asks BA special education, MA preferred. Undated, host blocked here. Check date and open status."},
+  {"org": "Dasman Bilingual School (Kuwait)", "title": "Special Needs Teacher", "where": "search summary only (naukrigulf/gulftalent Kuwait results), no exact URL", "note": "undated, no start date"},
+  {"org": "Durham School for Girls Doha", "title": "Secondary Learning Support Assistant", "where": "GulfTalent (search summary; exact id not given)", "note": "assistant-level, undated"},
+  {"org": "MENA Consultant (Greenhouse board)", "title": "unknown (appeared for special education Jordan query)", "where": "https://job-boards.eu.greenhouse.io/menaconsultant/jobs/5030500101", "note": "title/date not visible, host blocked"},
+  {"org": "unknown (TES)", "title": "unknown", "where": "https://www.tes.com/jobs/vacancy/2305382 and https://www.tes.com/jobs/vacancy/2302767", "note": "appeared in SEN searches for UAE/Gulf; TES blocked here"}
+ ],
+ "dead_ends_dont_repeat": [
+  "site:facebook.com queries",
+  "tes.com, gulftalent.com, tanqeeb, antal, greenhouse direct fetch (blocked)",
+  "careers.moe.gov.ae ids 1100020591-1100022000 (empty as of 17/12)",
+  "GEMS keyword search URL (JS-rendered)",
+  "Arabic queries for Saudi/Jordan centres return only old wdeftksa/sabbar items"
+ ]
+}
