@@ -506,13 +506,14 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
       const b = el("button", "mini", "افتح للمراجعة"); b.type = "button"; b.addEventListener("click", () => showTab("review")); n.append(" ", b); list.append(n);
     }
     if (hidden.length) {
-      const hb = el("div", "meta"); const t = el("span", "muted", `${hidden.length} وظيفة مخفية (قدّمت عليها بنفسك أو استبعدتها)`);
+      const hb = el("div", "meta"); const t = el("span", "muted", `${hidden.length} وظيفة مخفية: ${hidden.filter((c) => c.applied).length} قدّمنا عليها، و${hidden.filter((c) => !c.applied).length} مستبعدة (مكررة أو مغلقة أو غير مناسبة)`);
       const tg = el("button", "mini", S.showHidden ? "أخفِ المخفية" : "أظهرها"); tg.type = "button";
       tg.addEventListener("click", () => { S.showHidden = !S.showHidden; renderJobs(S.careers_all.filter((c) => c.priority), db); });
       hb.append(t, tg); list.append(hb);
       if (S.showHidden) hidden.forEach((c) => {
         const box = el("div", "jcard done"); const h = el("div", "jh");
-        h.append(el("div", "jt", (c.title || "وظيفة") + " · " + (c.name || "")), el("span", "st st-saved", c.applied_by === "user_direct" ? "قدّمت عليها بنفسك" : "مستبعدة"));
+        h.append(el("div", "jt", (c.title || "وظيفة") + " · " + (c.name || "")), el("span", "st st-saved", c.applied_by === "user_direct" ? "قدّمت عليها بنفسك" : c.applied ? ("قدّمنا عليها" + (c.applied_at ? " " + String(c.applied_at).slice(0, 10) : "")) : "مستبعدة"));
+        if (!c.applied && c.excluded_note) h.append(el("div", "muted", "السبب: " + c.excluded_note));
         const back = el("button", "mini", "أرجعها للقائمة"); back.type = "button";
         back.addEventListener("click", () => db.doc("careers/" + c.id).update({ excluded: false, excluded_at: "" }).catch(() => banner("لم أستطع الحفظ. أعد تحميل الصفحة.", "n-bad")));
         box.append(h, back); list.append(box);
