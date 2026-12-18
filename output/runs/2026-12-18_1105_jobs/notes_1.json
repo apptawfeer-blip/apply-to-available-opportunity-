@@ -1,0 +1,16 @@
+{
+ "agent": 1,
+ "date": "2026-12-18",
+ "notes": [
+  "4 items: Amman Academy 'Learning Support Instructor' (Jordan, best fit but UNVERIFIED - Bayt snippet only, posted ~10/11, closes ~mid-Feb 2027; school HR hr@aa.edu.jo on official careers page); RAK Academy Al Hamra and RAK Academy Khuzam Primary Inclusion teachers (TES, close 17/01 and 15/01/2027, QTS essential - low fit); GEMS Royal Dubai Secondary SENDCo/ELL Coordinator (TES, closes 25/06/2027, QTS + British SENDCo leadership - low fit).",
+  "LinkedIn: other agents hit the guest API at the same time from the shared scratchpad, causing many 429s (11 of 46 queries failed after one retry). Use a unique folder per agent (scratchpad/a1_li) - files named like 'Qatar-SENCO.html' collide between agents. No new SEN posts in the last 48 h; SEN hits were all known (Aldar Al Shohub / Virginia American / Cranleigh / Assistant Principal Inclusion, Abdulla Bin Otaiba Inclusion Assistant - UAEN, Care Point Jeddah). Not fit: Express Therapy Jeddah 'Senior Speech and Language Therapist'.",
+  "LinkedIn location='Jordan' resolves to Jordan, Pennsylvania (US results). Use location='Amman, Jordan'. Amman results (7 days): Modern Montessori School 'Expression of Interest - Academic Teaching 2027/2028' (4502776680, 15/12; known org; general EOI, job page blocked by JS challenge - not reported), Amman Academy ICT teacher (not fit).",
+  "LinkedIn jobs/view pages returned the 24 KB challenge page twice today (Safari and Chrome UAs).",
+  "Teach Away: curl of /teaching-jobs-abroad/<country> now returns no job links (JS-loaded); WebFetch works for page 1. UAE/Qatar/Saudi page 1: no SEN roles. Dasman Bilingual School (Kuwait) Teach Away page: 0 open positions (GulfTalent 'Special Needs Teacher' snippet is old).",
+  "GEMS: 'Inclusion Teacher - Immediate Start' (5481468) and 'Inclusion Lead - Immediate Start' (5481430) expired 07/11/2026; GEMS Al Barsha National 'Inclusion Teacher - January 2027' (5491082) expired 05/12/2026. GEMS careers search page is JS-only.",
+  "UAE MoE careers: IDs 1100022300-1100022420 - only 1100022305 (PE teacher) exists; no new special education posts.",
+  "Qatar MoE: Al Raya 14/12/2026 says MoEHE recruited 1,200+ teachers (500 Qatari); no special-education hiring notice found. Not a vacancy.",
+  "Blocked today: recruitment.uob.edu.bh (University of Bahrain - snippet says it hires lecturers/assistant professors for 2026/2027 incl. Inclusive/Special Education at the Teachers College; date and status UNVERIFIED, not reported - worth checking from the user's browser), careers.taaleem.ae (returns 15 bytes), plus the usual list.",
+  "Leads not reported (old/closed/unverified): Dubai British School Jumeira LSA (Inclusion) - TES says apply by 31/12/2026 but Taaleem page says expired 04/01/2026 and it is a Nov 2025 post; IREX Teacher Trainer Consultant (known); UNICEF Amman disability-inclusive education consultant (needs 8+ yrs international experience - not fit); UNRWA instructional coaching consultant (closed 02/12/2026); Doha British School SEN (known); Al Shomoukh Oman SEN (known)."
+ ]
+}
