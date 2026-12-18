@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-18",
+ "agent": 2,
+ "recency": "posted since ~2026-12-04 or still open (recency_days 14)",
+ "method": "Taaleem careers ID scan 1100022320-1100022520 by curl (/en/uae/jobs/x-<ID>/, JSON-LD title/datePosted; not-found IDs redirect to /file-not-found/). Tes via WebFetch: browse learning-support-teaching-and-lecturing-dubai/qatar/saudi-arabia/abu-dhabi/kuwait, special-needs-teacher-qatar, date-sorted searches for inclusion, SEN teacher, learning support, special educational needs (Middle East). 20 WebSearch queries (standard). WebFetch of vacancy pages to confirm requirements/deadlines; GEMS careers job page by curl.",
+ "keywords_used": [
+  "SEN",
+  "SEN Teacher",
+  "SEND",
+  "SENCO",
+  "Inclusion Teacher",
+  "Learning Support Teacher",
+  "Special Education Teacher",
+  "Head of Inclusion",
+  "Special Educational Needs",
+  "Lecturer in Special Education",
+  "Assistant Professor special education",
+  "Teacher Trainer",
+  "Inclusive Education coordinator/consultant",
+  "أخصائي تربية خاصة",
+  "معلم تربية خاصة",
+  "مطلوب أخصائي تربية خاصة قطر",
+  "الملحقية الثقافية السعودية"
+ ],
+ "sites": [
+  {
+   "name": "Taaleem",
+   "result": "3 new SEN Teacher posts (IDs 1100022334/336/337, posted 2026-12-17); nothing live 1100022358-1100022520"
+  },
+  {
+   "name": "Tes",
+   "result": "Dubai LS browse 19 jobs (all known except GEMS Royal Dubai SENDCo/ELL which is closed on GEMS site); date-sorted inclusion search gave Yasmina American School x2 and RAK Academy Al Hamra (new); Qatar 2 jobs known; Saudi/Abu Dhabi/Kuwait LS browse 0"
+  },
+  {
+   "name": "GulfTalent",
+   "result": "403 on pages; snippets only: GEMS Special Education Teacher 662005 (school unnamed), SEN Teacher 661571 (employer unknown), Experts Plus Arabic-speaker SEN (known), Horizon English School Town Square Head of Inclusion 631243 (undated)"
+  },
+  {
+   "name": "Seek Teachers",
+   "result": "Old site closed while new site is built; no job listings available"
+  },
+  {
+   "name": "Qatar Foundation",
+   "result": "Only closed 2026 posts (QAK, ACAD, QAD) via Teach Away/Tes; no 2027 vacancy found"
+  },
+  {
+   "name": "Indeed Gulf",
+   "result": "No Indeed results surfaced by search (Indeed blocked previously); nothing new"
+  },
+  {
+   "name": "Saudi cultural attaché (Amman)",
+   "result": "No current special-education contracting announcement found"
+  },
+  {
+   "name": "Cognita",
+   "result": "Downe House Riyadh SENCO Aug 2027 (female-only, aggregator) - not fit; Repton/Horizon known"
+  },
+  {
+   "name": "ISP",
+   "result": "Only 2026 Qatar posts (Hamilton, known); nothing new"
+  },
+  {
+   "name": "Aldar",
+   "result": "Yasmina American School Inclusion Teacher x2 (new); Yasmina British/Al Shohub/Yas American/Virginia known"
+  },
+  {
+   "name": "Teach Away",
+   "result": "Al Shomoukh Muscat SEN Teacher posted 2026-12-14 (already known)"
+  },
+  {
+   "name": "Akhtaboot/Tanqeeb Jordan",
+   "result": "Old 2025 posts only"
+  }
+ ],
+ "countries": {
+  "UAE": "6 new (3 Taaleem, 2 Yasmina, 1 RAK Academy)",
+  "Qatar": "0 new",
+  "Saudi": "0 new fitting",
+  "Kuwait": "0 new",
+  "Oman": "0 new",
+  "Bahrain": "0 new",
+  "Jordan": "0 new verifiable"
+ },
+ "web_searches": 20
+}
