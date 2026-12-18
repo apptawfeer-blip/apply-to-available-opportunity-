@@ -505,6 +505,11 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
       const n = el("div", "note n-warn", `${emailJobs.length} وظيفة تقديمها بالإيميل: رسائلها جاهزة في تبويب "للمراجعة" وعليها "أولوية"، مع الوثائق المطلوبة مرفقة.`);
       const b = el("button", "mini", "افتح للمراجعة"); b.type = "button"; b.addEventListener("click", () => showTab("review")); n.append(" ", b); list.append(n);
     }
+    const otherReady = S.rows.filter((r) => !r.job && r.status === "ready").length;
+    if (otherReady) {
+      const n2 = el("div", "note n-ok", `${otherReady} رسالة جديدة لمكاتب توظيف ومدارس ومراكز تنتظر موافقتك في تبويب "للمراجعة".`);
+      const b2 = el("button", "mini", "افتحها"); b2.type = "button"; b2.addEventListener("click", () => showTab("review")); n2.append(" ", b2); list.append(n2);
+    }
     if (hidden.length) {
       const hb = el("div", "meta"); const t = el("span", "muted", `${hidden.length} وظيفة مخفية: ${hidden.filter((c) => c.applied).length} قدّمنا عليها، و${hidden.filter((c) => !c.applied).length} مستبعدة (مكررة أو مغلقة أو غير مناسبة)`);
       const tg = el("button", "mini", S.showHidden ? "أخفِ المخفية" : "أظهرها"); tg.type = "button";
