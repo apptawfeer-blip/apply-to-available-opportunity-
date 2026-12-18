@@ -524,7 +524,34 @@
   "u:sa.linkedin.com/jobs/view/%d8%a3%d8%ae%d8%b5%d8%a7%d8%a6%d9%8a%d9%8a%d9%86-%d8%b3%d9%84%d9%88%d9%83-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d9%8a-%d9%88%d8%aa%d8%ae%d8%a7%d8%b7%d8%a8-%d9%88%d8%b9%d9%84%d8%a7%d8%ac-%d9%88%d8%b8%d9%8a%d9%81%d9%8a-at-%d9%86%d9%82%d8%b7%d8%a9-%d8%b1%d8%b9%d8%a7%d9%8a%d8%a9-care-point-4499904644": "2026-12-17",
   "t:نقطه رعايه care point|اخصائيين سلوك تطبيقي وتخاطب وعلاج وظيفي applied behaviour speech and occupational therapy specialists|saudi": "2026-12-17",
   "t2:اخصائيين سلوك تطبيقي وتخاطب وعلاج وظيفي applied behaviour speech and occupational therapy specialists|saudi|نقطه": "2026-12-17",
-  "li:4499904644": "2026-12-17"
+  "li:4499904644": "2026-12-17",
+  "u:bayt.com/en/jordan/jobs/learning-support-instructor-74872760": "2026-12-18",
+  "t:amman academy nord anglia education ib|learning support instructor|jordan": "2026-12-18",
+  "t2:learning support instructor|jordan|amman": "2026-12-18",
+  "t:rak academy al hamra|primary inclusion teacher august 2027|uae": "2026-12-18",
+  "u:tes.com/jobs/vacancy/primary-inclusion-teacher-august-2027-united-arab-emirates-2369949": "2026-12-18",
+  "t2:primary inclusion teacher august 2027|uae|rak": "2026-12-18",
+  "t:rak academy khuzam|primary inclusion sen teacher august 2027|uae": "2026-12-18",
+  "t2:primary inclusion sen teacher august 2027|uae|rak": "2026-12-18",
+  "u:tes.com/jobs/vacancy/primary-inclusion-sen-teacher-august-2027-united-arab-emirates-2320828": "2026-12-18",
+  "u:tes.com/jobs/vacancy/secondary-sendco-ell-coordinator-august-2027-dubai-2362460": "2026-12-18",
+  "t2:secondary sendco ell coordinator august 2027|uae|gems": "2026-12-18",
+  "t:gems royal dubai|secondary sendco ell coordinator august 2027|uae": "2026-12-18",
+  "u:careers.taaleem.ae/en/uae/jobs/sen-teacher-august-2027-1100022334": "2026-12-18",
+  "t2:sen teacher august 2027|uae|raha": "2026-12-18",
+  "t:raha gc taaleem|sen teacher august 2027|uae": "2026-12-18",
+  "u:careers.taaleem.ae/en/uae/jobs/sen-teacher-august-2027-1100022336": "2026-12-18",
+  "t:dubai schools al barsha taaleem|sen teacher august 2027|uae": "2026-12-18",
+  "t2:sen teacher august 2027|uae|dubai": "2026-12-18",
+  "t:yasmina american aldar education|inclusion teacher yasmina american ay27 28|uae": "2026-12-18",
+  "u:tes.com/jobs/vacancy/inclusion-teacher-yasmina-american-school-ay27-28-united-arab-emirates-2369846": "2026-12-18",
+  "t2:inclusion teacher yasmina american ay27 28|uae|yasmina": "2026-12-18",
+  "u:tes.com/jobs/vacancy/learning-support-teacher-for-primary-united-arab-emirates-2369525": "2026-12-18",
+  "t:english college dubai isp|learning support teacher for primary|uae": "2026-12-18",
+  "t2:learning support teacher for primary|uae|english": "2026-12-18",
+  "u:tes.com/jobs/vacancy/secondary-learning-support-teacher-united-arab-emirates-2369564": "2026-12-18",
+  "t:english college dubai isp|secondary learning support teacher|uae": "2026-12-18",
+  "t2:secondary learning support teacher|uae|english": "2026-12-18"
  },
  "jobs": [
   {
@@ -1901,6 +1928,78 @@
    "org": "نقطة رعاية | Care Point",
    "country": "Saudi",
    "url": "https://sa.linkedin.com/jobs/view/%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A%D9%8A%D9%86-%D8%B3%D9%84%D9%88%D9%83-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-%D9%88%D8%AA%D8%AE%D8%A7%D8%B7%D8%A8-%D9%88%D8%B9%D9%84%D8%A7%D8%AC-%D9%88%D8%B8%D9%8A%D9%81%D9%8A-at-%D9%86%D9%82%D8%B7%D8%A9-%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-care-point-4499904644",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Learning Support Instructor",
+   "org": "Amman Academy (Nord Anglia Education, IB school)",
+   "country": "Jordan",
+   "url": "https://www.bayt.com/en/jordan/jobs/learning-support-instructor-74872760/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Primary Inclusion Teacher (August 2027)",
+   "org": "RAK Academy - Al Hamra",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/primary-inclusion-teacher-august-2027-united-arab-emirates-2369949",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Primary Inclusion /SEN Teacher (August 2027)",
+   "org": "RAK Academy - Khuzam",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/primary-inclusion-sen-teacher-august-2027-united-arab-emirates-2320828",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Secondary SENDCo / ELL Coordinator - August 2027",
+   "org": "GEMS Royal Dubai School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/secondary-sendco-ell-coordinator-august-2027-dubai-2362460",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "SEN Teacher - August 2027",
+   "org": "Raha International School GC (Taaleem)",
+   "country": "UAE",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/sen-teacher-august-2027-1100022334/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "SEN Teacher - August 2027",
+   "org": "Dubai Schools Al Barsha (Taaleem)",
+   "country": "UAE",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/sen-teacher-august-2027-1100022336/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Inclusion Teacher - Yasmina American School (AY27/28)",
+   "org": "Yasmina American School (Aldar Education)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-yasmina-american-school-ay27-28-united-arab-emirates-2369846",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Learning Support Teacher for Primary",
+   "org": "The English College Dubai (ISP)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-for-primary-united-arab-emirates-2369525",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Secondary Learning Support Teacher",
+   "org": "The English College Dubai (ISP)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/secondary-learning-support-teacher-united-arab-emirates-2369564",
    "method": "website"
   }
  ]
