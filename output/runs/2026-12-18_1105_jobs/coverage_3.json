@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-18",
+ "agent": 3,
+ "recency": "posted since ~2026-12-04 or still open; LinkedIn filter f_TPR=r604800 (7 days) because yesterday's run covered 14 days",
+ "method": "LinkedIn guest API (curl, 13 s gaps, then a 22 s-gap re-run of the 429 queries): 28 queries - special education x Qatar/UAE/Saudi/Kuwait/Oman/Bahrain/Jordan (geoId=103710677); learning support x Qatar/UAE/Saudi/Kuwait/Oman/Bahrain; inclusion teacher UAE, inclusion Qatar, inclusion Saudi; SEN teacher Qatar; SENCO UAE; shadow teacher UAE; autism Saudi/UAE; 'تربية خاصة' Saudi + Jordan; special needs Kuwait; behavior Saudi; teacher trainer Jordan; special educator UAE; ABA Qatar. All succeeded except 'learning support Oman' and 'ABA Qatar' (429 twice). LinkedIn job-detail pages (jobs/view and jobs-guest jobPosting) returned 429 for all attempts; regional hosts (jo./ae.linkedin.com) are blocked. TES via WebFetch: search keywords=SEN and inclusion sorted by date, learning support+UAE, browse pages special-needs-(qatar|saudi-arabia|united-arab-emirates|international), special-education-teacher-uae, learning-support-dubai (all 0), learning-support-international (71 results; only page 1 readable, pagination ignored by WebFetch) + 7 vacancy pages. Taaleem careers page via curl. SEK Qatar Teamtailor via curl: only PYP Homeroom Teacher. GEMS and UAE MoE careers search pages are JavaScript-only (no results via curl); checked GEMS 5481468 Inclusion Teacher Immediate Start (expired 07/11/2026) and MoE 1100020106/1100018990 (expired), MoE 1100008867 Assistant Teacher Special Classes (open, already known). 20 WebSearch calls (EN + AR) incl. Naukrigulf, GulfTalent, Sabbar, Teachaway snippets.",
+ "keywords_used": [
+  "special education",
+  "learning support",
+  "inclusion",
+  "inclusion teacher",
+  "SEN",
+  "SEN teacher",
+  "SENCO",
+  "shadow teacher",
+  "autism",
+  "ABA",
+  "special needs",
+  "special educator",
+  "behavior",
+  "teacher trainer",
+  "inclusive education",
+  "students of determination",
+  "lecturer special education",
+  "Head of Inclusion",
+  "معلم تربية خاصة",
+  "أخصائي تربية خاصة",
+  "تربية خاصة",
+  "أخصائي توحد",
+  "معلم ظل",
+  "معلمة تربية خاصة"
+ ],
+ "sites": {
+  "Naukrigulf": "snippets only (blocked). No Dec-2026 job IDs (ddmmyy ..1226) surfaced; all SEN IDs seen are 2025 or early/mid 2026",
+  "TES": "WebFetch ok; 6 new Gulf vacancies (RAK Khuzam, RAK Al Hamra, Raha Gardens, English College Dubai x2, Yasmina American)",
+  "SEK International School Qatar": "curl ok; no SEN post",
+  "GEMS Education": "JS search; only expired posting found via WebSearch; LinkedIn shows GEMS Secondary Inclusion (known)",
+  "UAE MoE": "JS search; no new SEN posts found via site: WebSearch (all expired except known 1100008867)",
+  "LinkedIn": "26/28 searches ok; only new SEN job = Yasmina American (also on Tes); rest already known",
+  "Google Jobs via WebSearch": "no new verified vacancies"
+ },
+ "counts": {
+  "new_verified": 6,
+  "leads_unverified": 4
+ }
+}

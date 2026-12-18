@@ -1,0 +1,38 @@
+{
+ "agent": 3,
+ "date": "2026-12-18",
+ "blocked_hosts": [
+  "naukrigulf.com (snippets only)",
+  "gulftalent.com",
+  "bayt.com",
+  "sabbar.com",
+  "recruitment.uob.edu.bh (proxy 403)",
+  "jo.linkedin.com / ae.linkedin.com (regional redirects of jobs/view - blocked; do not use curl -L on jobs/view)",
+  "LinkedIn jobs/view and jobs-guest/jobs/api/jobPosting/<id>: 429 on every attempt today after ~38 search calls - fetch details first, before the search batch",
+  "careers.gemseducation.com and careers.moe.gov.ae search/listing pages render via JavaScript - curl gets no job links (individual job pages do work)"
+ ],
+ "reachable_hosts": [
+  "LinkedIn jobs-guest search API (13 s gaps: ~40% 429; 22 s gaps on re-run: mostly OK)",
+  "www.tes.com via WebFetch (search, browse/learning-support-international, vacancy pages)",
+  "careers.taaleem.ae job pages (curl)",
+  "sekqatar.teamtailor.com",
+  "careers.moe.gov.ae and careers.gemseducation.com individual job pages (curl) - show 'Closed or Expired' banner and Posted/Expires dates"
+ ],
+ "excluded_not_fit_or_closed": [
+  "GEMS Inclusion Teacher Immediate Start JB5481468 - expired 07/11/2026",
+  "UAE MoE Senior Specialist Visual Impairment 1100020106 (expired 18/09/2026), Early Intervention Specialist 1100018990 (expired 05/07/2026)",
+  "Naukrigulf LEAMS SEN Teacher/Special Educator, USI Pearl 'Primary Class Teacher with SEN Experience', Sultan's School Oman AEN - job IDs date them to 2025",
+  "Teachaway QAK SpEd/LS Primary (Qatar Academy Al Khor - known/closed)",
+  "Canadian School Bahrain LS Teacher (known, apply by 30/12/2026)",
+  "Al Shomoukh Oman SEN (known)",
+  "Jumeirah College Head of Inclusion, Harrow AD Director of Inclusion, Cranleigh Teacher of Inclusion, Virginia American Inclusion, TES Kuwait Head of LS, Taaleem Al Khawaneej SEN - all in known_orgs",
+  "LinkedIn: Waad Teacher Assistant, Modern Montessori EOI/PE, Express Therapy Senior SLT Jeddah (speech therapy, not SEN teaching), Everhires Vice Principal Pastoral Jeddah (not SEN)"
+ ],
+ "leads_unverified_need_open_hosts": [
+  "British Council - 'English & School Education Project Coordinator', Jordan (LinkedIn 4501162541, card dated 2026-12-16) - school-education project, may involve teacher training; details 429 - open in Chrome",
+  "IREX - 'Program Manager', Jordan (LinkedIn 4502106739, 2026-12-16) - IREX ran the BRIDGE inclusive-education activity; topic unknown - check in Chrome",
+  "GulfTalent 655653 / 655654 'Special Education Teacher' UAE (employer not shown in snippet; 656157/656158 are the known Experts Plus Arabic-speaker post) - snippets only",
+  "University of Bahrain Teachers College academic posts incl. Special/Inclusive Education - still unreachable (carried over)"
+ ],
+ "observations": "6 new verified Tes vacancies, all UAE. Best fit: The English College Dubai Primary Learning Support Teacher (no QTS asked, closes 2-3 Jan 2027 - urgent). Raha Gardens SEN Teacher (Taaleem EOI, posted 17/12, needs licence) is medium. RAK Academy x2, Yasmina American and ECD Secondary require QTS/PGCE - low. No new Qatar, Saudi, Kuwait, Oman, Bahrain or Jordan SEN vacancies today. Tes browse/special-needs-* pages always return 0 - use browse/learning-support-international and keyword search instead."
+}
