@@ -1,0 +1,50 @@
+[
+ {
+  "org": "Lifeway Rehabilitation Centre",
+  "org_ar": "",
+  "country": "UAE",
+  "city": "Ajman (also Ras Al Khaimah)",
+  "type": "centre",
+  "website": "lifeway.life",
+  "email": "info@lifeway.life",
+  "source_url": "https://lifeway.life/",
+  "lang": "EN",
+  "fact": "Therapy centres in Ajman and Ras Al Khaimah offering occupational and speech therapy, ABA, social skills training and special education."
+ },
+ {
+  "org": "HK Rehabilitation Centre (Al Hawas Al Khams Rehabilitation Center)",
+  "org_ar": "",
+  "country": "UAE",
+  "city": "Sharjah",
+  "type": "centre",
+  "website": "hkrehab.net",
+  "email": "info@hkrehab.net",
+  "source_url": "https://hkrehab.net/",
+  "lang": "EN",
+  "fact": "Sharjah centre offering neuro-developmental therapy, speech and occupational therapy, skill development and vocational training."
+ },
+ {
+  "org": "Creative Therapy",
+  "org_ar": "",
+  "country": "Oman",
+  "city": "Muscat",
+  "type": "clinic",
+  "website": "creativetherapy-oman.com",
+  "email": "admin@creativetherapy-oman.com",
+  "source_url": "https://www.creativetherapy-oman.com/",
+  "lang": "EN",
+  "fact": "Muscat therapy centre offering occupational, speech, play and behaviour therapy plus one-to-one special education sessions."
+ },
+ {
+  "org": "Steps Rehabilitation Center",
+  "org_ar": "",
+  "country": "Bahrain",
+  "city": "Janabiya",
+  "type": "clinic",
+  "website": "stepsbahrain.com",
+  "email": "admin@stepsrehab.net",
+  "source_url": "https://stepsbahrain.com/",
+  "lang": "EN",
+  "fact": "Rehabilitation centre offering speech and language therapy, occupational therapy, physiotherapy, and psychological and educational assessments."
+ }
+]
