@@ -1,0 +1,49 @@
+{
+ "agent": 4,
+ "date": "2026-12-18",
+ "result": "0 new postings dated in the last 14 days that are not in known_orgs.txt. UAE MOE: nothing above id 1100020590. Two not-yet-known leads below need checking (both UNVERIFIED, pages blocked here).",
+ "leads_for_chrome_session": [
+  {
+   "org": "Amman Academy (private IB school, Amman)",
+   "title": "Learning Support Instructor",
+   "country": "Jordan",
+   "city": "Amman",
+   "where": "https://www.bayt.com/en/jordan/jobs/learning-support-instructor-74872760/ (Arabic: https://www.bayt.com/ar/jordan/jobs/learning-support-instructor-74872760/)",
+   "note": "UNVERIFIED (Bayt blocked; seen in search summary only). Summary says posted 2026/11/10 and 'applications closing in 97 days' (so probably still open). Older than 14 days, so not put in found_4.json; main agent may decide. Requirements not seen. Not in known_orgs. Good fit: Jordan, learning support. School = NoPhD CV; international IB school = English."
+  },
+  {
+   "org": "Success International School (Riyadh)",
+   "title": "Special Education Teacher",
+   "country": "Saudi",
+   "city": "Riyadh",
+   "where": "https://sabbar.com/en/jobs/c-riyadh-r-special-education-teacher/id-fd051f47-69aa-40a0-9dce-a09bc1cb3438",
+   "note": "UNVERIFIED and UNDATED (sabbar blocked). Summary: full-time on-site, middle school, small-group and one-to-one instruction, IEP design; asks BA in special education/education. No deadline or nationality condition seen."
+  },
+  {
+   "org": "MENA Consultant (Greenhouse, client school in Amman)",
+   "title": "Learning Resources Department Supervisor",
+   "country": "Jordan",
+   "city": "Amman",
+   "where": "https://job-boards.eu.greenhouse.io/menaconsultant/jobs/5030500101",
+   "note": "Title now identified (was 'unknown' yesterday). UNVERIFIED, undated. Requires minimum 15 years in special education/learning support, so LOW fit for Amer (5+ years). Listed for completeness only."
+  }
+ ],
+ "skipped_as_stale_or_closed_or_known": [
+  "Known: King's College Riyadh EYFS Intervention Support Teacher Jan 2027, Muscat International School (Amity) Teacher of Inclusion, Canadian School Bahrain LST, Al Shomoukh SEN, GEMS Cambridge SEN temp (GulfTalent 661190), United School International Pearl Island, Etqan, BISR roles",
+  "BISR Al Waha Support for Learning Teacher (Senior), start 3 Jan 2027 - closing date 10/12/2026, closed",
+  "Dar Al Fikr School Jeddah Learning Difficulties Teacher (naukrigulf) - requires Saudi nationality",
+  "Hamilton International School Doha Inclusion Teacher (deadline 30/04/2026), Doha Academy SEN (28/02/2026), Sherborne Qatar SEN (14/12/2025) - closed",
+  "Bayt Learning Support Coordinator Jordan 71844761 / Antal same role - undated, already a lead yesterday",
+  "Bayt 71938131 autism live-in specialist for a family in Amman - private home role",
+  "OpenSooq Amman learning difficulties teacher (posted 14/06/2026) - stale",
+  "Higher Council for Rights of Persons with Disabilities Jordan (apply 1-9/9/2026) - closed",
+  "Kuwait society shadow teacher ad (July 2025), Bayt Kuwait hyperactivity/behaviour specialist 5178221 (old id) - stale",
+  "American Community School Amman Director of Student Support Services (naukrigulf, 2026-06 id) - stale, leadership",
+  "UAE MOE Special Education Specialist 1100018869 (ended 28/06/2026), 1100018082 (03/2026) - closed/stale"
+ ],
+ "dead_ends_dont_repeat": [
+  "uk.jooble.org, bayt.com, sabbar.com fetch (blocked) in addition to yesterday's list",
+  "careers.moe.gov.ae ids 1100020591-1100021000 (empty as of 18/12)",
+  "Arabic UAE autism-centre queries return only MOE/GEMS old items"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-18",
+ "agent": 4,
+ "recency": "since 2026-12-04 (14 days); older or undated items only as leads/skipped in notes_4.json",
+ "method": "WebSearch only (11 calls, standard). No fetch of facebook/x/instagram/tiktok/t.me. curl of careers.moe.gov.ae by id. WebFetch/curl of jooble, bayt, gulftalent, naukrigulf, sabbar all blocked (DNS not allowed / Cloudflare / proxy 403).",
+ "keywords": [
+  "معلم تربية خاصة",
+  "أخصائي تربية خاصة",
+  "مطلوب معلم تربية خاصة",
+  "وظائف الأردن تربية خاصة",
+  "معلم ظل",
+  "أخصائي تعديل سلوك",
+  "أخصائي توحد",
+  "Special Education Teacher",
+  "SEN Teacher",
+  "Learning Support Teacher",
+  "Inclusion Teacher",
+  "Shadow Teacher",
+  "Learning Support Assistant (LSA)",
+  "Special Education Specialist",
+  "Qatar",
+  "UAE",
+  "Saudi",
+  "Kuwait",
+  "Oman",
+  "Bahrain",
+  "Jordan",
+  "قطر",
+  "الإمارات",
+  "الكويت",
+  "الأردن"
+ ],
+ "searches": [
+  "مطلوب معلمة تربية خاصة قطر ديسمبر 2026",
+  "special education teacher vacancy Qatar school December 2026 apply",
+  "وظائف أخصائي تربية خاصة عمان الأردن مركز 2026",
+  "\"learning support\" OR \"inclusion\" teacher Riyadh OR Jeddah school vacancy January 2027",
+  "مطلوب معلم ظل أو أخصائي تعديل سلوك الكويت 2026 مركز",
+  "bayt special education teacher Jordan Amman job December 2026",
+  "\"Learning Support Coordinator\" Amman Jordan school special education job",
+  "Success International School Riyadh special education teacher job",
+  "SEN teacher OR \"learning support teacher\" Muscat OR Bahrain OR Kuwait vacancy \"January 2027\"",
+  "وظائف مراكز التوحد الإمارات أخصائي تربية خاصة ديسمبر 2026",
+  "bayt \"Learning Support Instructor\" Jordan 74872760",
+  "\"Learning Resources Department Supervisor\" Amman special education greenhouse"
+ ],
+ "search_count_note": "12 queries (2 were follow-ups on specific leads).",
+ "uae_moe_check": {
+  "method": "curl https://careers.moe.gov.ae/en/uae/jobs/x-<id>/ for ids 1100020586-1100020640 plus 1100020700, 1100020800, 1100021000.",
+  "result": "No job page above 1100020590. 1100020589 (Sign language Interpreter) and 1100020590 (Braille Specialist) still 'Closed or Expired Job Posting'.",
+  "newest_id_seen": "1100020590 (unchanged)"
+ },
+ "sites_reachable": [
+  "careers.moe.gov.ae"
+ ],
+ "sites_blocked": [
+  "uk.jooble.org (DNS not allowed)",
+  "bayt.com / www.bayt.com (not allowed / Cloudflare 403)",
+  "www.gulftalent.com (Cloudflare 403)",
+  "www.naukrigulf.com (Cloudflare)",
+  "sabbar.com (proxy 403)",
+  "facebook/x/instagram/tiktok/t.me (not fetched by rule)"
+ ]
+}
