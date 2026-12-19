@@ -1,0 +1,54 @@
+{
+ "agent": 2,
+ "date": "2026-12-19",
+ "next_taaleem_id": 1100022358,
+ "notes": [
+  "0 new verified jobs today from agent 2's sites.",
+  "Taaleem: next scan should start at 1100022358 (nothing live 1100022358-1100022800; homepage newest is 1100022357, all 338-357 non-SEN).",
+  "Blocked hosts: www.gulftalent.com (403), Indeed (403), careers.qf.org.qa, recruitment.uob.edu.bh, bahrain.tanqeeb.com, www.wdeftksa.com (not allowed in network). careers.nordangliaeducation.com also blocked.",
+  "Seek Teachers: site still closed (placeholder).",
+  "Already known, skipped: Canadian School Bahrain Learning Support Teacher (Tes 2346718, apply by 2026-12-30); HRInvest Senior ABA Therapist Kuwait; GEMS Cambridge temp SEN Teacher Jan 2027 (GulfTalent 661190 looks like the same post)."
+ ],
+ "leads": [
+  {
+   "org": "University of Bahrain - Mohammed Jaber Al-Ansari College for Teachers (Bahrain Teachers College)",
+   "title": "Academic posts AY 2026/2027 (Instructor / Lecturer ... ) - specialization list includes Inclusive/Special Education",
+   "country": "Bahrain",
+   "url": "https://recruitment.uob.edu.bh/?p=253",
+   "status": "UNVERIFIED - host blocked; posting date and deadline unknown. Previous cycle required MA with GPA 3.0/4.0; Instructor = 2 yrs higher-ed teaching OR 4 yrs school teaching (Amer has 5+ yrs school + part-time university training). Worth asking the user to open it.",
+   "fit": "medium if Instructor rank open (no PhD needed); university -> NoPhD CV"
+  },
+  {
+   "org": "AlMaali Medical Complex",
+   "title": "Teaching Assistants - Special Education (autism, communication/behaviour needs)",
+   "country": "Bahrain",
+   "url": "https://bahrain.tanqeeb.com/jobs-in-bahrain/all/jobs/020736260.html",
+   "status": "UNVERIFIED - host blocked, undated",
+   "fit": "low (assistant level)"
+  },
+  {
+   "org": "مراكز شعاع الأمل",
+   "title": "وظائف معلمين وأخصائيين رجال ونساء بعدد من المدن",
+   "country": "Saudi",
+   "url": "https://www.wdeftksa.com/sa/jobs/19412.md",
+   "status": "UNVERIFIED - host blocked, undated",
+   "fit": "unknown"
+  },
+  {
+   "org": "GulfTalent (employer unnamed)",
+   "title": "SEN Teacher 661571 / Special Education Teacher 662005 (from yesterday)",
+   "country": "UAE",
+   "url": "https://www.gulftalent.com/uae/jobs/sen-teacher-661571",
+   "status": "UNVERIFIED - GulfTalent 403",
+   "fit": "unknown"
+  }
+ ],
+ "blocked_sites": [
+  "www.gulftalent.com",
+  "qa.indeed.com",
+  "careers.qf.org.qa",
+  "recruitment.uob.edu.bh",
+  "bahrain.tanqeeb.com",
+  "www.wdeftksa.com"
+ ]
+}
