@@ -1,0 +1,72 @@
+{
+ "agent": 1,
+ "date": "2026-12-19",
+ "summary": "0 verified new jobs. Nothing on my sites (Bayt, Indeed, Teach Away, Nord Anglia, Aldar, Qatar MoE) was both posted in the last 14 days and not already in known_orgs.txt.",
+ "method": "About 30 WebSearch queries covering all titles_en, titles_ar, skills and ready_searches keywords, combined with the 7 countries (site:bayt.com / indeed / teachaway / nordanglia / aldar / tawtheef, plus Arabic queries). Teach Away: WebFetch of the UAE, Qatar, Saudi, Kuwait, Oman, Bahrain and Jordan country pages (page 1 only; ?page=N always returns page 1) and of 3 SEN job pages.",
+ "rejected": [
+  {
+   "org": "Al Shomoukh International Private School",
+   "title": "Special Educational Needs (SEN) Teacher",
+   "country": "Oman",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/special-educational-needs-sen-teacher-af2aa5",
+   "reason": "Already known (in known_orgs). It also requires QTS or equivalent and uses EHCPs. Teach Away shows 14/12/2026, start Sept 2027."
+  },
+  {
+   "org": "Bloom Education",
+   "title": "Inclusion / SEN Teacher",
+   "country": "UAE",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/inclusion-sen-teacher",
+   "reason": "Closed (deadline 11/06/2026); requires QTS."
+  },
+  {
+   "org": "Liwa International School - Al Qattara",
+   "title": "SEN/Inclusion Teacher",
+   "country": "UAE",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/seninclusion-teacher",
+   "reason": "Closed (no longer accepting applications)."
+  },
+  {
+   "org": "Aldar Charter School - Al Rayana Campus",
+   "title": "Inclusion Teacher",
+   "country": "UAE",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/inclusion-teacher-3",
+   "reason": "Closed; Aug 2026 start; needs PGCE or equivalent."
+  },
+  {
+   "org": "Al Ain University / Sharjah Education Academy / Arabian Gulf University",
+   "title": "Assistant/Associate Professor in Special Education",
+   "country": "UAE",
+   "url": "https://www.gulftalent.com/uae/jobs/associate-professor-or-professor-in-special-education-651937",
+   "reason": "Professor ranks need a completed PhD, which Amer does not have yet. Posting dates also unclear or old."
+  },
+  {
+   "org": "Menaconsultant (Amman)",
+   "title": "Learning Resources Department Supervisor",
+   "country": "Jordan",
+   "url": "https://job-boards.eu.greenhouse.io/menaconsultant/jobs/5030500101",
+   "reason": "Requires at least 15 years of experience. Greenhouse is blocked here, so this is unverified."
+  }
+ ],
+ "leads": [
+  "Bayt 75319684 'Teaching Assistant': Compass International School Doha (Nord Anglia), Qatar. The snippet says 'Yesterday' and application closes in 118 days, but that is unverified because Bayt is blocked. It is a general TA post, not an SEN post, needing 2+ yrs as a TA. Low fit. Compass is a known org, but this is a different post. https://www.bayt.com/en/qatar/jobs/teaching-assistant-75319684/",
+  "Bayt 75501147 'Head - Inclusion' (UAE): Aldar Education, Jan 2027. This is almost certainly the known 'Aldar Education | Head - Inclusion' post (also on talentmate 2611-1828-2735). It requires a qualified teacher with an MA-level SEN qualification and 5+ yrs leading SEN. Not reported. https://www.bayt.com/en/uae/jobs/head-inclusion-75501147/",
+  "Bayt 75255042 'SEN Teacher': Apple School, Dubai. The snippet says '30+ days ago' and the deadline is 29/01/2027. It is older than 14 days, so not reported. The requirements fit Amer well (SpEd degree, IEP/BSP writing, mentoring LSAs). The user may want to check it in Chrome. https://www.bayt.com/en/uae/jobs/sen-teacher-75255042/",
+  "Bayt 75188124 'Student Support Specialist': Etqan Global Academy, Qatar (Nord Anglia). Already known.",
+  "ae.indeed.com 'Special Education Teacher jobs in Dubai': one centre wants an MA in SpEd plus at least 2 yrs of UAE special-needs experience. The employer and date are not visible because Indeed is blocked. https://ae.indeed.com/Special-Education-Teacher-jobs-in-Dubai",
+  "GulfTalent IDs sen-teacher-661571 (UAE) and inclusion-teacher-659026 (UAE) appeared in searches with high, likely recent IDs but no details. GulfTalent belongs to agent 2's group and is blocked here.",
+  "Kuwait 'Learning & Behavioral Specialist' at a special education organization (tanqeeb 20608229) prefers an educational psychology licence. Undated; tanqeeb is blocked.",
+  "Emirates Autism Center (Abu Dhabi) 'Special Education Teacher' (qureos). Requires a BA in SpEd. Undated, not verified.",
+  "Saudi: Children with Disabilities Association (جمعية الأطفال ذوي الإعاقة) advertised special-education specialist posts on 12/07/2026 and 08/09/2026. Old, and usually for Saudis only.",
+  "University of Bahrain recruitment (recruitment.uob.edu.bh/?p=253): AY 2026/2027 academic posts including Lecturer/Instructor in Inclusive/Special Education. Date and status unverified (same lead as 18/12). The user should check it in a browser."
+ ],
+ "blocked": [
+  "careers.nordangliaeducation.com and careers.nordanglia.com are blocked by the proxy (403) and by WebFetch (ENOTFOUND). The Nord Anglia Middle East portal could not be read.",
+  "The Aldar jobs portal is Oracle HCM (fa-etxx-saasfaprod1.fa.ocs.oraclecloud.com, site CX_1) and is blocked (403). aldaracademies.com/join-our-team only links to it.",
+  "Bayt, Indeed, GulfTalent, Naukrigulf, Tanqeeb and Greenhouse were used through WebSearch snippets only, as on previous days.",
+  "Qatar MoE (tawtheef.edu.gov.qa): no special-education recruitment notice found in the last 14 days."
+ ],
+ "tips": [
+  "Teach Away: WebFetch ignores ?page=N and /special-education returns 404, so only the 20 newest listings per country can be read. UAE page 1 (16-19/12), Saudi (18/12), Kuwait (15-18/12), Qatar, Bahrain and Jordan (none) had no SEN roles. Oman had only the known Al Shomoukh SEN post.",
+  "Allowing careers.nordangliaeducation.com and fa-etxx-saasfaprod1.fa.ocs.oraclecloud.com would let agent 1 read the Nord Anglia and Aldar portals directly. The Aldar REST endpoint is /hcmRestApi/resources/latest/recruitingCEJobRequisitions?finder=findReqs;siteNumber=CX_1,keyword=..."
+ ]
+}
