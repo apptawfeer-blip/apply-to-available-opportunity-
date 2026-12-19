@@ -1,0 +1,53 @@
+{
+ "agent": 4,
+ "date": "2026-12-19",
+ "result": "0 postings dated 2026-12-05 or later that fit Amer and are not in known_orgs.txt. The search index surfaces almost no fresh social-media posts; newest relevant X item was ISG (Khobar/Jubail) dated 2026-12-01 (older than 14 days, and ISG schools are already in known_orgs).",
+ "login_needed": [
+  "facebook.com groups (e.g. 'Dubai Shadow Teachers', 'Teaching Jobs in Dubai UAE', 'Teaching Jobs in Gulf', 'وظائف مدرسين فى الكويت', 'Jobs in gulf - Jordan') – post lists/dates need login",
+  "instagram.com accounts (@careers.om, @autism.teachers, @kcld_support) – posts need login",
+  "x.com search/timelines – live search needs login (only indexed single posts visible)",
+  "tiktok.com – discover/tag pages only, no dated posts"
+ ],
+ "leads_for_chrome_session": [
+  {
+   "org": "ISG – International Schools Group (Khobar & Jubail)",
+   "country": "Saudi",
+   "where": "https://x.com/isaudiiNews/status/2127798423290286232",
+   "note": "X post dated 2026-12-01 (from status id): 30 vacancies incl. teachers, coordinators, counsellors. Not specific to SEN; ISG schools ASD/BSD already in known_orgs. >14 days. Check ISG careers in Chrome for any learning-support/inclusion role."
+  },
+  {
+   "org": "Unnamed recruiter (Dubai/Abu Dhabi SEN recruitment)",
+   "country": "UAE",
+   "where": "https://www.facebook.com/photo/?fbid=5125886884119592&set=a.287871224587873",
+   "note": "UNDATED, UNVERIFIED: recruiter says it is recruiting educators for Dubai & Abu Dhabi incl. Special Education/SEN, BA in education required. No org name/contact seen. Check date and legitimacy (no fees) in Chrome."
+  },
+  {
+   "org": "مركز أمان لتأهيل ذوي الإعاقة – رأس الخيمة",
+   "country": "UAE",
+   "where": "https://www.facebook.com/amancenterfordisapilities/",
+   "note": "UNDATED: search summary mentions a behaviour-modification specialist (أخصائية تعديل سلوك) ad asking BA psychology; female wording. Date and requirements unverified."
+  },
+  {
+   "org": "Qatar MoEHE / Civil Service Bureau",
+   "country": "Qatar",
+   "where": "https://x.com/QatarAfedne/status/2097639766300795326",
+   "note": "Dated 2026-09-09 (old). Government school teacher/specialist posts via tawtheef.edu.gov.qa; usually Qatari priority. Only as background."
+  },
+  {
+   "org": "Doha special-needs centres (no dated ads found)",
+   "country": "Qatar",
+   "where": "https://www.facebook.com/MindInstituteQa/ ; https://www.facebook.com/qatarautismcenter/ ; https://www.facebook.com/p/Omega-Center-for-Special-Needs-Education-100055110835206/ ; https://www.facebook.com/DICFORSPECIALNEEDS/ ; https://www.facebook.com/nedaacenter.qatar/ ; https://www.facebook.com/qrcqtr/",
+   "note": "Centre pages only, no vacancy posts visible without login. Candidates for open applications / Chrome check (compare with old system lists before contacting)."
+  }
+ ],
+ "skipped_as_stale_or_ineligible": [
+  "Saudi centre ads on X (رواد التأهيل الرياض 2026-07-22, رواد التمكين الطائف, غرس الطموح المدينة, عبور الرياض 2025-12-01, عزم بريدة, آراء الرواد 2021) – old and/or Saudi nationality required",
+  "Shadow-teacher posts (Eastern Province 2025-09-01, Diriyah nursery 2024, Dubai Shadow Teachers group – female with own visa, undated)",
+  "Kuwait: teacher plea post 2026-11-29 (not a vacancy); KCLD Instagram (no ad)",
+  "UK/US school posts (Shenstone, Spirit Lake, Bonduel) – out of region"
+ ],
+ "dead_ends_dont_repeat": [
+  "site:facebook.com / site:x.com / site:instagram.com operators are ignored by WebSearch – use allowed_domains instead",
+  "allowed_domains social searches return mostly 2021–2026-09 X posts; nothing ≥ 2026-12-05 for SEN in 26 queries"
+ ]
+}
