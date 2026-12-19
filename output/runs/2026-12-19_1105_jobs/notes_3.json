@@ -1,0 +1,46 @@
+{
+ "agent": 3,
+ "date": "2026-12-19",
+ "coverage_format": "coverage_3.json is a plain list (dedup reads it as a list; yesterday's dict format did not register keywords).",
+ "method": {
+  "LinkedIn": "Guest search API, f_TPR=r259200 (3 days), 12-25 s gaps. Phase A (11 queries): 'special education' x Qatar/UAE/Saudi/Kuwait/Oman/Bahrain/'Amman, Jordan'; 'learning support' x Qatar/Saudi (UAE retried OK later); 'SEN Teacher' x Middle East. Detail pages fetched first: 4502501915 (Al Ghad, 200), 4502928429 (GEMS Winchester, 429 then 200 after 25 s), 4501197268 (Cranleigh Teacher-Inclusion = known Cranleigh 'Teacher of Inclusion - August 2027'). Phase B: all 66 keywords verbatim x 'Middle East' + 'learning support' x Kuwait/Oman/Bahrain/Amman/UAE + 'inclusion' x Qatar/UAE/Saudi/Kuwait; 429s retried at 22 s. Final failures: 'عضو هيئة تدريس' (covered by WebSearch instead) and 'SEN' (covered on Tes). Note: location 'Middle East' returns mostly irrelevant/Turkey/Iraq jobs - country locations are more useful.",
+  "TES": "WebFetch: search keywords=SEN / inclusion / special education / 'SEN teacher' sorted by date (page 1), browse learning-support-international (0 today), learning-support-united-arab-emirates (42; page 1 only, ?page=2 returns same page), learning-support-qatar (2, known), learning-support-saudi-arabia (0), learning-support-kuwait (1, known). Location parameter on /jobs/search is ignored.",
+  "SEK Qatar": "curl sekqatar.teamtailor.com/jobs: only 'PYP Homeroom Teacher' - no SEN post.",
+  "GEMS": "Search page is JS; WebSearch site:careers.gemseducation.com only returns old/expired (5481468). New GEMS SEN post found via LinkedIn (Winchester SENCO Lead).",
+  "UAE MoE": "Probed careers.moe.gov.ae/en/uae/jobs/x-<id>/ for 1100022180-1100022399 and 1100022400/500: live pages only 1100022270 Talents and Skills Executive, 1100022271 Talent and Innovation Specialist, 1100022305 PE Teacher. No SEN posts.",
+  "Naukrigulf": "Blocked; WebSearch snippets only. All SEN job IDs seen date to 2025 or Mar-Jun 2026 (jid ddmmyy), none Dec 2026.",
+  "Google Jobs via WebSearch": "10 WebSearch queries (EN+AR: Qatar SpEd, Gulf AR SpEd, Naukrigulf Kuwait/Oman/Bahrain, Oman/Bahrain LS 2027, shadow teacher AR, lecturer SpEd, Jordan inclusion, Riyadh/Jeddah LS 2027, Doha inclusion 2027, Kuwait SEN 2027, عضو هيئة تدريس التربية الخاصة). No new verifiable vacancies beyond known ones."
+ },
+ "blocked_hosts": [
+  "naukrigulf.com",
+  "gulftalent.com",
+  "bayt.com",
+  "wdeftksa.com",
+  "LinkedIn jobs/view intermittent 429"
+ ],
+ "excluded_known_or_not_fit": [
+  "LinkedIn 4501197268 Cranleigh Abu Dhabi Teacher - Inclusion (Aug 2027) = known 'Teacher of Inclusion - August 2027'",
+  "LinkedIn 4502016187 Yasmina American Inclusion Teacher, 4493418085 Al Shohub Teacher-Inclusion, 4501166008 Assistant Principal-Inclusion, 4501615638 Virginia American - known",
+  "LinkedIn 4492633349 Inclusion Assistant - Abdulla Bin Otaiba Charter School - UAEN: UAE nationals only (rejected in earlier runs)",
+  "LinkedIn 4499904644 Care Point (Jeddah) ABA/speech/OT specialists - known",
+  "Tes: Newton International School D-Ring 'Primary Teacher – August 2027' (mainstream, not SEN); all UAE learning-support page-1 items known",
+  "Kuwait English School SEN posts (Pravasi News 08/12) - known"
+ ],
+ "leads_unverified": [
+  {
+   "lead": "جمعية الأطفال ذوي الإعاقة (Saudi) – وظائف أخصائيات تربية خاصة في 4 مدن",
+   "url": "https://www.wdeftksa.com/sa/jobs/100226.md",
+   "why_not_listed": "host blocked, date unknown; title says أخصائيات (female) - likely women only"
+  },
+  {
+   "lead": "جامعة الطائف – وظائف أكاديمية شاغرة لحملة الدكتوراه والماجستير",
+   "url": "https://sabq.org/article/di5gBt3",
+   "why_not_listed": "specialisations/date not visible in snippet; not opened"
+  },
+  {
+   "lead": "Muscat University Special Education Specialist (SES)",
+   "url": "https://muom.odoo.com/jobs/detail/special-education-specialist-ses-255",
+   "why_not_listed": "already known (Muscat University | Special Education Specialist)"
+  }
+ ]
+}
