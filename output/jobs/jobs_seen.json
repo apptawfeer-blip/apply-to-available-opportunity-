@@ -551,7 +551,18 @@
   "t2:learning support teacher for primary|uae|english": "2026-12-18",
   "u:tes.com/jobs/vacancy/secondary-learning-support-teacher-united-arab-emirates-2369564": "2026-12-18",
   "t:english college dubai isp|secondary learning support teacher|uae": "2026-12-18",
-  "t2:secondary learning support teacher|uae|english": "2026-12-18"
+  "t2:secondary learning support teacher|uae|english": "2026-12-18",
+  "t2:head inclusion al ghad charter january 2027|uae|aldar": "2026-12-19",
+  "u:linkedin.com/jobs/view/4502501915": "2026-12-19",
+  "li:4502501915": "2026-12-19",
+  "t:aldar education al ghad charter|head inclusion al ghad charter january 2027|uae": "2026-12-19",
+  "li:4502928429": "2026-12-19",
+  "t2:assistant headteacher whole senco lead august 2027|uae|gems": "2026-12-19",
+  "t:gems winchester dubai gems education|assistant headteacher whole senco lead august 2027|uae": "2026-12-19",
+  "u:linkedin.com/jobs/view/4502928429": "2026-12-19",
+  "t:aspen heights british|inclusion class teacher august 2027|uae": "2026-12-19",
+  "t2:inclusion class teacher august 2027|uae|aspen": "2026-12-19",
+  "u:tes.com/jobs/vacancy/inclusion-class-teacher-august-2027-united-arab-emirates-2370419": "2026-12-19"
  },
  "jobs": [
   {
@@ -2000,6 +2011,30 @@
    "org": "The English College Dubai (ISP)",
    "country": "UAE",
    "url": "https://www.tes.com/jobs/vacancy/secondary-learning-support-teacher-united-arab-emirates-2369564",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Head - Inclusion - Al Ghad Charter School - January 2027",
+   "org": "Aldar Education - Al Ghad Charter School",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4502501915",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Assistant Headteacher – Whole School SENCO Lead (August 2027)",
+   "org": "GEMS Winchester School, Dubai (GEMS Education)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4502928429",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Inclusion Class Teacher - August 2027",
+   "org": "Aspen Heights British School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-class-teacher-august-2027-united-arab-emirates-2370419",
    "method": "website"
   }
  ]
