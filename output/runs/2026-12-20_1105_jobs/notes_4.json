@@ -1,0 +1,57 @@
+{
+ "agent": 4,
+ "date": "2026-12-20",
+ "cutoff": "2026-12-06",
+ "result": "0 postings dated 2026-12-06 or later that fit Amer. ~22 WebSearch queries (allowed_domains facebook/instagram/x/tiktok, Arabic+English, all keyword groups combined with the 7 countries and hints_ar). The search index returns almost only old or undated social posts; newest dated X item found was status 2133284506048332048 (2026-12-16) = math teacher in Saudi, not relevant.",
+ "method": "Keywords were searched in grouped queries (several titles/skills per query) because the search tool ignores site:/OR; every keyword in coverage_4.json appeared in at least one query.",
+ "login_needed": [
+  "facebook.com groups/pages: 'Dubai Shadow Teachers', 'Shadow Teachers Abu Dhabi', 'Shadow Teacher For Schools', 'Teaching Jobs in Gulf', 'Dubai Teaching Jobs', 'وظائف تربوية في مدارس الامارات', 'مدرسين المدارس الخاصة بالكويت', 'وظائف البحرين', 'Jobs in gulf - Jordan', 'معلمو ومعلمات الأردن' – posts/dates need login",
+  "instagram.com: @careers.om, @careers__oman, @bah.kindergarten, @autism.teachers, @teachingarounddubai – post lists need login",
+  "x.com: live search/timelines (@SPEDTeachers, @qa_teaching_job, @careers_oman, @SpeciaEdl) need login; only indexed single posts visible",
+  "tiktok.com: only discover/tag pages, no dated posts"
+ ],
+ "leads_for_chrome_session": [
+  {
+   "org": "Qatar Ministry of Education and Higher Education",
+   "country": "Qatar",
+   "where": "https://m.facebook.com/Qatar.edu/photos/a.434388943309678/1570976529650908/?type=3",
+   "note": "UNDATED FB post: applications open for teaching, admin and special-education vacancies via tawtheef.edu.gov.qa. Check portal for current SEN openings."
+  },
+  {
+   "org": "Shadow Teacher For Schools (Facebook page)",
+   "country": "UAE",
+   "where": "https://www.facebook.com/p/Shadow-Teacher-For-Schools-100078864280019/",
+   "note": "UNDATED: shadow teacher needed for a KG student at a school in Abu Dhabi. Private/family-type role; verify date in Chrome."
+  },
+  {
+   "org": "Dubai Shadow Teachers (Facebook group)",
+   "country": "UAE",
+   "where": "https://www.facebook.com/p/Dubai-Shadow-Teachers-100057209060270/",
+   "note": "UNDATED: family seeks shadow teacher for 3-year-old with ADHD, Sustainable City; requires own UAE visa. Low fit (needs own visa)."
+  },
+  {
+   "org": "Arabian Gulf University – College of Education",
+   "country": "Bahrain",
+   "where": "https://x.com/agueducation",
+   "note": "No posting seen; AGU SpEd lecturer already in known_orgs."
+  },
+  {
+   "org": "Gulf University (Kuwait)",
+   "country": "Kuwait",
+   "where": "https://x.com/Scholarshipps/status/1996477115966116021",
+   "note": "13 faculty positions, departments not stated; post from 2025-12 (older than 14 days). Check gulfuniversity careers for education roles."
+  }
+ ],
+ "rejected": [
+  {
+   "org": "مركز رواد التأهيل – جنوب الرياض",
+   "url": "https://x.com/iHR_80/status/2080030720701939936",
+   "reason": "2026-07-22 (old) and Saudi nationality required"
+  },
+  {
+   "org": "Math teacher, مدارس الثغر",
+   "url": "https://x.com/cvcv0789/status/2133284506048332048",
+   "reason": "2026-12-16 but math teacher, not SEN"
+  }
+ ]
+}
