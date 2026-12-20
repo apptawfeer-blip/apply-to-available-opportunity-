@@ -1,0 +1,61 @@
+{
+ "agent": 3,
+ "date": "2026-12-20",
+ "result": "0 new vacancies. Every relevant SEN/inclusion post seen in the 2-day LinkedIn window and on Tes is already in known_orgs.txt.",
+ "method": {
+  "LinkedIn": "Guest search API (jobs-guest/.../seeMoreJobPostings/search), f_TPR=r172800, 13 s gap + 25 s back-off on 429 (all 133 queries finally returned 200). Phase A (33): 'special education','learning support','inclusion' x Qatar/United Arab Emirates/Saudi Arabia/Kuwait/Oman/Bahrain/'Amman, Jordan'; 'SEN teacher','special needs','autism','ABA' x Qatar/UAE/Saudi. Phase B (100): every titles_en keyword x UAE (+ Qatar for first ~20 and Saudi for first 7), every titles_ar keyword x Saudi Arabia, every skills keyword x UAE, ready_searches x UAE+Qatar. List trimmed mid-run because 429 back-offs slowed it to ~2 queries/min. Detail pages fetched: 4504321408, 4502814620, 4502947356 (see not_fit). Qatar, Kuwait and Oman returned 0 SEN posts in the 2-day window. Single-word skill keywords (IEP, SEN, ADHD, Assessment...) return almost only non-education noise.",
+  "TES": "WebFetch /jobs/search?keywords=SEN|inclusion|learning support|special education&sort=date (page 1 each): only Gulf SEN item = Aspen Heights 'Inclusion Class Teacher - August 2027' (known). /jobs/browse/learning-support-united-arab-emirates now returns 0 results (yesterday 42); BISR employer page lists 9 mainstream posts, no Support for Learning.",
+  "SEK Qatar": "curl sekqatar.teamtailor.com/jobs: only 'PYP Homeroom Teacher' (no SEN).",
+  "GEMS": "Search page is JS; sitemap.xml has no job URLs. WebSearch gives only older posts (5481468 expired 7 Nov; Al Barsha National Jan 2027 via talentmate Oct 2026). New GEMS SEN post via LinkedIn = Winchester SENCO Lead (known).",
+  "UAE MoE": "Probed careers.moe.gov.ae/en/uae/jobs/x-<id>/ for 1100022400-1100022700: all 302 (no new postings).",
+  "Naukrigulf": "Blocked; WebSearch snippets only. SEN job IDs seen all date to 2025 or early 2026 (jid ddmmyy), none Dec 2026.",
+  "Google Jobs via WebSearch": "~14 queries (EN+AR): Qatar SpEd Dec 2026, Arabic SpEd Dec 2026, Naukrigulf SpEd, LS/inclusion Muscat/Bahrain/Kuwait 2027, Lecturer Special Education 2027, GEMS inclusion Jan 2027, Qatar Arabic specialist, shadow teacher/LSA Doha, Kuwait/Oman/Bahrain Arabic, Amman inclusion, Riyadh/Jeddah LS 2027, behaviour specialist, early intervention, educational diagnostician/assessment, instructional coach/teacher trainer, university faculty 1448, shadow teacher Arabic. No verifiable new vacancy dated within 14 days."
+ },
+ "blocked_hosts": [
+  "naukrigulf.com",
+  "gulftalent.com",
+  "bayt.com",
+  "jobxdubai.com",
+  "founditgulf.com",
+  "ewdifh.com / wdeftksa.com"
+ ],
+ "not_fit": [
+  "LinkedIn 4504321408 Beam - International School of Creative Science (Sharjah) 'Assistant Teacher (Immediate Start)': general classroom teaching assistant, not SEN (posted 19/12).",
+  "LinkedIn 4502814620 Vertex Consultancy Services 'Associate Professor' (A'ali, Bahrain): PhD required, discipline unspecified.",
+  "LinkedIn 4502947356 supplyteachers.ae 'Cover / Supply Teachers Wanted Abu Dhabi': generic cover teaching, not SEN.",
+  "LinkedIn 4502812559 Bloom center (Amman) 'Speech And Language Pathologist': SLP licence role, not Amer's field.",
+  "Tes 2370430 Newton International School D-Ring 'Primary Teacher – August 2027': mainstream."
+ ],
+ "known_skipped": [
+  "LinkedIn 4502501915 Aldar Al Ghad Head - Inclusion (known)",
+  "LinkedIn 4502928429 GEMS Winchester Assistant Headteacher – Whole School SENCO Lead (known)",
+  "Tes 2370419 Aspen Heights Inclusion Class Teacher - August 2027 (known)"
+ ],
+ "leads_unverified": [
+  {
+   "lead": "British International School Riyadh - 'Support for Learning Teacher - Al Waha Campus - Required August 2027', 'Support for Learning Teacher (Whole School) - DQ Campus - Aug 2027', 'Head of Support for Learning (SENCo) - Al Waha - Aug 2027'",
+   "url": "https://jobxdubai.com/jobs/4308-support-for-learning-teacher-al-waha-campus-required-august-2027",
+   "why_not_listed": "aggregator host blocked, posting date unknown; not on BISR Tes employer page today. Known_orgs has only the Al Hamra SFL posts. Worth checking on bisr.com.sa careers (QTS likely required)."
+  },
+  {
+   "lead": "Al Ain University - Assistant/Associate Professor / Lecturer in Special Education (Abu Dhabi)",
+   "url": "https://www.naukrigulf.com/assistant-associate-professor-in-special-education-jobs-in-abu-dhabi-uae-in-al-ain-university-of-science-and-technology-2-to-5-years-n-cd-95579-jid-161225000091",
+   "why_not_listed": "host blocked; jid suggests 16/12/2025 (a year old)."
+  },
+  {
+   "lead": "GEMS Wellington (Dubai Hills) Inclusion Teacher January 2027 / GEMS World Academy Alternative Pathway (SEND) Teacher - Jan",
+   "url": "https://www.founditgulf.com/job/alternative-pathway-send-teacher-jan-gems-education-united-arab-emirates-69372752",
+   "why_not_listed": "aggregator snippets only, no posting date, hosts blocked."
+  },
+  {
+   "lead": "Canadian School Bahrain Learning Support Teacher (apply by 30/12/2026)",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-bahrain-2346718",
+   "why_not_listed": "already known (Canadian School Bahrain | Learning Support Teacher)."
+  },
+  {
+   "lead": "جمعية الأطفال ذوي الإعاقة (Saudi) وظائف تعليمية في عدة مناطق",
+   "url": "https://www.ewdifh.com/jobs/85581",
+   "why_not_listed": "host blocked, date unknown."
+  }
+ ]
+}
