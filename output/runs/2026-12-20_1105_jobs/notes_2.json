@@ -1,0 +1,66 @@
+{
+ "agent": 2,
+ "date": "2026-12-20",
+ "next_taaleem_id": 1100022358,
+ "notes": [
+  "0 new verified jobs today from agent 2's sites.",
+  "Taaleem: IDs 1100022358-1100022420 all redirect to file-not-found; homepage newest still 1100022357 (all 349-357 non-SEN: science/maths/homeroom). Next scan starts at 1100022358.",
+  "Akhtaboot Middle East board (71 jobs, all 3 pages) read: no SEN/inclusion posts in the last 14 days (only Ahliyyah-Mutran Counselor/SLT from 02-12-2026, older than 14 days and not a fit).",
+  "Seek Teachers: site still closed (placeholder page, info@seekteachers.com).",
+  "Qatar Foundation: www.qf.org.qa/careers only links to careers.qf.org.qa (blocked). TeachAway special-education listings for the 7 countries show only Aldar Al Danah SEN Teacher and Al Shomoukh SEN Teacher (Oman, posted 2026-12-14), both already in known_orgs.",
+  "Saudi Cultural Attache Amman: no contracting ad for special education found by search.",
+  "GulfTalent and Indeed: 403 (snippets only). Newest GulfTalent SEN IDs seen in search: 662005, 661571, 665434 (Director of Inclusion and Student Services - looks like GEMS World Academy Abu Dhabi, already known).",
+  "Already known, skipped: Canadian School Bahrain Learning Support Teacher (Tes 2346718, apply by 2026-12-30); Al Shomoukh SEN Teacher Oman; GEMS Cambridge temp SEN Teacher Jan 2027 (GulfTalent 661190)."
+ ],
+ "leads": [
+  {
+   "org": "UNICEF Oman",
+   "title": "Consultant for development of a home visiting programme and Portage training for families with children with disabilities (remote, 14 months)",
+   "country": "Oman",
+   "url": "https://jobs.unicef.org/en-us/job/595223/consultant-for-development-of-a-home-visiting-programme-and-implementing-of-portage-training-for-families-with-children-with-disabilities-muscat-oman-remote-work-14-months",
+   "status": "UNVERIFIED - host jobs.unicef.org not allowed; posting date and deadline unknown",
+   "fit": "possible (early intervention/families of children with disabilities); consultancy level may need more experience"
+  },
+  {
+   "org": "Middle East International School, Doha",
+   "title": "Early Intervention SEN Support Teacher",
+   "country": "Qatar",
+   "url": "",
+   "status": "UNVERIFIED - search snippet only, no URL/date",
+   "fit": "medium"
+  },
+  {
+   "org": "Unnamed employer (via Qureos)",
+   "title": "Special Educator (Qatar, QCHP eligibility required)",
+   "country": "Qatar",
+   "url": "https://app.qureos.com/jobs/special-educator-1771969296144",
+   "status": "UNVERIFIED - not opened; date unclear; QCHP licence requirement",
+   "fit": "low-medium (licence gap)"
+  },
+  {
+   "org": "GulfTalent (employer unnamed)",
+   "title": "SEN Teacher 661571 / Special Education Teacher 662005",
+   "country": "UAE",
+   "url": "https://www.gulftalent.com/uae/jobs/special-education-teacher-662005",
+   "status": "UNVERIFIED - GulfTalent 403 (carried from yesterday)",
+   "fit": "unknown"
+  },
+  {
+   "org": "University of Bahrain - Bahrain Teachers College",
+   "title": "Academic posts AY 2026/2027 incl. Inclusive/Special Education",
+   "country": "Bahrain",
+   "url": "https://recruitment.uob.edu.bh/?p=253",
+   "status": "UNVERIFIED - host blocked (carried)",
+   "fit": "medium if Instructor rank"
+  }
+ ],
+ "blocked_sites": [
+  "www.gulftalent.com",
+  "qa.indeed.com",
+  "careers.qf.org.qa",
+  "recruitment.uob.edu.bh",
+  "sabbar.com",
+  "www.ewdifh.com",
+  "jobs.unicef.org"
+ ]
+}
