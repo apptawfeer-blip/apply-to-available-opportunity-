@@ -1,0 +1,137 @@
+{
+ "agent": 1,
+ "date": "2026-12-20",
+ "summary": "0 verified new jobs. On my sites (Bayt, Indeed, Teach Away, Nord Anglia, Aldar, Qatar MoE) nothing was both posted in the last 14 days and not already in known_orgs.txt.",
+ "method": "About 30 WebSearch queries across all titles_en, titles_ar, skills and ready_searches with the 7 countries (site:bayt.com, indeed, teachaway, nordanglia, aldar, tawtheef, careers.moe.gov.ae, plus Arabic queries). Teach Away: WebFetch of the 7 country pages and the special-education filter for UAE, Qatar, Saudi, Kuwait, Oman. Nord Anglia and Aldar: WebFetch of their Tes employer pages (Aldar group, NAIS Abu Dhabi, NAS Dubai, BIS Abu Dhabi, SISD, NAIS Al Khor, Compass Doha, BSK Kuwait); page 1 only, ?page=N returns page 1. None list an SEN/inclusion role on page 1.",
+ "leads": [
+  {
+   "org": "Apple School",
+   "title": "SEN Teacher",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "https://www.bayt.com/en/uae/jobs/sen-teacher-75255042/",
+   "note": "Bayt snippet only (403 from this container). Says posted 30+ days ago, closes 2027-01-29. Requires BA/MA Special Education + SEN teaching experience. Older than 14 days, so not in found. Unverified; the user could check it on Bayt himself."
+  },
+  {
+   "org": "Apple School",
+   "title": "SENDCO",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "https://www.bayt.com/en/uae/jobs/sendco-73973761/",
+   "note": "Bayt/JobLeads snippet only; older ID, posting date unknown; asks for SENDCO qualification + 3-5 yrs teaching. Unverified."
+  },
+  {
+   "org": "British International School Riyadh (BISR)",
+   "title": "Head of Support for Learning (SENCo) - Al Waha Campus - Required August 2027",
+   "country": "Saudi",
+   "city": "Riyadh",
+   "url": "https://jobxdubai.com/jobs/4329-head-of-support-for-learning-senco-al-waha-campus-required-august-2027",
+   "note": "Search snippet only (jobxdubai.com not reachable). Not in known_orgs (known has BISR Al Hamra Support for Learning Teacher posts). Posting date unknown; British schools usually want QTS. Check on BISR careers."
+  },
+  {
+   "org": "Downe House Riyadh (Cognita)",
+   "title": "Special Education Needs Coordinator (SENCO) - August 2027",
+   "country": "Saudi",
+   "city": "Riyadh",
+   "url": "",
+   "note": "Search summary only, no URL or date. Unverified."
+  },
+  {
+   "org": "Tawteen (Oman, for a client)",
+   "title": "Specialist for Students with Disabilities",
+   "country": "Oman",
+   "city": "",
+   "url": "https://www.naukrigulf.com/job-title-specialist-for-students-with-disabilities-jobs-in-oman-in-tawteen-2-to-7-years-n-cd-40002487-jid-161225501578",
+   "note": "Naukrigulf link only (blocked). jid suggests 16-12 posting; year unclear. Worth checking; 2-7 yrs experience."
+  },
+  {
+   "org": "Taibah University",
+   "title": "فرص تعاون أكاديمي (بكالوريوس فأعلى)",
+   "country": "Saudi",
+   "city": "Medina",
+   "url": "https://www.jobzaty.com/job/taibahu-academic-cooperation-34628",
+   "note": "Aggregator snippet: applications 13-17 Dec 2026 (closed now); specialties not stated."
+  },
+  {
+   "org": "Expat.com poster (Riyadh)",
+   "title": "Shadow Teacher / Learning Support Assistant",
+   "country": "Saudi",
+   "city": "Riyadh",
+   "url": "https://www.expat.com/en/jobs/middle-east/saudi-arabia/riyadh/179-other-teaching/707106-shadow-teacher---learning-support-assistant.html",
+   "note": "Snippet only; start 28 Sep 2026, likely old. Unverified."
+  }
+ ],
+ "rejected": [
+  {
+   "org": "Al Shomoukh International Private School",
+   "title": "Special Educational Needs (SEN) Teacher",
+   "country": "Oman",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/special-educational-needs-sen-teacher-af2aa5",
+   "reason": "Already known (known_orgs); requires QTS or equivalent."
+  },
+  {
+   "org": "Aldar Charter School - Al Danah Campus",
+   "title": "SEN Teacher - Al Danah Campus",
+   "country": "UAE",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/sen-teacher-al-danah-campus",
+   "reason": "Already known (known_orgs)."
+  },
+  {
+   "org": "Canadian School Bahrain",
+   "title": "Learning Support Teacher",
+   "country": "Bahrain",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-bahrain-2346718",
+   "reason": "Already known (known_orgs); deadline 2026-12-30."
+  },
+  {
+   "org": "Etqan Global Academy (Nord Anglia)",
+   "title": "Student Support Specialist / Support Specialist Teacher",
+   "country": "Qatar",
+   "url": "https://www.bayt.com/en/qatar/jobs/student-support-specialist-75188124/",
+   "reason": "Already known (known_orgs); posted 14 Oct 2026."
+  },
+  {
+   "org": "International Schools Group - British School Dhahran",
+   "title": "Learning Support Teacher",
+   "country": "Saudi",
+   "url": "",
+   "reason": "Known; deadline 8 Dec 2026 passed."
+  },
+  {
+   "org": "British International School Riyadh",
+   "title": "Support for Learning Teacher (Senior School) - Al Waha - Required Immediately",
+   "country": "Saudi",
+   "url": "https://jobxdubai.com/jobs/4252-support-for-learning-teacher-senior-school-al-waha-campus-required-immediately",
+   "reason": "Closing date 10 Dec 2026 passed."
+  },
+  {
+   "org": "Edvectus client, Jeddah",
+   "title": "SEN & Learning Support Teacher (KG/Lower Primary)",
+   "country": "Saudi",
+   "url": "https://app.qureos.com/jobs/sen-learning-support-teacher-kg-jeddah-saudi-arabia-august-2026-1772219845705",
+   "reason": "Female only (Ministry rule) and Aug 2026 start (old); Edvectus already contacted and declined 26/11."
+  },
+  {
+   "org": "Ministry of Education UAE",
+   "title": "Special Education Specialist (Ajman) and other MoE SEN posts",
+   "country": "UAE",
+   "url": "https://careers.moe.gov.ae/en/uae/jobs/special-education-specialist-1100018869/",
+   "reason": "Closed (expired 2026-06-28); other MoE SEN posts from Mar-Oct 2026 also expired."
+  },
+  {
+   "org": "Aldar Education",
+   "title": "Teacher - Inclusion - January 2027",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/teacher-inclusion-aldar-education-january-2027-abu-dhabi-2343538",
+   "reason": "Known; apply by 15/12/2026 passed."
+  }
+ ],
+ "failed": [
+  "Bayt pages: HTTP 403 (snippets only).",
+  "Indeed, Naukrigulf, GulfTalent, Jooble, Nord Anglia careers: blocked; not fetched.",
+  "jobxdubai.com and muom.odoo.com (Muscat University jobs): DNS blocked in this container.",
+  "tawtheef.edu.gov.qa: HTTP 406; no current Qatar MoE vacancy found in search.",
+  "careers.moe.gov.ae listing page renders empty (JS); individual job pages work.",
+  "Tes employer pages: only page 1 readable (?page=N returns page 1)."
+ ]
+}
