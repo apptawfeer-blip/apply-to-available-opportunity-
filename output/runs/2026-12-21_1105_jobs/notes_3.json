@@ -1,0 +1,70 @@
+{
+ "agent": 3,
+ "date": "2026-12-21",
+ "result": "2 new vacancies (both Tes, posted 21/12): Dubai Center for Special Needs 'SEN Assistant Teacher' (email hr@dcsneeds.com, closes 21/01/2027) and Doha College 'Secondary Learning Support Assistant' (online/Schrole, closes 21/01/2027, start Feb 2027). LinkedIn 2-day window gave no new SEN post.",
+ "method": {
+  "LinkedIn": "Guest search API seeMoreJobPostings/search, f_TPR=r172800, 13 s gap + 25 s back-off on 429; 127 queries, all ended 200 (525 cards). Phase A: 'special education','learning support','inclusion','SEN teacher','autism' x Qatar/United Arab Emirates/Saudi Arabia/Kuwait/Oman/Bahrain/'Amman, Jordan' (35). Phase B: every titles_en, titles_ar, skills and ready_searches keyword once, rotating the 7 country locations (66) plus first 26 of a double-location pass. Only SEN-relevant cards: Aldar Al Shohub Teacher - Inclusion (known), Arbor School ELL LSA and Eco LSA (not SEN). Detail pages for Arbor returned 429 (titles alone show ELL / Eco). Single-word skills keywords return non-education noise.",
+  "TES": "WebFetch: /jobs/search?keywords=special educational needs|inclusion|learning support|SEN teacher &sort=date (page 1), /jobs/browse/united-arab-emirates|qatar|saudi-arabia|kuwait|oman|bahrain|jordan. Browse pages ignore keywords; Bahrain browse = 0 results. New Gulf SEN items: DCSN SEN Assistant Teacher (2370522), Doha College Secondary LSA (2370523). Known: Yasmina American Inclusion Teacher (2369845/6), Virginia American Inclusion Teacher (2369407), The English School Kuwait Head of Learning Support (2368654), Muscat International Teacher of Inclusion (125 days old), Awsaj Director SEN School.",
+  "SEK Qatar": "curl sekqatar.teamtailor.com/jobs: only 'PYP Homeroom Teacher' (no SEN).",
+  "GEMS": "Search is JS; WebSearch site:careers.gemseducation.com gives only older posts (5481468 immediate start; Jan-2027 inclusion posts at Founders Al Mizhar / Al Barsha National already known). GEMS Wellington Dubai Hills Jan 2027 inclusion only on aggregators (jobxdubai li-4491440700, older ID) - not listed.",
+  "UAE MoE": "careers.moe.gov.ae/en/uae/jobs/x-<id>/ probed 1100022690-1100022760: all 302 to file-not-found. job-search-results page is JS-rendered (no server-side list).",
+  "Naukrigulf": "Blocked; WebSearch snippets only. jid dates seen are 2025 or early-mid 2026; no Dec 2026 SEN post verifiable.",
+  "Google Jobs via WebSearch": "~13 queries EN+AR (Qatar SEN Dec 2026, Arabic SpEd Dec 2026, Gulf cities SpEd, LSA/shadow Doha-Dubai, lecturer SpEd 2027, Qatar centres AR, Jordan inclusion 2027, Bahrain/Kuwait LS Aug 2027, behaviour/early intervention, DCSN/Shafallah/Al Noor, Sharjah/Ajman/Al Ain, Kuwait/Oman/Bahrain AR, Capital School Dubai). No other verifiable new vacancy within 14 days."
+ },
+ "blocked_hosts": [
+  "naukrigulf.com",
+  "sabbar.com",
+  "gulftalent.com",
+  "bayt.com",
+  "jobxdubai.com",
+  "founditgulf.com"
+ ],
+ "rejected": [],
+ "not_fit": [
+  "LinkedIn 4504511320 The Arbor School Dubai 'Learning Support Assistant - English Language Learner - Secondary' (20/12): EAL/ELL support, not SEN.",
+  "LinkedIn 4504504689 The Arbor School Dubai 'Eco Learning Support Assistant - (January 2027 start)' (20/12): sustainability/eco programme assistant, not SEN.",
+  "Tes 2369572 Al Khor International School 'Learning Assistant - BC Primary (Family Sponsored)' (closes 03/01/2027): general classroom assistant, restricted to candidates on family sponsorship in Qatar, under-50 rule; not SEN-specific. Could be listed if Amer is on family sponsorship in Qatar (he is not known to be).",
+  "LinkedIn 4502829140 Al Taie Center 'License Psychologist' (Abu Dhabi): clinical licensed psychologist, not Amer's field.",
+  "LinkedIn 4502865012 Elite Private School 'KG Coordinator' (UAE): KG coordination, not SEN."
+ ],
+ "known_skipped": [
+  "LinkedIn 4493418085 Aldar Education Teacher - Inclusion - Al Shohub Private School - AY 27/28",
+  "Tes 2369845/2369846 Yasmina American School Inclusion Teacher (AY27/28)",
+  "Tes 2369407 Virginia American School Inclusion Teacher AY2027/28",
+  "Tes 2368654 The English School Kuwait Head of Learning Support",
+  "Tes 2365325 Awsaj Academy Director SEN School",
+  "Canadian School Bahrain Learning Support Teacher (Tes 2346718)",
+  "Muscat University Special Education Specialist (naukrigulf)"
+ ],
+ "leads_unverified": [
+  {
+   "lead": "Maarif Education (Riyadh) 'معلم تربية خاصة / Special Education Teacher', SR 5,500/month, full time, shown as ~7 h old in search snippet",
+   "url": "https://sabbar.com/en/jobs/c-riyadh-r-special-education-teacher/id-b02f0bc0-a08d-475b-8294-cae6f11cd25f",
+   "why_not_listed": "sabbar.com blocked by proxy; no full ad or posting date seen; no apply route confirmed."
+  },
+  {
+   "lead": "SEK International School Tabuk (Saudi) - SEN and EAL specialist / special education teacher",
+   "url": "https://sabbar.com/ar/jobs/c-تبوك-r-معلم-تربية-خاصة/id-7eb89594-3864-4f1c-b6b6-72f0959a43b3",
+   "why_not_listed": "host blocked; snippet says ~21 days old (outside 14-day window)."
+  },
+  {
+   "lead": "Capital School L.L.C (Dubai) 'Special Education Teacher' 1-3 yrs",
+   "url": "https://www.naukrigulf.com/special-education-jobs",
+   "why_not_listed": "Naukrigulf listing page snippet only, host blocked, no date."
+  },
+  {
+   "lead": "GulfTalent 'SEN/Inclusion Teacher' temporary 3-month contract commencing January 2027 (city not shown)",
+   "url": "https://www.gulftalent.com/uae/jobs/sen-teacher-661190",
+   "why_not_listed": "gulftalent blocked; date and employer unverified."
+  },
+  {
+   "lead": "Amman Baccalaureate School 'Head of Additional Education Needs Department' (Tes browse snippet)",
+   "url": "https://www.tes.com/jobs/browse/jordan",
+   "why_not_listed": "Not present on today's Tes Jordan browse (12 jobs); snippet date likely May 2026."
+  }
+ ],
+ "login_needed": [
+  "GEMS careers search (JS)",
+  "UAE MoE careers search (JS, Bayt-based)"
+ ]
+}
