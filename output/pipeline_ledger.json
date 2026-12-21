@@ -1588,5 +1588,41 @@
   "type": "مركز تربية خاصة",
   "send_day": 0,
   "sent_date": "2026-12-21"
+ },
+ {
+  "date": "2026-12-21",
+  "run": "2026-12-18-manual-jo-offices",
+  "channel": "email",
+  "status": "sent",
+  "country": "Saudi",
+  "row": null,
+  "name": "Arabian Recruitment (مكتب مصري يوظّف معلمين أردنيين للسعودية)",
+  "email": "info@arabianrec.com",
+  "phone": "",
+  "subject": "طلب توظيف – معلم تربية خاصة أردني للسعودية | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "NoPhD",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-12-21"
+ },
+ {
+  "date": "2026-12-21",
+  "run": "2026-12-18-manual-jo-offices",
+  "channel": "email",
+  "status": "sent",
+  "country": "Jordan",
+  "row": null,
+  "name": "الشرق الأوسط للتوظيف / Middle East Recruitment (MER)",
+  "email": "info@mer.jo",
+  "phone": "",
+  "subject": "طلب توظيف – أخصائي ومعلم تربية خاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "NoPhD",
+  "type": "مكتب توظيف",
+  "send_day": 0,
+  "sent_date": "2026-12-21"
  }
 ]
