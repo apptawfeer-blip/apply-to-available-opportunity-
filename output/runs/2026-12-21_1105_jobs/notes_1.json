@@ -1,0 +1,78 @@
+{
+ "agent": 1,
+ "date": "2026-12-21",
+ "summary": "0 verified new jobs. Everything SEN/inclusion on my sites that is within 14 days is already in known_orgs.txt; the rest are Bayt/Indeed snippets that cannot be opened here.",
+ "method": "Teach Away: WebFetch of the 7 country pages plus the special-education filter for UAE, Saudi, Kuwait, Qatar, and the Aldar Education employer page (26 jobs). Nord Anglia/Aldar: Tes employer pages (Aldar Education, NAS Dubai, NAIS Abu Dhabi, Compass Doha), page 1 only. About 30 WebSearch queries over all titles_en, titles_ar, skills and ready_searches combined with the 7 countries, targeting bayt.com, indeed (qa/sa/jo/kw), Nord Anglia careers, Aldar and the Qatar MoE (tawtheef/Kowader).",
+ "leads": [
+  {
+   "org": "Unnamed (Bayt, Saudi Arabia)",
+   "title": "Head of Teaching Excellence Operations",
+   "country": "Saudi",
+   "city": "",
+   "url": "https://www.bayt.com/en/saudi-arabia/jobs/head-of-teaching-excellence-operations-75394244/",
+   "note": "Bayt snippet only (403 here). Recent ID range. Teacher lifecycle, onboarding, coaching and CPD design. Leadership/operations role; teacher-training part fits, but the seniority probably does not. Posting date unknown."
+  },
+  {
+   "org": "Unnamed school (Bayt, UAE; search hit next to Nord Anglia results)",
+   "title": "Student Support Assistant",
+   "country": "UAE",
+   "city": "",
+   "url": "https://www.bayt.com/en/uae/jobs/student-support-assistant-75250536/",
+   "note": "Bayt snippet only; employer and date not visible. Assistant-level role."
+  },
+  {
+   "org": "Unnamed school via Antal (Amman)",
+   "title": "Learning Support Coordinator",
+   "country": "Jordan",
+   "city": "Amman",
+   "url": "https://www.antal.com/job/learning-support-coordinator",
+   "note": "Search snippet: BA Special Education (MA preferred), monitoring learning-support programmes. antal.com not reachable from this session; posting date unknown. Good profile match if still open; worth the user checking."
+  },
+  {
+   "org": "Unnamed international school (Bayt, Qatar)",
+   "title": "Special Educational Needs Coordinator (SENCO)",
+   "country": "Qatar",
+   "city": "",
+   "url": "https://gamma.bayt.com/en/qatar/jobs/special-educational-needs-coordinator-senco-74508262/",
+   "note": "Snippet shows posting date 2026-08-27, older than 14 days. SENCO qualification preferred."
+  }
+ ],
+ "rejected": [
+  {
+   "org": "Al Shomoukh International Private School",
+   "title": "Special Educational Needs (SEN) Teacher",
+   "country": "Oman",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/special-educational-needs-sen-teacher-af2aa5",
+   "reason": "Already in known_orgs.txt. Also requires QTS or equivalent, which Amer does not have."
+  },
+  {
+   "org": "Aldar Charter School - Al Danah Campus",
+   "title": "SEN Teacher - Al Danah Campus",
+   "country": "UAE",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/sen-teacher-al-danah-campus",
+   "reason": "Already in known_orgs.txt (Teach Away, 2026-12-13)."
+  },
+  {
+   "org": "Aldar Education",
+   "title": "Head - Inclusion",
+   "country": "UAE",
+   "url": "https://www.bayt.com/en/uae/jobs/head-inclusion-75501147/",
+   "reason": "Already known (Aldar Education | Head - Inclusion). Bayt snippet says it closes 2027-03-24."
+  },
+  {
+   "org": "Etqan Global Academy (Nord Anglia)",
+   "title": "Student Support Specialist",
+   "country": "Qatar",
+   "url": "https://www.bayt.com/en/qatar/jobs/student-support-specialist-75188124/",
+   "reason": "Already in known_orgs.txt."
+  }
+ ],
+ "failed": [
+  "bayt.com: 403 from this container; only WebSearch snippets are available (site:bayt.com is often ignored by the search tool).",
+  "Indeed (qa/sa/jo/kw/ae): no Indeed pages came back from WebSearch.",
+  "careers.nordangliaeducation.com and www.antal.com: DNS/proxy blocked (not in allowed hosts).",
+  "tawtheef.edu.gov.qa: blocked; news searches show only the Kowader/rapid-hiring drives and the 500-Qatari-teachers item (Qatari nationals), with no special education vacancy.",
+  "Tes employer pages show page 1 only: Aldar 10 of 28, NAS Dubai 10 of 19, NAIS Abu Dhabi 10 of 17. None of the visible roles is SEN. Compass Doha shows no positions.",
+  "Teach Away: the country pages show page 1 only (UAE 20 of 167, Kuwait 20 of 74); the special-education filter returned only Al Danah for UAE and 0 for Saudi, Kuwait and Qatar."
+ ]
+}
