@@ -1,13 +1,19 @@
 {
- "stage": 1,
- "since": "2026-12-03",
- "changed": "2026-12-03",
+ "stage": 2,
+ "since": "2026-12-21",
+ "changed": "2026-12-21",
  "history": [
   {
    "date": "2026-12-03",
    "stage": 1,
    "cap": 40,
    "why": "up: 5 days, bounce 0%, replies 17%"
+  },
+  {
+   "date": "2026-12-21",
+   "stage": 2,
+   "cap": 50,
+   "why": "up: 5 days, bounce 0%, replies 16%"
   }
  ]
 }
