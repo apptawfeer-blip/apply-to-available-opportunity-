@@ -1,0 +1,76 @@
+{
+ "agent": 2,
+ "date": "2026-12-21",
+ "next_taaleem_id": 1100022402,
+ "notes": [
+  "0 new verified jobs (last 14 days) from agent 2's sites today.",
+  "Taaleem: scanned IDs 1100022358-1100022560. Only 1100022401 is live: 'Assistant Head of Pastoral/Academics', Dubai Schools Al Khawaneej, posted 2026-12-21 (pastoral leadership, not SEN, skipped). 358-400 -> file-not-found; 402-560 -> redirect to job-search-results (not yet created). Homepage newest list still tops at 1100022357 (science/maths/homeroom). Next scan starts at 1100022402.",
+  "Akhtaboot Middle East board (/en/the-middle-east/jobs?page=1-4&limit=50) read in full: no SEN/inclusion/shadow posts in the last 14 days. Education posts are Ahliyyah & Mutran IB subject teachers, Counselor and Speech & Language Therapist (02-12-2026, older than 14 days, not a fit) and IMC Case Manager/Psychologist roles (not a fit).",
+  "Seek Teachers: still a placeholder site (old site closed, info@seekteachers.com).",
+  "Qatar Foundation (via TES search, keywords: qatar foundation / special education / learning support / inclusion / qatar academy / awsaj / renad academy / academyati): QF SEN posts found are all already known: QAK Learning Support Teacher Primary (TES 2368008, posted 2026-12-12), Awsaj English Teacher + Special Education HS (2367613, 2026-12-10), Awsaj Director SEN School (2365325, 2026-12-02, closes 2026-12-30). QAK Learning Support Teacher - Middle School (TES 2364761) posted 2026-11-30, older than 14 days, skipped (closes 2027-02-27; main agent may decide).",
+  "TeachAway special-education category for all 7 countries: only Aldar Al Danah SEN Teacher (UAE) and Al Shomoukh SEN Teacher (Oman), both known.",
+  "Saudi Cultural Attache Amman: no special-education contracting announcement found by search.",
+  "GulfTalent and Indeed: blocked (403); web search snippets returned only older IDs (<=661571) or already-known posts. No new GulfTalent SEN ID seen above 665434.",
+  "Coverage: keywords were run as grouped OR web searches plus full-board reads (Akhtaboot, Taaleem ID scan, TeachAway SEN category, TES QF searches); not every keyword x country pair was a separate query."
+ ],
+ "leads": [
+  {
+   "org": "Qatar Academy Al Khor (Qatar Foundation)",
+   "title": "Learning Support Teacher - Middle School",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-middle-school-qatar-2364761",
+   "status": "VERIFIED page but posted 2026-11-30 (>14 days); closes 2027-02-27",
+   "fit": "medium (IB school, international; may want teaching licence)"
+  },
+  {
+   "org": "Unnamed employer (via Qureos)",
+   "title": "Shadow Teacher (male), Doha",
+   "country": "Qatar",
+   "url": "https://app.qureos.com/jobs/shadow-teacher-1757585910235",
+   "status": "UNVERIFIED - search snippet only, no posting date",
+   "fit": "medium"
+  },
+  {
+   "org": "HOPE School for Special Needs",
+   "title": "Special Needs Teacher",
+   "country": "Kuwait",
+   "url": "https://www.gulftalent.com/kuwait/jobs/special-needs-teacher-508014",
+   "status": "UNVERIFIED - GulfTalent 403; low ID suggests old post",
+   "fit": "high if open"
+  },
+  {
+   "org": "Misk Schools",
+   "title": "Learning Support Teacher (girls' schools)",
+   "country": "Saudi",
+   "url": "",
+   "status": "UNVERIFIED - search summary said 'New this week' on TES; not located (TES is agent 3's site)",
+   "fit": "medium"
+  },
+  {
+   "org": "UNICEF Oman",
+   "title": "Consultant - home visiting programme and Portage training (remote)",
+   "country": "Oman",
+   "url": "https://jobs.unicef.org/en-us/job/595223/",
+   "status": "UNVERIFIED - carried from 2026-12-20, host blocked",
+   "fit": "possible"
+  },
+  {
+   "org": "University of Bahrain - Bahrain Teachers College",
+   "title": "Academic posts AY 2026/2027 incl. Special Education",
+   "country": "Bahrain",
+   "url": "https://recruitment.uob.edu.bh/?p=253",
+   "status": "UNVERIFIED - carried, host blocked",
+   "fit": "medium if Instructor rank"
+  }
+ ],
+ "blocked_sites": [
+  "www.gulftalent.com",
+  "qa.indeed.com (all Indeed)",
+  "careers.qf.org.qa",
+  "recruitment.uob.edu.bh",
+  "jobs.unicef.org",
+  "careers.nordangliaeducation.com",
+  "www.tes.co.uk",
+  "sabbar.com"
+ ]
+}
