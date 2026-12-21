@@ -562,7 +562,14 @@
   "u:linkedin.com/jobs/view/4502928429": "2026-12-19",
   "t:aspen heights british|inclusion class teacher august 2027|uae": "2026-12-19",
   "t2:inclusion class teacher august 2027|uae|aspen": "2026-12-19",
-  "u:tes.com/jobs/vacancy/inclusion-class-teacher-august-2027-united-arab-emirates-2370419": "2026-12-19"
+  "u:tes.com/jobs/vacancy/inclusion-class-teacher-august-2027-united-arab-emirates-2370419": "2026-12-19",
+  "t2:sen assistant teacher|uae|dubai": "2026-12-21",
+  "e:hr@dcsneeds.com|sen assistant teacher": "2026-12-21",
+  "u:tes.com/jobs/vacancy/sen-assistant-teacher-united-arab-emirates-2370522": "2026-12-21",
+  "t:dubai center for special needs k 12|sen assistant teacher|uae": "2026-12-21",
+  "u:tes.com/jobs/vacancy/secondary-learning-support-assistant-qatar-2370523": "2026-12-21",
+  "t:doha college|secondary learning support assistant|qatar": "2026-12-21",
+  "t2:secondary learning support assistant|qatar|doha": "2026-12-21"
  },
  "jobs": [
   {
@@ -2035,6 +2042,22 @@
    "org": "Aspen Heights British School",
    "country": "UAE",
    "url": "https://www.tes.com/jobs/vacancy/inclusion-class-teacher-august-2027-united-arab-emirates-2370419",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "SEN Assistant Teacher",
+   "org": "Dubai Center for Special Needs (K-12)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/sen-assistant-teacher-united-arab-emirates-2370522",
+   "method": "email"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Secondary Learning Support Assistant",
+   "org": "Doha College",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/secondary-learning-support-assistant-qatar-2370523",
    "method": "website"
   }
  ]
