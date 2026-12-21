@@ -1336,5 +1336,41 @@
   "type": "مركز تربية خاصة",
   "send_day": 0,
   "sent_date": "2026-12-21"
+ },
+ {
+  "date": "2026-12-21",
+  "run": "2026-12-21-1105-jobs",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": null,
+  "name": "Dubai Center for Special Needs (K-12)",
+  "email": "hr@dcsneeds.com",
+  "phone": "",
+  "subject": "Application – SEN Assistant Teacher | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "وظيفة معلنة",
+  "send_day": 0,
+  "sent_date": "2026-12-21"
+ },
+ {
+  "date": "2026-12-21",
+  "run": "2026-12-18-0850-offices",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": null,
+  "name": "Lifeway Rehabilitation Centre",
+  "email": "info@lifeway.life",
+  "phone": "",
+  "subject": "Application – Special Education Specialist | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مركز تربية خاصة",
+  "send_day": 0,
+  "sent_date": "2026-12-21"
  }
 ]
