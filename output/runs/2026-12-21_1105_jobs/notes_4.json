@@ -1,0 +1,45 @@
+{
+ "agent": 4,
+ "date": "2026-12-21",
+ "cutoff": "2026-12-07",
+ "result": "0 postings dated 2026-12-07 or later that fit Amer. 23 WebSearch queries (allowed_domains facebook/instagram/x/tiktok; Arabic+English; all keyword groups combined with the 7 countries and hints_ar). Index returns almost only old/undated posts. Newest dated relevant X items: ISG schools Khobar/Jubail 30 vacancies incl. coordinators (status 2127798423290286232 = 2026-12-01, outside 14 days); math teacher Saudi (2133284506048332048 = 2026-12-16, not relevant).",
+ "method": "Keywords searched in grouped queries (the search tool ignores site:/OR); every keyword in coverage_4.json appeared in at least one query. X dates derived from status-ID snowflake.",
+ "login_needed": [
+  "facebook.com groups/pages: 'Dubai Shadow Teachers', 'Teaching Jobs in Dubai UAE', 'Teaching jobs in Dubai, UAE', 'وظائف تربوية في مدارس الامارات', 'فرص عمل للمدرسين في الإمارات', 'وظائف مدرسين فى الكويت', 'وظائف مدرسين بقطر', 'وظائف قطر (jobsqa)', 'Teach in Saudi Arabia', 'Hemam Learning Difficulties Center' – post lists/dates need login",
+  "instagram.com: @teachingarounddubai, @qatar_teaching_advertisements, @findshadowteacher, @part_time_bahrain, @gulfjobsearch – post lists need login",
+  "x.com: live search/timelines (@shadow_teachers, @kuwait_teaching, @careers_oman, @SpeciaEdl, @247GulfCareers) need login; only indexed single posts visible",
+  "tiktok.com: only discover/tag pages, no dated posts"
+ ],
+ "leads_for_chrome_session": [
+  {
+   "org": "International Schools Group (ISG) – Khobar/Jubail",
+   "country": "Saudi",
+   "url": "https://x.com/isaudiiNews/status/2127798423290286232",
+   "note": "Post 2026-12-01 (15+ days, outside window): ~30 teaching/admin vacancies incl. coordinators; check ISG careers for Learning Support. Known org from other agents may overlap."
+  },
+  {
+   "org": "Unnamed new international school, Dubai (FB page 'Teaching jobs in Dubai, UAE')",
+   "country": "UAE",
+   "url": "https://www.facebook.com/people/Teaching-jobs-in-Dubai-UAE/61550615240173/",
+   "note": "Undated: Special Education Teacher among openings; date/details need login."
+  },
+  {
+   "org": "Dubai/Abu Dhabi educator recruiter (TikTok)",
+   "country": "UAE",
+   "url": "https://www.tiktok.com/discover/teaching-job-vacancy-in-uae",
+   "note": "Undated: recruiting educators incl. Special Education/SEN, CV by email; email not verified, not recorded."
+  }
+ ],
+ "rejected": [
+  {
+   "item": "مركز رواد التأهيل – جنوب الرياض, معلمة تربية خاصة",
+   "url": "https://x.com/iHR_80/status/2080030720701939936",
+   "reason": "Saudi nationality required; also July 2026 (old)"
+  },
+  {
+   "item": "Dammam special education teacher",
+   "url": "https://x.com/wadhefaplus/status/2029642603474399656",
+   "reason": "March 2026, older than 14 days"
+  }
+ ]
+}
