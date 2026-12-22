@@ -1,0 +1,70 @@
+{
+ "agent": 3,
+ "date": "2026-12-22",
+ "result": "3 new vacancies, all from Tes: Dubai British School Jumeira 'Inclusion Teacher - August 2027' (Tes 2370802 -> Taaleem Careers JB1100022405, website, closes 03/04/2027), Sherborne School Qatar 'Pupil Support Officer (Prep)' (Tes 2370792, Tes Quick apply, closes 02/01/2027, local hire), ARKS Bahrain 'Pastoral Care- Primary School' (Tes 2370497, EMAIL hrvacancies@arks.edu.bh, closes 30/04/2027). LinkedIn 2-day window: no new SEN post.",
+ "method": {
+  "LinkedIn": "Guest API seeMoreJobPostings/search, f_TPR=r172800, 13 s gap + 25 s back-off on 429; 144 queries, all ended 200 (379 unique cards). Phase A: special education / learning support / inclusion / SEN teacher / autism x 7 country locations (35). Phase B: every titles_en, titles_ar, skills, ready_searches keyword once rotating countries (66), then all titles again in a shifted country (43). Only SEN-relevant cards: Aldar Al Shohub Teacher - Inclusion (known), Arbor School ELL LSA and Eco LSA (not SEN, rejected yesterday).",
+  "TES": "curl of /jobs/search?keywords=<20 SEN terms>&sort=date pages 1-2, /jobs/browse/<country>?sort=date pages 1-3 for all 7 countries, and /jobs/browse/<inclusion|special-educational-needs|learning-support|senco|special-needs|send|autism>-<country>. All Gulf/Jordan SEN-ish IDs 2366000+ checked against known list; new above 2370523: 2370802 (DBS Jumeira Inclusion Teacher), 2370792 (Sherborne Pupil Support Officer). Also 2370495/2370497 (ARKS Bahrain, posted 21/12) not reported earlier.",
+  "Taaleem Careers": "careers.taaleem.ae reachable; probed /en/uae/jobs/x-<id>/ 1100022360-1100022440: only 1100022401 Assistant Head of Pastoral/Academics (DSAK), 1100022403 Spanish, 1100022404 Art, 1100022405 DBS Jumeira Primary Inclusion Teacher.",
+  "SEK Qatar": "sekqatar.teamtailor.com/jobs: only 'PYP Homeroom Teacher' (no SEN).",
+  "GEMS": "Search page is a Bayt Vue SPA (script host dxbjs.b8cdn.com blocked). /en/uae/jobs/x-5481468/ works but IDs are sparse (5482000-5530000 probes 302). WebSearch site:careers.gemseducation.com returned only old 5481468 (known). GEMS LinkedIn posts in 2-day window: only Social Studies Teacher (Sharjah).",
+  "UAE MoE": "careers.moe.gov.ae/en/uae/jobs/x-<id>/ 1100022761-1100022800 and spot checks: all 302 to job-search-results. Sitemap has no job URLs.",
+  "Naukrigulf": "Blocked; WebSearch snippets only. All jid values seen encode 2025 or early-mid 2026 dates; none from Dec 2026.",
+  "Google Jobs via WebSearch": "~12 queries EN+AR (Qatar SEN Dec 2026, Arabic SpEd Dec 2026, shadow/LSA Dubai-Doha, lecturer SpEd 2027 Kuwait/Oman/Bahrain/Saudi, Jordan SpEd AR, Riyadh/Jeddah/Kuwait Aug 2027 LS, Muscat/Bahrain inclusion 2027, Qatar centres AR, Kuwait Jan 2027 inclusion, naukrigulf jid). Nothing new and verifiable within 14 days."
+ },
+ "blocked_hosts": [
+  "naukrigulf.com",
+  "sabbar.com",
+  "gulftalent.com",
+  "bayt.com",
+  "jobxdubai.com",
+  "ae.jooble.org",
+  "uk.jooble.org",
+  "expat.com",
+  "applyjobs.spac.gov.jo",
+  "downehouseriyadh.com",
+  "dxbjs.b8cdn.com"
+ ],
+ "rejected": [],
+ "not_fit": [
+  "Tes 2370495 ARKS Bahrain 'Social Counsellor- Whole School' (21/12, email hrvacancies@arks.edu.bh): school social counsellor role (social work/counselling), not Amer's field. Same school/email as the Pastoral Care post listed.",
+  "Tes 2370798 'Whole School MAT Coordinator' UAE: More Able & Talented coordinator, not SEN.",
+  "Tes 2370796 / Taaleem 1100022401 Dubai Schools Al Khawaneej 'Assistant Head of Pastoral/Academics - August 2027': senior leadership post, needs leadership/teaching licence track; not SEN.",
+  "LinkedIn 4504593356 American University of Kuwait 'Counselor' (22/12): university counselling role.",
+  "LinkedIn 4504852088 Business Umbrella 'Speech Therapist' (Oman) and 4503690493 Kawader 'Speech and Language Therapist' (Dammam): licensed SLT roles, not Amer's field.",
+  "LinkedIn 4504511320 / 4504504689 The Arbor School Dubai ELL LSA and Eco LSA: not SEN (same as yesterday)."
+ ],
+ "known_skipped": [
+  "LinkedIn 4493418085 Aldar Al Shohub Teacher - Inclusion AY 27/28",
+  "Tes 2370523 Doha College Secondary LSA; 2370522 DCSN SEN Assistant Teacher",
+  "Tes 2370419 Aspen Heights Inclusion Class Teacher; 2369949 RAK Academy Al Hamra Primary Inclusion",
+  "Tes 2369626 Raha International School GC SEN Teacher; 2369525/2369564 The English College Dubai LS teachers",
+  "Tes 2369025 Cranleigh Abu Dhabi Teacher of Inclusion; 2367653 Jumeirah College Head of Inclusion",
+  "Tes 2367128/2367153/2367160 Repton Al Barsha; 2367178 Repton Abu Dhabi Fry; 2366652 Yas American Academy",
+  "Tes 2369845/6 Yasmina American; 2369407 Virginia American; 2368654 English School Kuwait Head of LS; 2365325 Awsaj Director SEN School",
+  "Canadian School Bahrain LS Teacher (Tes 2346718, closes 30/12); BISR Support for Learning posts; Al Shomoukh SEN Teacher (Oman)"
+ ],
+ "leads_unverified": [
+  {
+   "lead": "Downe House Riyadh - SENCO from August 2027 (pay in GBP)",
+   "url": "https://uk.jooble.org/jdp/-924416441502384355",
+   "why_not_listed": "Only a WebSearch snippet; jooble and the school site are blocked; no posting date or apply route seen. Downe House Muscat Head of LS is known, Riyadh SENCO is not."
+  },
+  {
+   "lead": "Expat.com 'Shadow Teacher / Learning Support Assistant - Riyadh' (ads 706857, 707106)",
+   "url": "https://www.expat.com/en/jobs/middle-east/saudi-arabia/riyadh/179-other-teaching/707106-shadow-teacher---learning-support-assistant.html",
+   "why_not_listed": "expat.com blocked; employer and date unknown."
+  },
+  {
+   "lead": "Jooble UAE 'Shadow Teacher' Dubai, snippet said 'posted 12 hours ago'",
+   "url": "https://ae.jooble.org/jdp/-3871795684277288448",
+   "why_not_listed": "jooble blocked; employer, date and apply route not visible."
+  }
+ ],
+ "for_chrome": [
+  "Downe House Riyadh SENCO Aug 2027",
+  "expat.com Riyadh shadow teacher ads 706857/707106",
+  "GEMS careers search 'inclusion' sorted by date",
+  "Naukrigulf / Bayt / GulfTalent special education last 7 days"
+ ]
+}
