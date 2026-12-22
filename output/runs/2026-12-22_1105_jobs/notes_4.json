@@ -1,0 +1,87 @@
+{
+ "agent": 4,
+ "date": "2026-12-22",
+ "cutoff": "2026-12-08",
+ "result": "0 postings dated 2026-12-08 or later that fit Amer. ~40 WebSearch queries (allowed_domains facebook/instagram/x/tiktok, standard+extended, Arabic+English, every keyword in coverage_4.json, combined with the 7 countries and hints_ar). The index returns almost only old or undated posts; no in-window special-education post surfaced.",
+ "x_dates_checked": [
+  {
+   "post": "isaudiiNews ISG Khobar/Jubail 30 vacancies incl. coordinators",
+   "url": "https://x.com/isaudiiNews/status/2127798423290286232",
+   "date": "2026-12-01"
+  },
+  {
+   "post": "cvcv0789 math teacher Saudi (not relevant)",
+   "url": "https://x.com/cvcv0789/status/2133284506048332048",
+   "date": "2026-12-16"
+  },
+  {
+   "post": "saraaldrees Kuwait private schools call (opinion, not a vacancy)",
+   "url": "https://x.com/saraaldrees/status/2127032098061946962",
+   "date": "2026-11-29"
+  },
+  {
+   "post": "QatarAfedne Qatar MoEHE govt school jobs (teachers+specialists)",
+   "url": "https://x.com/QatarAfedne/status/2097639766300795326",
+   "date": "2026-09-09"
+  }
+ ],
+ "leads_undated": [
+  {
+   "org": "Aman Center for Rehabilitation of People with Disabilities (مركز أمان لتأهيل ذوي الإعاقة)",
+   "country": "UAE",
+   "city": "Ras Al Khaimah",
+   "url": "https://www.facebook.com/amancenterfordisapilities/",
+   "note": "Facebook page shows a post seeking a behaviour modification specialist (أخصائية تعديل سلوك), BA psychology, females preferred; no visible date. Needs login to verify date."
+  },
+  {
+   "org": "Almanshod center for special needs (مركز الأمل المنشود)",
+   "country": "",
+   "city": "",
+   "url": "https://www.facebook.com/almanshod/",
+   "note": "Hiring for 1447 AH school year incl. autism teacher; country unclear, likely old."
+  },
+  {
+   "org": "ARC International Exchange (recruiter)",
+   "country": "UAE",
+   "city": "Dubai/Abu Dhabi",
+   "url": "https://www.tiktok.com/@theebway/video/7511513785866374446",
+   "note": "Recruiter TikTok lists Special Education/SEN among specialisations; general call, ~mid-2025, not a specific vacancy."
+  },
+  {
+   "org": "Qatar MoEHE / Civil Service Bureau",
+   "country": "Qatar",
+   "city": "Doha",
+   "url": "https://x.com/QatarAfedne/status/2097639766300795326",
+   "note": "Govt school jobs for teachers and specialists (2026-09); portal tawtheef.edu.gov.qa. Older than 14 days."
+  },
+  {
+   "org": "ISG schools (Khobar/Jubail)",
+   "country": "Saudi",
+   "city": "Khobar",
+   "url": "https://x.com/isaudiiNews/status/2127798423290286232",
+   "note": "30 vacancies incl. coordinators, 2026-12-01 (outside window); check ISG careers for learning support."
+  },
+  {
+   "org": "SEN/autism providers worth direct contact (no vacancy seen)",
+   "country": "",
+   "url": "",
+   "note": "Mind Institute (Qatar) facebook.com/MindInstituteQa; Step by Step Centre (Qatar) facebook.com/stepbystepqatar; Behaviour Enrichment (Dubai) facebook.com/beenricheddubai; Engage Clinic (Abu Dhabi) facebook.com/engageBL; Autism Partnership Kuwait facebook.com/Autism.Kuwait; Applied Behavior Center Kuwait instagram.com/abcofkuwait; KuwaitDreamCentre instagram.com/kuwaitdreamcentre; REACH Bahrain facebook.com/ReachABATherapy; Alia Autism Centers Bahrain."
+  }
+ ],
+ "login_needed": [
+  "facebook.com pages/groups: Teaching.jobs.qatar, qaterjobs, jobsqa, dohaty.net, TeachingJobsinDubaiUAE, Dubai Shadow Teachers, ShadowTeachersAD, kuwaitteachers, bh.job, jobs.jordan, edu.jo.jobs (post dates not visible without login)",
+  "instagram.com: qatar_teaching_advertisements, workiqatar, teachingarounddubai, careers.om, bah.kindergarten, part_time_bahrain, autism.teachers",
+  "x.com accounts timelines: SPEDTeachers, kw_school_jobs, qatarjob1000, careers_oman, shadow_teachers, SpeciaEdl (timeline needs login; only indexed single posts visible)",
+  "tiktok.com discover pages (no per-post dates)"
+ ],
+ "rejected": [
+  {
+   "post": "https://x.com/iHR_80/status/2080030720701939936",
+   "reason": "Rawad Rehab Center Riyadh: Saudi nationality required; also old"
+  },
+  {
+   "post": "https://x.com/abdalah_hr/status/1995581356316000421",
+   "reason": "Saudi nationality required; old"
+  }
+ ]
+}
