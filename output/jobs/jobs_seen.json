@@ -569,7 +569,20 @@
   "t:dubai center for special needs k 12|sen assistant teacher|uae": "2026-12-21",
   "u:tes.com/jobs/vacancy/secondary-learning-support-assistant-qatar-2370523": "2026-12-21",
   "t:doha college|secondary learning support assistant|qatar": "2026-12-21",
-  "t2:secondary learning support assistant|qatar|doha": "2026-12-21"
+  "t2:secondary learning support assistant|qatar|doha": "2026-12-21",
+  "t2:primary inclusion teacher august 2027|uae|dubai": "2026-12-22",
+  "t:dubai british jumeira taaleem|primary inclusion teacher august 2027|uae": "2026-12-22",
+  "u:careers.taaleem.ae/en/uae/jobs/primary-inclusion-teacher-august-2027-1100022405": "2026-12-22",
+  "t:dubai british jumeira taaleem|inclusion teacher august 2027|uae": "2026-12-22",
+  "t2:inclusion teacher august 2027|uae|dubai": "2026-12-22",
+  "u:tes.com/jobs/vacancy/inclusion-teacher-august-2027-dubai-2370802": "2026-12-22",
+  "u:tes.com/jobs/vacancy/pupil-support-officer-prep-doha-qatar-2370792": "2026-12-22",
+  "t2:pupil support officer prep|qatar|sherborne": "2026-12-22",
+  "t:sherborne qatar sherborne qatar schools|pupil support officer prep|qatar": "2026-12-22",
+  "u:tes.com/jobs/vacancy/pastoral-care-primary-school-bahrain-2370497": "2026-12-22",
+  "t:abdul rahman kanoo diyar arks|pastoral care primary|bahrain": "2026-12-22",
+  "t2:pastoral care primary|bahrain|abdul": "2026-12-22",
+  "e:hrvacancies@arks.edu.bh|pastoral care primary": "2026-12-22"
  },
  "jobs": [
   {
@@ -2059,6 +2072,38 @@
    "country": "Qatar",
    "url": "https://www.tes.com/jobs/vacancy/secondary-learning-support-assistant-qatar-2370523",
    "method": "website"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Primary Inclusion Teacher - August 2027",
+   "org": "Dubai British School - Jumeira (Taaleem)",
+   "country": "UAE",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/primary-inclusion-teacher-august-2027-1100022405/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Inclusion Teacher - August 2027",
+   "org": "Dubai British School Jumeira (Taaleem)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-august-2027-dubai-2370802",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Pupil Support Officer (Prep)",
+   "org": "Sherborne School Qatar (Sherborne Qatar Schools)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/pupil-support-officer-prep-doha-qatar-2370792",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Pastoral Care- Primary School",
+   "org": "Abdul Rahman Kanoo School Diyar (ARKS)",
+   "country": "Bahrain",
+   "url": "https://www.tes.com/jobs/vacancy/pastoral-care-primary-school-bahrain-2370497",
+   "method": "email"
   }
  ]
 }
