@@ -1,0 +1,82 @@
+{
+ "agent": 1,
+ "date": "2026-12-22",
+ "summary": "0 verified new jobs. Every SEN/inclusion post within 14 days that I could open on my sites is already in known_orgs.txt; the rest are Bayt/Indeed/GulfTalent snippets that are old or cannot be opened here.",
+ "method": "Teach Away: WebFetch of the UAE, Qatar, Saudi, Kuwait, Oman, Bahrain and Jordan pages plus the UAE special-education filter (page 1 only; ?page= and ?subject= parameters do not change the result). Aldar/Nord Anglia: Tes Aldar Education employer page (page 1, 10 of 28, no SEN role) and Tes special-education browse pages for Qatar, Saudi, Kuwait, Oman, Bahrain, Jordan. About 20 WebSearch queries combining all titles_en, titles_ar, skills and ready_searches with the 7 countries, aimed at bayt.com, Indeed, Nord Anglia careers, Aldar and the Qatar MoE (tawtheef/Kowader).",
+ "leads": [
+  {
+   "org": "Perfect Purity (Future Education brand)",
+   "title": "Teacher Trainer - Arabic Speaker (K-12 Math/Science)",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "https://jobxdubai.com/jobs/li-4492682287-teacher-trainer-arabic-speaker-k-12-math-science",
+   "note": "Search snippet only (jobxdubai mirror of a LinkedIn post, said 'posted yesterday'; jobxdubai blocked here, LinkedIn is agent 3's). Subject trainer for Math/Science on the company's own resources; asks for Teacher/Subject Coordinator/HOD experience. Fit low: not special education. Same company also has ELA and Math trainer variants."
+  }
+ ],
+ "rejected": [
+  {
+   "org": "Kuwait English School (KES)",
+   "title": "SEN Business and Economics Teacher for AY 27-28 (Open for ECTs)",
+   "country": "Kuwait",
+   "url": "https://www.tes.com/jobs/vacancy/sen-business-and-economics-teacher-for-ay-27-28-open-for-ects-kuwait-2320641",
+   "reason": "Requires PGCE/PGDE and QTS, plus a Business/Economics subject degree up to KS4. Amer has neither. Posted ~15 days ago, closes 2027-07-31."
+  },
+  {
+   "org": "Horizon Private School",
+   "title": "SEN Teacher - Kindergarten (Inclusion)",
+   "country": "UAE",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/sen-teacher-kindergarten-inclusion",
+   "reason": "Already in known_orgs.txt (re-listed on Teach Away 2026-12-22)."
+  },
+  {
+   "org": "Awsaj Academy (Qatar Foundation)",
+   "title": "Director SEN School / English Teacher + Special Education (High School)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/director-sen-school-doha-qatar-2365325",
+   "reason": "Both already in known_orgs.txt."
+  },
+  {
+   "org": "The Hamilton International School",
+   "title": "Inclusion Teacher (SEN / Tier 3 Teacher) - August 2027",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-sen-tier-3-teacher-august-2027-qatar-2368025",
+   "reason": "Already in known_orgs.txt. The companion 'Teaching Jobs in Qatar for AY 2027/2028' post is a generic multi-role ad."
+  },
+  {
+   "org": "Kuwait English School (KES)",
+   "title": "SEN Mathematics Teacher / SEN KS1 and 2 Teachers (AY27-28)",
+   "country": "Kuwait",
+   "url": "https://www.tes.com/jobs/browse/special-education-kuwait",
+   "reason": "Already in known_orgs.txt."
+  },
+  {
+   "org": "Reigate Grammar School Riyadh; Muscat International School (Amity); Canadian School Bahrain; Center for People with Disabilities; Special Minds Kuwait; Mind Center Qatar",
+   "title": "various SEN/inclusion/shadow posts",
+   "country": "Saudi/Oman/Bahrain/Qatar/Kuwait",
+   "url": "",
+   "reason": "Already in known_orgs.txt or seen in earlier runs (jobs_seen.json / earlier notes)."
+  },
+  {
+   "org": "MENA Consultant (Greenhouse)",
+   "title": "Learning Resources Department Supervisor",
+   "country": "Jordan",
+   "url": "https://job-boards.eu.greenhouse.io/menaconsultant/jobs/5030500101",
+   "reason": "Seen in earlier runs; asks 15+ years experience; Greenhouse blocked here."
+  },
+  {
+   "org": "Liwa International School - Al Mushrif",
+   "title": "SEN/Inclusion Teacher",
+   "country": "UAE",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/seninclusion-teacher-1",
+   "reason": "Teach Away page says Closed / no longer accepting applications."
+  }
+ ],
+ "failed": [
+  "bayt.com (incl. the special-education search URL): 403 here; WebSearch returns only old Bayt IDs (2025 to Oct 2026).",
+  "Indeed: no Indeed job pages came back from any WebSearch.",
+  "careers.nordangliaeducation.com, gulftalent, naukrigulf, jobxdubai, greenhouse, tawtheef.edu.gov.qa: blocked; snippets only. Nord Anglia hits were all dated 2025 to Jul 2026.",
+  "Qatar MoE: only the Sept 2026 Kowader list (Qatari-focused) surfaced; no December special education vacancy.",
+  "Teach Away: page 1 only per country (UAE 21 of 167, Kuwait 20 of 74, Saudi 10 of 65); the generic special-education filter returns non-SEN jobs.",
+  "Tes Aldar Education employer page: page 1 only (10 of 28), none SEN; tes.com/jobs/employer/aldar-education-1129445 is 404, the working id is 1220983."
+ ]
+}
