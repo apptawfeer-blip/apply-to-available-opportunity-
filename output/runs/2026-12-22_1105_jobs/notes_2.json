@@ -1,0 +1,58 @@
+{
+ "agent": 2,
+ "date": "2026-12-22",
+ "next_taaleem_id": 1100022406,
+ "notes": [
+  "1 new job: Taaleem JB1100022405 Primary Inclusion Teacher - August 2027, Dubai British School Jumeira, posted 2026-12-22 (requires teaching licence -> fit low-medium).",
+  "Taaleem: scanned IDs 1100022402-1100022700. Live: 403 Primary Spanish Teacher (DBS Jumeira, 2026-12-21), 404 Primary Art Teacher (DBS Jumeira, 2026-12-21), 405 Primary Inclusion Teacher (DBS Jumeira, 2026-12-22). 402 and 406-420 -> file-not-found; 421-700 -> redirect to job-search-results (not yet created). Homepage list tops at 1100022405, consistent. Next scan starts at 1100022406.",
+  "Akhtaboot Middle East board (/en/the-middle-east/jobs?page=1-3&limit=50; 70 jobs total) read in full: no SEN/inclusion/shadow/special-education posts in the last 14 days. Education posts in window are none relevant (Ahliyyah & Mutran posts dated 02-03/12, subject teachers/counselor/SLT, older than 14 days and not a fit).",
+  "Seek Teachers: still a placeholder (old site closed; info@seekteachers.com, +44 203 455 0195).",
+  "Qatar Foundation via TES (11 searches x 2 pages: qatar foundation, qatar academy, awsaj, renad academy, academyati, special education/learning support/inclusion/SEN qatar ...): SEN posts found all already known (Awsaj Director SEN School 2365325, Awsaj English Teacher + Special Education 2367613, QAK Learning Support Teacher Primary 2368008, Hamilton Inclusion Teacher 2368025, Newton Secondary SEN 2361094, Doha College Secondary LSA 2370523 posted 2026-12-21).",
+  "Saudi Cultural Attache Amman: web searches (Arabic and English) found no current contracting announcement for special education.",
+  "GulfTalent and Indeed: blocked (403). Web-search snippets returned only old GulfTalent IDs (max seen 661571) and no dated December 2026 posts; nothing verifiable.",
+  "Coverage: keywords run as grouped OR web searches plus full-board reads (Taaleem ID scan + homepage, Akhtaboot board, TES QF searches); not every keyword x country pair was a separate query."
+ ],
+ "leads": [
+  {
+   "org": "Qatar Academy Al Khor (Qatar Foundation)",
+   "title": "Learning Support Teacher - Middle School",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-middle-school-qatar-2364761",
+   "status": "carried: verified page but posted 2026-11-30 (>14 days); closes 2027-02-27",
+   "fit": "medium"
+  },
+  {
+   "org": "Unnamed employer (via Qureos)",
+   "title": "Shadow Teacher (male), Doha",
+   "country": "Qatar",
+   "url": "https://app.qureos.com/jobs/shadow-teacher-1757585910235",
+   "status": "carried, UNVERIFIED - snippet only, no date",
+   "fit": "medium"
+  },
+  {
+   "org": "UNICEF Oman",
+   "title": "Consultant - home visiting programme and Portage training (remote)",
+   "country": "Oman",
+   "url": "https://jobs.unicef.org/en-us/job/595223/",
+   "status": "carried, UNVERIFIED - host blocked",
+   "fit": "possible"
+  },
+  {
+   "org": "University of Bahrain - Bahrain Teachers College",
+   "title": "Academic posts incl. Special Education",
+   "country": "Bahrain",
+   "url": "https://recruitment.uob.edu.bh/?p=253",
+   "status": "carried, UNVERIFIED - host blocked",
+   "fit": "medium if Instructor rank"
+  }
+ ],
+ "blocked_sites": [
+  "www.gulftalent.com",
+  "qa.indeed.com (all Indeed)",
+  "careers.qf.org.qa",
+  "recruitment.uob.edu.bh",
+  "jobs.unicef.org",
+  "ae.jooble.org",
+  "applyjobs.spac.gov.jo"
+ ]
+}
