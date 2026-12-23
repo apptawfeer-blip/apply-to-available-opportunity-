@@ -1,0 +1,85 @@
+{
+ "agent": 1,
+ "date": "2026-12-23",
+ "summary": "0 verified new jobs. Every SEN/inclusion post from the last 14 days that could be opened on my sites is already in known_orgs.txt. The remaining items are search snippets from blocked sites (Bayt, jobxdubai, naukrigulf), or posts that are closed, past their deadline, or older than 14 days.",
+ "method": "Teach Away: WebFetch of the 7 country pages and the UAE special-education filter (page 1). Only SEN posts: Horizon Private School 'SEN Teacher - Kindergarten (Inclusion)' (UAE, 22 Dec, known) and Al Shomoukh 'SEN Teacher' (Oman, known). Older Teach Away SEN pages (Al Ittihad Al Mamzar, School of Modern Skills, Bloom, Liwa LISQ SEN/Inclusion) are all closed. Tes: learning-support UAE/Kuwait/Oman/Saudi/Bahrain/international browse pages, page 1. Every Gulf SEN post on them is in known_orgs. The Aldar employer page (aldar-education-1129445) returns 404. aldaracademies.com/join-our-team lists no jobs, only the Oracle portal (blocked). UAE MoE careers.moe.gov.ae opens, but its listing page renders empty. Every special-education post found there (1100018869, 1100018082, 1100020106) is closed. About 30 WebSearch queries cover all titles_en, titles_ar, skills and ready_searches with the 7 countries (bayt, indeed, teachaway, Nord Anglia careers, Aldar, Qatar MoE tawtheef/Kawader, Arabic queries). No LinkedIn.",
+ "blocked": [
+  "bayt.com (403)",
+  "www.seriousteachers.com (DNS not allowed)",
+  "byron-recruitment.hirehive.com (DNS not allowed)",
+  "www.wdeftksa.com (DNS not allowed)",
+  "tes.com Aldar employer page (404)",
+  "Aldar Oracle portal / Nord Anglia careers / tawtheef.edu.gov.qa (known blocked, not retried)"
+ ],
+ "leads": [
+  {
+   "org": "Apple School (Dubai)",
+   "title": "SEN Teacher",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "https://www.bayt.com/en/uae/jobs/sen-teacher-75255042/",
+   "note": "Bayt snippet only (403 here). The snippet gives an application closing date of 2027/01/29 and asks for a BA/MA in special education plus SEN teaching experience. Posted about 30 days ago, so it is older than 14 days. Also seen in earlier runs and still not verifiable. Worth a manual look by the user or Chrome, because it fits Amer's profile."
+  },
+  {
+   "org": "British International School Riyadh (BISR)",
+   "title": "Head of Support for Learning (SENCo) - Al Waha Campus - Required August 2027",
+   "country": "Saudi",
+   "city": "Riyadh",
+   "url": "https://jobxdubai.com/jobs/4329-head-of-support-for-learning-senco-al-waha-campus-required-august-2027",
+   "note": "jobxdubai snippet only (blocked). Posting date unknown. It is a British-school leadership role, so QTS is likely required: fit low. Its sister post 'Support for Learning Teacher (Whole School) - DQ Campus - August 2027' had a closing date of 22 Nov 2026, which has passed."
+  },
+  {
+   "org": "HOPE Qatar",
+   "title": "Behavior Intervention Specialist",
+   "country": "Qatar",
+   "city": "Doha",
+   "url": "https://qatar.tanqeeb.com/jobs/view/20849494/sid:",
+   "note": "Tanqeeb snippet only (blocked), undated. Asks for a master's, 2+ years and Arabic/English, which matches Amer's behaviour-modification background. Needs verification on HOPE Qatar's own site."
+  },
+  {
+   "org": "Nord Anglia Education (NAS Dubai?)",
+   "title": "unnamed role, Bayt id 75531938 (closing 2027/03/31)",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "https://www.bayt.com/en/uae/jobs/x-75531938/",
+   "note": "Came up in a Nord Anglia learning-support search. The Bayt snippet does not name the role. Unverifiable."
+  }
+ ],
+ "rejected": [
+  {
+   "org": "British International School Riyadh (BISR)",
+   "title": "Support for Learning Teacher (Whole School) - DQ Campus - Required August 2027",
+   "country": "Saudi",
+   "url": "https://jobxdubai.com/jobs/4319-support-for-learning-teacher-whole-school-dq-campus-required-august-2027",
+   "reason": "Closing date 22 Nov 2026 has passed."
+  },
+  {
+   "org": "Horizon Private School (American Branch)",
+   "title": "Supervisor",
+   "country": "UAE",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/supervisor",
+   "reason": "Posted 22 Dec with apply email careers@hpsbranch.com, but it is a general academic supervisor role, not special education. It also requires a teaching licence and ADEK eligibility. Not SEN, so not listed."
+  },
+  {
+   "org": "UAE Ministry of Education",
+   "title": "Special Education Specialist (1100018869) / Special Education Teacher Al Dhafra (1100018082) / Senior Specialist in Visual Impairment (1100020106)",
+   "country": "UAE",
+   "url": "https://careers.moe.gov.ae/en/uae/jobs/special-education-specialist-1100018869/",
+   "reason": "All marked closed/expired (posted Mar to Jul 2026)."
+  },
+  {
+   "org": "Al Ittihad Private School - Al Mamzar; School of Modern Skills; Bloom Education; Liwa International School Al Qattara",
+   "title": "SEN / Inclusion Teacher (Teach Away)",
+   "country": "UAE",
+   "url": "https://www.teachaway.com/teaching-jobs-abroad/special-education-needs-teacher-3",
+   "reason": "Teach Away shows 'no longer accepting applications' (2024 to 2026 intakes)."
+  },
+  {
+   "org": "Tawteen (Oman) / The Sultan's School / MLS International Riyadh",
+   "title": "Specialist for Students with Disabilities / Primary AEN Teacher / Inclusion Teacher",
+   "country": "Oman/Saudi",
+   "url": "https://www.naukrigulf.com/job-title-specialist-for-students-with-disabilities-jobs-in-oman-in-tawteen-2-to-7-years-n-cd-40002487-jid-161225501578",
+   "reason": "Naukrigulf job ids encode the post date (161225 = 16 Dec 2025, 031225, 081225), so these are about a year old."
+  }
+ ]
+}
