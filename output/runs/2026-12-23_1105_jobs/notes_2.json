@@ -1,0 +1,67 @@
+{
+ "agent": 2,
+ "date": "2026-12-23",
+ "next_taaleem_id": 1100022447,
+ "notes": [
+  "4 new job ads found (all UAE, all on TES, all website apply, all fit LOW because QTS/PGCE required): South View School Primary Inclusion Teacher (2369127) and Secondary Inclusion Teacher (2369131), Brighton College Dubai SENCO - Senior School (2370818, deadline 2027-01-08), The English College Dubai SENDCO FOR PRIMARY (2369527, closes 2027-01-03). The English College had other SEN posts in known_orgs (Learning Support Teacher Primary/Secondary) - SENDCO is a different title; dedup should confirm.",
+  "Taaleem: scanned IDs 1100022406-1100022900. Live (200): 426 School Counsellor - August 2027, 436 Technician/Handyman(copy), 438 Handyman - Immediate Start, 446 Teacher of Computing and Innovation - Primary - August 2027. None SEN/inclusion. 406-431, 433-435, 437, 439-445, 447-448 -> file-not-found; 432 and 449-900 -> redirect to job-search-results. Homepage list consistent (top IDs 426, 438). Next scan starts at 1100022447.",
+  "Akhtaboot Middle East board read in full (/en/jobs/search, 4 pages x 25, 81 jobs). Posts since 2026-12-09: no SEN/inclusion/special education/shadow posts (only NGO, IMC, Chemonics, GIZ, HVAC etc.). Latest education posts are Ahliyyah & Mutran (02-03/12, >14 days, not SEN).",
+  "Seek Teachers: still a placeholder (old site closed; info@seekteachers.com, +44 203 455 0195).",
+  "Qatar Foundation via TES: 65 TES searches x 2 pages (QF school names, SEN/inclusion/learning support with every Gulf country/city, shadow, autism, behaviour, lecturer). All QF/Qatar SEN posts in window already known (Awsaj 2365325 & 2367613, QAK 2368008, Hamilton 2368025, Newton 2361094, Doha College LSA 2370523). Teach Away QF SEN pages (QAD Learning Support Coordinator Ref 2200, ACAD Learning Support, QAK SPED/Learning Support Primary) are all 'Closed' (Aug 2026 start).",
+  "Not SEN, skipped: Greenfield International School Dubai 'Primary Learning Assistant - Immediate Start' (TES 2359067, general class LA, closes 2026-12-31); Al Khor International School 'Learning Assistant - BC Primary (Family Sponsored)' (TES 2369572, general LA, family-sponsored visa only, age <50).",
+  "Saudi Cultural Attache Amman: Arabic/English web searches found no current contracting announcement for special education.",
+  "GulfTalent and Indeed: blocked. WebSearch snippets show only old GulfTalent IDs (max 661571, already seen) and no dated Dec 2026 posts.",
+  "Coverage: keywords were run as grouped OR web searches (English + Arabic) and grouped TES keyword searches, plus full-board reads (Taaleem ID scan + homepage, Akhtaboot board). Not every keyword x country pair was a separate query."
+ ],
+ "leads": [
+  {
+   "org": "MENA Consultant (Greenhouse board, client school in Amman)",
+   "title": "Learning Resources Department Supervisor (IEPs, guides teachers and student support assistants)",
+   "country": "Jordan",
+   "url": "https://job-boards.eu.greenhouse.io/menaconsultant/jobs/5030500101",
+   "status": "UNVERIFIED - snippet only, host blocked; snippet says 15+ years experience required",
+   "fit": "low (experience requirement)"
+  },
+  {
+   "org": "Qatar Academy Al Khor (Qatar Foundation)",
+   "title": "Learning Support Teacher - Middle School",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-middle-school-qatar-2364761",
+   "status": "carried: posted 2026-11-30 (>14 days); closes 2027-02-27",
+   "fit": "medium"
+  },
+  {
+   "org": "Unnamed employer (via Qureos)",
+   "title": "Shadow Teacher (male), Doha",
+   "country": "Qatar",
+   "url": "https://app.qureos.com/jobs/shadow-teacher-1757585910235",
+   "status": "carried, UNVERIFIED - snippet only, no date",
+   "fit": "medium"
+  },
+  {
+   "org": "UNICEF Oman",
+   "title": "Consultant - home visiting programme and Portage training (remote)",
+   "country": "Oman",
+   "url": "https://jobs.unicef.org/en-us/job/595223/",
+   "status": "carried, UNVERIFIED - host blocked",
+   "fit": "possible"
+  },
+  {
+   "org": "University of Bahrain - Bahrain Teachers College",
+   "title": "Academic posts incl. Special Education",
+   "country": "Bahrain",
+   "url": "https://recruitment.uob.edu.bh/?p=253",
+   "status": "carried, UNVERIFIED - host blocked",
+   "fit": "medium if Instructor rank"
+  }
+ ],
+ "blocked_sites": [
+  "www.gulftalent.com",
+  "qa.indeed.com (all Indeed)",
+  "careers.qf.org.qa",
+  "recruitment.uob.edu.bh",
+  "jobs.unicef.org",
+  "job-boards.eu.greenhouse.io",
+  "www.mncjobsgulf.com"
+ ]
+}
