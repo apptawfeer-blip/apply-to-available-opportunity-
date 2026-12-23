@@ -1,0 +1,86 @@
+{
+ "agent": 4,
+ "date": "2026-12-23",
+ "cutoff": "2026-12-09",
+ "result": "0 postings dated 2026-12-09 or later that fit Amer. ~30 WebSearch queries (allowed_domains facebook/instagram/x/tiktok, standard+extended, Arabic+English) covering every keyword in coverage_4.json plus the 7 countries and hints_ar. The index returns almost only old or undated posts.",
+ "x_dates_checked": [
+  {
+   "post": "acofps (أكاديمية علم النفس) – 39 vacancies across Saudi in psychology/social work/special education (aggregator link, employers not named in snippet; likely Saudi-only)",
+   "url": "https://x.com/acofps/status/2133560446535848152",
+   "date": "2026-12-17",
+   "status": "in window but not a specific job; x.com not reachable from cloud to open the link – lead only"
+  },
+  {
+   "post": "acofps same announcement",
+   "url": "https://x.com/acofps/status/2133288657972776998",
+   "date": "2026-12-16"
+  },
+  {
+   "post": "isaudiiNews ISG Khobar/Jubail 30 vacancies (teachers, coordinators)",
+   "url": "https://x.com/isaudiiNews/status/2127798423290286232",
+   "date": "2026-12-01",
+   "status": "before cutoff; already noted 22/12"
+  },
+  {
+   "post": "hiresmeai (not education-specific)",
+   "url": "https://x.com/hiresmeai/status/2129894586243797329",
+   "date": "2026-12-07"
+  },
+  {
+   "post": "MOVE medical centre (not special education)",
+   "url": "https://x.com/MOVEcsm/status/2128177172657434851",
+   "date": "2026-12-02"
+  },
+  {
+   "post": "Shafallah Center inclusive employment guide (not a vacancy)",
+   "url": "https://x.com/PeninsulaQatar/status/2127840154156990901",
+   "date": "2026-12-01"
+  }
+ ],
+ "leads_undated": [
+  {
+   "org": "Aman Center for Rehabilitation of People with Disabilities",
+   "country": "UAE",
+   "city": "Ras Al Khaimah",
+   "url": "https://www.facebook.com/amancenterfordisapilities/",
+   "note": "Behaviour modification specialist post (female preferred, BA psychology); undated – already a lead 22/12"
+  },
+  {
+   "org": "Qatar MoEHE",
+   "country": "Qatar",
+   "url": "https://tawtheef.edu.gov.qa",
+   "note": "Official portal for govt school teaching/special-education vacancies; social posts undated"
+  },
+  {
+   "org": "المدرسة النموذجية للتربية الخاصة",
+   "country": "Jordan",
+   "city": "Amman",
+   "url": "https://www.facebook.com/edu.jo.jobs/",
+   "note": "Snippet says the school needs staff in all specialisations; undated, no apply details"
+  },
+  {
+   "org": "Dubai Shadow Teachers / Shadow Teachers Abu Dhabi (groups)",
+   "country": "UAE",
+   "url": "https://www.facebook.com/p/Dubai-Shadow-Teachers-100057209060270/",
+   "note": "Parent requests for shadow teachers; require own UAE visa; undated"
+  }
+ ],
+ "login_needed": [
+  "x.com post pages (cloud network cannot resolve x.com; also login wall)",
+  "facebook.com groups/pages (post dates hidden without login)",
+  "instagram.com profiles",
+  "tiktok.com videos (dates mostly not shown in index)"
+ ],
+ "rejected": [
+  {
+   "org": "مركز رواد التأهيل الرياض",
+   "url": "https://x.com/iHR_80/status/2080030720701939936",
+   "reason": "Saudi nationality required; 2026-07-22, too old"
+  },
+  {
+   "org": "ABA specialist Jeddah",
+   "url": "https://x.com/af_6y/status/1897489720722051324",
+   "reason": "Saudi nationality required; old"
+  }
+ ]
+}
