@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 11:57",
+ "generated": "2026-12-23 11:55",
  "quota": {
   "email": {
    "allowed": 50,
@@ -412,6 +412,12 @@
    "kind": "خطأ",
    "op": "Education 1st Recruitment: الإيميل info@education1st.co.uk ارتد (خادم البريد لا يقبل الاتصال)",
    "need": "إيميل أو واتساب للجهة، أو التقديم عبر نموذج JotForm الخاص بها إن رغبت"
+  },
+  {
+   "row": 13,
+   "kind": "خطأ",
+   "op": "إرسال SMTP من جهاز المستخدم (ARKS)",
+   "need": "شغّل الجهاز أو أيقظه وتأكد أن مهمة Amer SMTP Send تعمل"
   }
  ]
 }
