@@ -1,0 +1,40 @@
+{
+ "agent": 3,
+ "date": "2026-12-23",
+ "result": "3 vacancies: LinkedIn Experts Plus 'Special Education Teacher (Native Arabic Speaker)' RAK (23/12; same recruiter applied 29/11 for a similar post); Tes 2370818 Brighton College Dubai 'SENCO - Senior School' (closes 09/01/2027, fit low: PGCE+NASENCO+CPT3A); Tes 2371008 SZPAB Abu Dhabi 'Learning Assistant' (general LA, closes 02/01/2027). No apply-by-email ads found.",
+ "method": {
+  "LinkedIn": "Guest API seeMoreJobPostings/search, f_TPR=r172800, 13 s gap + 25 s back-off on 429; 144 queries all 200, 382 unique cards. Phase A: 5 SEN terms x 7 country locations; Phase B: every titles_en/titles_ar/skills/ready_searches keyword rotating countries, then all titles again in a shifted country. Only SEN card: 4505627742 Experts Plus (detail fetched via jobs-guest/jobs/api/jobPosting; /jobs/view returned empty body).",
+  "TES": "/jobs/browse/<7 countries>?sort=date pages 1-3, /jobs/search?keywords=<20 SEN terms>&sort=date pages 1-2, /jobs/browse/<inclusion|special-educational-needs|learning-support|senco|special-needs|send|autism>-<country>. Gulf/Jordan IDs above 2370802: 2370818 Brighton SENCO (new), 2370831 Muscat Y6 teacher, 2370880 EAL Abu Dhabi, 2370969 MFL Bahrain, 2371005/2371021/2371026 subject teachers UAE, 2371022 Future Pathways Advisor UAE, 2371008 SZPAB Learning Assistant.",
+  "Taaleem Careers": "probed 1100022406-1100022440: 1100022426 School Counsellor Aug 2027 (not his field), 1100022436/38 handyman; rest 302.",
+  "UAE MoE": "careers.moe.gov.ae/en/uae/jobs/x-<id>/ 1100022801-1100022840 all 302 (no new jobs exposed).",
+  "SEK Qatar": "teamtailor: only PYP Homeroom Teacher.",
+  "GEMS": "Search is JS; WebSearch site:careers.gemseducation.com returned only old 5481468 (known).",
+  "Naukrigulf": "Blocked; WebSearch for Dec-2026 jid values found only 2025/early-2026 posts.",
+  "WebSearch": "5 queries EN+AR (GEMS inclusion, SEN Qatar/Riyadh/Kuwait Dec 2026, Arabic تربية خاصة Dec 2026, naukrigulf jid, shadow/LSA Dubai/Doha/Riyadh): nothing new verifiable within 14 days."
+ },
+ "rejected": [],
+ "not_fit": [
+  "Taaleem 1100022426 School Counsellor - August 2027: counselling role",
+  "Tes 2371022 Future Pathways Advisor UAE: careers guidance",
+  "LinkedIn 4505449788 Almediqa Art Therapist (Arabic speaking), 4503152778/4503185687 Occupational Therapists Dubai, 4503690493 Kawader SLT Dammam: licensed therapy roles",
+  "LinkedIn 4504593356 AUK Counselor: university counselling",
+  "LinkedIn 4504450255 ISP EYFS Teacher Dubai: mainstream class teacher",
+  "LinkedIn 4502640319 REEF Group Interactive Training Programs Specialist Riyadh: corporate training"
+ ],
+ "known_skipped": [
+  "Tes 2370802 DBS Jumeira Inclusion Teacher, 2370792 Sherborne PSO, 2370497 ARKS Pastoral (reported 22/12)",
+  "Tes 2370522/2370523 DCSN/Doha College, 2368654 English School Kuwait, 2369407 Virginia American"
+ ],
+ "leads_unverified": [],
+ "blocked_hosts": [
+  "naukrigulf.com",
+  "bayt.com",
+  "gulftalent.com",
+  "jooble.org",
+  "expat.com"
+ ],
+ "for_chrome": [
+  "GEMS careers search 'inclusion' sorted by date",
+  "Naukrigulf/Bayt/GulfTalent special education last 7 days"
+ ]
+}
