@@ -1,0 +1,42 @@
+{
+ "agent": 3,
+ "date": "2026-12-24",
+ "result": "2 new vacancies, both LinkedIn: Taqween Nursery (Tiger Group) 'Special Educational Needs Coordinator (SENCO)' Dubai, posted 24/12 (fit high, gap: early-years/EYFS setting); Star International School Mirdif (ISP) 'Inclusion Teacher' Dubai, posted 23/12 (fit low: UK teaching qualification PGCE/QTS + 2 years British school required). No apply-by-email ads found.",
+ "method": {
+  "LinkedIn": "Guest API seeMoreJobPostings/search, f_TPR=r172800, 13 s gap + 25 s back-off on 429; 144 queries all HTTP 200, 424 unique cards. Phase A: 5 SEN terms (special education, learning support, inclusion, SEN teacher, autism) x 7 country locations; Phase B: every titles_en/titles_ar/skills/ready_searches keyword rotating countries, then all titles again in a shifted country. Details fetched via jobs-guest/jobs/api/jobPosting/<id> for 4506149385, 4504902635, 4506151261.",
+  "TES": "/jobs/browse/<7 countries>?sort=date pages 1-3 (126 jobs) and /jobs/search?keywords=<every keyword + special educational needs/inclusion/learning support/special needs>&sort=date pages 1-2 (400 jobs). Note: curl with a browser User-Agent now gets a JS 'Client Challenge' page; plain curl (no -A) works. Gulf/Jordan IDs above 2371008: 2371034-2371056 Doha British School (subject posts + 2371048 SENCo Lead = known post), 2371063-2371104 Qatar Academy Doha (homeroom/MYP/counsellor/2371104 Gifted Teacher), 2371087/2371099 Raha International School KCC Primary/Secondary Inclusion Teacher (already found today by agents 1/2), 2371088 Raha music.",
+  "UAE MoE": "careers.moe.gov.ae/en/uae/jobs/x-<id>/ 1100022841-1100022880 all 302 -> job-search-results (no job pages exposed); sitemap lastmod 2026-12-04, no job URLs.",
+  "SEK Qatar": "teamtailor: only PYP Homeroom Teacher (2183349, seen before).",
+  "GEMS": "Search is JS; WebSearch site:careers.gemseducation.com returned only old 5481468 and known GEMS Founders Al Mizhar Inclusion Teacher.",
+  "Naukrigulf": "Not fetched (blocked); WebSearch returned only 2025/early-2026 jids.",
+  "WebSearch": "4 queries (GEMS inclusion 2027; naukrigulf special education Dec 2026; SEN teacher Riyadh/Jeddah/Kuwait Dec 2026; Arabic مطلوب معلم تربية خاصة; LS/SEN Oman/Bahrain/Kuwait Jan 2027): nothing new verifiable within 14 days (results were known posts or undated sabbar/naukrigulf pages)."
+ },
+ "rejected": [],
+ "not_fit": [
+  "Tes 2371104 Qatar Academy Doha 'Middle School (MYP) Gifted Teacher' (gifted education, not SEN; also listed in notes_1/notes_2)",
+  "Tes 2371071/2371084 Qatar Academy Doha Middle School Counselor: counselling role",
+  "LinkedIn 4504661960 ALINCO Riyadh 'Administrative Assistant (Special needs)': admin post, not education",
+  "LinkedIn 4503892460 'Speech Language Specialist' Ajman, 4504447319 Mediclinic Clinical Learning Specialist: clinical/therapy roles",
+  "LinkedIn 4504203076 Everhires 'Vice Principal – Pastoral Care & Student Wellbeing' Jeddah: senior leadership pastoral post",
+  "LinkedIn 4505949012 Al-Barrak 'Psychologist (SMP)' Dhahran: psychologist licence role",
+  "LinkedIn 4504450255 ISP EYFS Teacher Dubai: mainstream class teacher"
+ ],
+ "known_skipped": [
+  "Tes 2371048 Doha British School 'SENCo Lead' (Ain Khaled) = known post (GulfTalent 628238, seen 14/12), re-listed on Tes 22/12, closes 2027-01-22",
+  "LinkedIn 4506151261 Experts Plus 'Special Education Teacher (Native Arabic Speaker)' Ras Al Khaimah, posted 24/12: identical text to yesterday's 4505627742 (known) - a repost with a new ID",
+  "LinkedIn 4503828517 / 4493418085 Aldar Al Shohub Head - Inclusion / Teacher - Inclusion (known)",
+  "Tes 2371087 / 2371099 Raha International School KCC Primary/Secondary Inclusion Teacher - August 2027 (found today by agents 1 and 2)",
+  "Tes 2369527 The English College Dubai SENDCO FOR PRIMARY, 2370802 DBS Jumeira Inclusion Teacher, 2370419 Aspen Heights Inclusion Class Teacher, 2370818 Brighton SENCO (known)"
+ ],
+ "leads_unverified": [],
+ "blocked_hosts": [
+  "naukrigulf.com",
+  "bayt.com",
+  "gulftalent.com",
+  "jobxdubai.com"
+ ],
+ "for_chrome": [
+  "GEMS careers search 'inclusion' sorted by date",
+  "Naukrigulf special education last 7 days (Gulf)"
+ ]
+}
