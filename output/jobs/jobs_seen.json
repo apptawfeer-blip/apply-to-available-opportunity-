@@ -601,7 +601,21 @@
   "u:linkedin.com/jobs/view/4505627742": "2026-12-23",
   "u:tes.com/jobs/vacancy/learning-assistant-for-early-childhood-and-elementary-education-united-arab-emirates-2371008": "2026-12-23",
   "t2:learning assistant for early childhood and elementary education|uae|sheikh": "2026-12-23",
-  "t:sheikh zayed private academy for boys szpab|learning assistant for early childhood and elementary education|uae": "2026-12-23"
+  "t:sheikh zayed private academy for boys szpab|learning assistant for early childhood and elementary education|uae": "2026-12-23",
+  "t:raha khalifa city campus taaleem|secondary inclusion teacher august 2027|uae": "2026-12-24",
+  "u:tes.com/jobs/vacancy/secondary-inclusion-teacher-august-2027-united-arab-emirates-2371099": "2026-12-24",
+  "t2:secondary inclusion teacher august 2027|uae|raha": "2026-12-24",
+  "t2:primary inclusion teacher august 2027|uae|raha": "2026-12-24",
+  "t:raha khalifa city campus taaleem|primary inclusion teacher august 2027|uae": "2026-12-24",
+  "u:careers.taaleem.ae/en/uae/jobs/x-1100022454": "2026-12-24",
+  "t2:special educational needs coordinator senco|uae|taqween": "2026-12-24",
+  "li:4506149385": "2026-12-24",
+  "t:taqween nursery tiger|special educational needs coordinator senco|uae": "2026-12-24",
+  "u:linkedin.com/jobs/view/4506149385": "2026-12-24",
+  "t2:inclusion teacher|uae|star": "2026-12-24",
+  "t:star mirdif schools partnership|inclusion teacher|uae": "2026-12-24",
+  "u:linkedin.com/jobs/view/4504902635": "2026-12-24",
+  "li:4504902635": "2026-12-24"
  },
  "jobs": [
   {
@@ -2171,6 +2185,38 @@
    "country": "UAE",
    "url": "https://www.tes.com/jobs/vacancy/learning-assistant-for-early-childhood-and-elementary-education-united-arab-emirates-2371008",
    "method": "website"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Secondary Inclusion Teacher - August 2027",
+   "org": "Raha International School, Khalifa City Campus (Taaleem)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/secondary-inclusion-teacher-august-2027-united-arab-emirates-2371099",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Primary Inclusion Teacher - August 2027",
+   "org": "Raha International School, Khalifa City Campus (Taaleem)",
+   "country": "UAE",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/x-1100022454/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Special Educational Needs Coordinator (SENCO)",
+   "org": "Taqween Nursery (Tiger Group)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4506149385",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Inclusion Teacher",
+   "org": "Star International School Mirdif (International Schools Partnership)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4504902635",
+   "method": "linkedin"
   }
  ]
 }
