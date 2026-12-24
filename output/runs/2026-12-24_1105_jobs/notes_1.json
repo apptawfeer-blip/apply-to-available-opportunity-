@@ -1,0 +1,88 @@
+{
+ "agent": 1,
+ "date": "2026-12-24",
+ "summary": "1 verified new job (Raha International School KCC, Secondary Inclusion Teacher, Taaleem, posted 23 Dec, closes 31 Jan 2027, apply via website). All other Gulf SEN/inclusion posts from the last 14 days that I could open are already in known_orgs.txt. No email-apply jobs found.",
+ "method": "Teach Away: WebFetch page 1 for UAE (with special-education subject param, which did not filter), Qatar, Saudi, Kuwait, Oman, Bahrain, Jordan and the global special-education filter. Only SEN post = Al Shomoukh SEN Teacher (Oman, known). Tes: learning-support browse for UAE/Qatar/Saudi/Kuwait/Oman/Bahrain/Jordan/international (page 1), special-education/special-needs browse for Qatar/Saudi/Kuwait (0 results), keyword searches 'inclusion', 'SEN teacher Abu Dhabi', 'learning support Dubai'. Employer pages: Aldar Education (10/28 shown, no SEN), Nord Anglia Dubai and Abu Dhabi (page 1, no SEN), Downe House Riyadh. careers.taaleem.ae ad page opened (search page renders empty). About 20 WebSearch queries combining all titles_en, titles_ar, skills and ready_searches with the 7 countries (Bayt, Indeed, MoE UAE, Arabic queries). No LinkedIn.",
+ "blocked": [
+  "bayt.com (403, snippets only)",
+  "indeed.com (no results returned)",
+  "jobleads.com (DNS not allowed)",
+  "www.topschooljobs.org (DNS not allowed)",
+  "sabbar.com (DNS not allowed)",
+  "app.qureos.com (DNS not allowed)",
+  "gulftalent/naukrigulf/jooble (blocked per lessons, snippets only)",
+  "careers.taaleem.ae search page renders empty (JS)",
+  "tawtheef.edu.gov.qa (blocked per lessons)",
+  "Aldar Oracle portal (blocked per lessons)"
+ ],
+ "leads": [
+  {
+   "title": "Special Education Needs Coordinator (SENCO) - from August 2027",
+   "org": "Downe House Riyadh (Cognita)",
+   "country": "Saudi",
+   "url": "https://uk.jooble.org/jdp/-924416441502384355",
+   "why_unverified": "Jooble snippet only; not listed on the Tes employer page (https://www.tes.com/jobs/employer/downe-house-riyadh-1262215) today; school's other ads are Female Only, so likely female-only."
+  },
+  {
+   "title": "KG-Primary Inclusion/SEND Coordinator",
+   "org": "Beech Hall School Riyadh",
+   "country": "Saudi",
+   "url": "https://jobleads.com/sa/job/kg-primary-inclusion-send-coordinator--riyadh--e3bd727156e4b553f90875874f77e2db1",
+   "why_unverified": "jobleads.com blocked; snippet says Bachelor's in Education/Special Education required, Master's in SpEd preferred, SAR 150-200k; posting date unknown."
+  },
+  {
+   "title": "Behavior Intervention Specialist",
+   "org": "HOPE Qatar",
+   "country": "Qatar",
+   "url": "https://app.qureos.com/jobs/behavior-intervention-specialist-1758133238934",
+   "why_unverified": "qureos blocked; snippet: master's degree, 2+ yrs, Arabic+English, behaviour plans and staff/family training. Strong fit if live; date unknown (URL id suggests Sep 2025, probably old)."
+  },
+  {
+   "title": "School Inclusion Specialists (SEN) - Kuwait - Immediate",
+   "org": "Edvectus (recruiter) for a bilingual school in Kuwait",
+   "country": "Kuwait",
+   "url": "https://www.topschooljobs.org/job/804010/school-inclusion-specialists-sen-kuwait-immediate/",
+   "why_unverified": "topschooljobs blocked; date unknown. Note Edvectus rejected Amer on 26/11 per CLAUDE.md."
+  },
+  {
+   "title": "Special Education Teacher",
+   "org": "Success International School, Riyadh",
+   "country": "Saudi",
+   "url": "https://sabbar.com/en/jobs/c-riyadh-r-special-education-teacher/id-fd051f47-69aa-40a0-9dce-a09bc1cb3438",
+   "why_unverified": "sabbar blocked; date unknown."
+  },
+  {
+   "title": "Early Intervention SEN Support Teacher",
+   "org": "Middle East International School, Doha",
+   "country": "Qatar",
+   "url": "",
+   "why_unverified": "WebSearch summary only (Naukrigulf), no URL/date captured."
+  },
+  {
+   "title": "ABA Therapist",
+   "org": "United for Manpower Solutions (recruiter, Doha)",
+   "country": "Qatar",
+   "url": "https://www.naukrigulf.com/aba-therapist-jobs-in-doha-qatar-in-united-for-manpower-solutions-2-to-3-years-n-cd-91249-jid-211226000233",
+   "why_unverified": "Naukrigulf blocked; jid suggests 21 Dec 2026 but another snippet says '30+ days ago'. ABA therapist role, likely needs RBT."
+  }
+ ],
+ "rejected": [
+  {
+   "title": "Middle School (MYP) Gifted Teacher",
+   "org": "Qatar Academy Doha (Qatar Foundation)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/middle-school-myp-gifted-teacher-qatar-2371104",
+   "posted": "2026-12-24",
+   "deadline": "2027-02-27",
+   "apply": "https://app.schrole.com/v3/#/connect/vacancy/cd79da0b-e93b-4105-a74c-20fd3c6d96bb",
+   "reason": "Teaching STEM/AI/maths/computing to gifted MYP students; needs IB MYP knowledge and subject teaching. Sits in the Learning Support and Enrichment dept, but it is not a SEN role and Amer has no STEM/IB background. User may still choose it (Qatar)."
+  },
+  {
+   "title": "Downe House Riyadh posts",
+   "org": "Downe House Riyadh",
+   "country": "Saudi",
+   "url": "https://www.tes.com/jobs/employer/downe-house-riyadh-1262215",
+   "reason": "All current posts are Female Only and none are SEN."
+  }
+ ]
+}
