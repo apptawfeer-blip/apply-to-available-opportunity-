@@ -1,0 +1,81 @@
+{
+ "agent": 4,
+ "date": "2026-12-24",
+ "cutoff": "2026-12-10",
+ "result": "0 postings dated 2026-12-10 or later that fit Amer. 23 WebSearch queries (allowed_domains facebook/instagram/x/tiktok, standard+extended, Arabic+English) combining every keyword in coverage_4.json with the 7 countries and hints_ar. Index returns almost only old or undated posts; Facebook/Instagram/TikTok results carry no visible date.",
+ "x_dates_checked": [
+  {
+   "post": "acofps – 39 vacancies in Saudi (psychology/social work/special education), aggregator, employers not named",
+   "url": "https://x.com/acofps/status/2133560446535848152",
+   "date": "2026-12-17",
+   "status": "already listed as lead on 2026-12-23; not a specific job; Saudi-only likely"
+  },
+  {
+   "post": "Shafallah Center inclusive employment guide (news, not a vacancy)",
+   "url": "https://x.com/PeninsulaQatar/status/2127840154156990901",
+   "date": "2026-12-01",
+   "status": "out of window, not a job"
+  },
+  {
+   "post": "ISG schools 30 vacancies Al Khobar/Jubail (teachers, coordinators)",
+   "url": "https://x.com/isaudiiNews/status/2127798423290286232",
+   "date": "2026-12-01",
+   "status": "out of window; ISG already in known_orgs"
+  },
+  {
+   "post": "Kuwait – call for private schools to hire teachers affected by MoE replacement",
+   "url": "https://x.com/saraaldrees/status/2127032098061946962",
+   "date": "2026-11-29",
+   "status": "out of window, not a vacancy"
+  },
+  {
+   "post": "Sultan Qaboos University 150+ academic vacancies, Omani priority",
+   "url": "https://x.com/sultanqaboosuni/status/2118295891757133962",
+   "date": "2026-11-05",
+   "status": "out of window; deadline 2026-12-19 passed"
+  },
+  {
+   "post": "Rawad Al-Taheel Riyadh – special ed teacher, Saudi nationality",
+   "url": "https://x.com/iHR_80/status/2080030720701939936",
+   "date": "2026-07-22",
+   "status": "old + Saudi nationality required"
+  }
+ ],
+ "leads_undated": [
+  {
+   "name": "Dubai Shadow Teachers (FB group) – parent seeking shadow teacher for 3-yr-old with ADHD, Sustainable City nursery; UAE visa required",
+   "url": "https://www.facebook.com/p/Dubai-Shadow-Teachers-100057209060270/"
+  },
+  {
+   "name": "Shadow Teacher For Schools (Abu Dhabi) – KG student with ADHD, residence visa required",
+   "url": "https://www.facebook.com/p/Shadow-Teacher-For-Schools-100078864280019/"
+  },
+  {
+   "name": "The Hope English School Sharjah – Head of Inclusion/SEN Teacher, LSA (TikTok, ~80 days old)",
+   "url": "https://www.tiktok.com/discover/teaching-job-vacancy-in-uae"
+  },
+  {
+   "name": "Kuwait Help Bilingual School for Special Needs (Instagram)",
+   "url": "https://www.instagram.com/khbs.kw/"
+  },
+  {
+   "name": "Khalifa School Kuwait (special needs)",
+   "url": "https://www.facebook.com/khalifaschoolkwt/"
+  },
+  {
+   "name": "المدرسة النموذجية للتربية الخاصة – عمّان، تطلب موظفين بكل التخصصات (FB, undated)",
+   "url": "https://www.facebook.com/JIJFA/"
+  },
+  {
+   "name": "@SPEDTeachers (وظائف تربية خاصة) X account – aggregator",
+   "url": "https://x.com/SPEDTeachers"
+  }
+ ],
+ "login_needed": [
+  "facebook.com groups/posts (dates and full text need login)",
+  "instagram.com profiles (post dates need login)",
+  "x.com (status pages not fetchable from cloud; dates derived from IDs only)",
+  "tiktok.com discover pages"
+ ],
+ "failed": "No page fetches attempted (login walls); search snippets only."
+}
