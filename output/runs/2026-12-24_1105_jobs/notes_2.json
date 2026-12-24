@@ -1,0 +1,78 @@
+{
+ "agent": 2,
+ "date": "2026-12-24",
+ "next_taaleem_id": 1100022468,
+ "notes": [
+  "2 new jobs: Raha International School KCC (Taaleem, Abu Dhabi) Primary Inclusion Teacher (JB1100022454) and Secondary Inclusion Teacher (JB1100022455), both posted 2026-12-23, website apply, TES mirrors 2371087/2371099 close 2027-01-31. Fit LOW: recognised Teaching Qualification/License required. Taaleem says UK/Ireland shortlisted candidates attend Manchester/Dublin events in January 2027 (not a restriction on others).",
+  "Taaleem: scanned 1100022447-1100022700. Live: 454, 455 (Raha KCC inclusion, new), 456 Secondary Music Teacher. 447-453 and 457-467 -> file-not-found; 468-700 -> redirect to job-search-results (not created). Next scan starts at 1100022468. Homepage list checked: also shows 1100022405 Primary Inclusion Teacher (Dubai British School Jumeira, already known) and 1100022401/403/404/426/438/446 (not SEN).",
+  "Akhtaboot Middle East board read in full (/en/jobs/search pages 1-4, 5 is empty). Posts 2026-12-10..23: no SEN/inclusion/special education/shadow posts (NGO, IMC, GIZ, Expertise France, HVAC, sales). Only education posts are Ahliyyah & Mutran (02-03/12, >14 days, not SEN).",
+  "Seek Teachers: unchanged placeholder page (old site closed).",
+  "TES (incl. Qatar Foundation mirror): 278 keyword searches x 2-3 pages (SEN/SEND/inclusion/learning support/special education/special needs/SENCO/autism/shadow/behaviour/intervention/student support/learning assistant/resource room/lecturer/teacher trainer x 16 Gulf+Jordan cities/countries, plus QF school names, gifted, SENDCO, head of inclusion, ABA, early intervention, educational diagnostician). Every Gulf/Jordan SEN-type vacancy with id>=2365000 checked against known_orgs: all known except Raha KCC above. TES search is incomplete per query (a second round surfaced extra vacancies), so the Taaleem ID scan stays the more reliable source for Taaleem.",
+  "Not SEN, skipped: Qatar Academy Doha 'Middle School (MYP) Gifted Teacher' (TES 2371104, posted 2026-12-23, closes 2027-02-27; Learning Support & Enrichment dept but STEM/AI/Math/Computing for gifted students); The English College Dubai 'Whole School MAT Coordinator' (2370798, more-able & talented); QAD Middle School Counselor (Male/Female) 2371071/2371084; Raha Gardens School Counsellor 2370884; ARKS Bahrain Social Counsellor 2370495.",
+  "Teach Away: Gulf/Jordan special-education filtered pages and SEN/learning support/inclusion keyword searches show only Al Shomoukh SEN Teacher (Oman, known) and Aldar Al Danah SEN Teacher (known).",
+  "Saudi Cultural Attache Amman: Arabic web searches found no current contracting announcement.",
+  "GulfTalent and Indeed: blocked. WebSearch snippets show only old GulfTalent IDs (<=661571, seen) and no dated Dec 2026 posts. Arabic grouped search (معلم تربية خاصة/أخصائي تربية خاصة/معلم غرفة مصادر/معلم ظل + Gulf countries) found nothing dated in the last 14 days.",
+  "University lecturer search: nothing new in window (UAEU Instructor Special & Gifted Education already known; Al Ain University ad on Naukrigulf is from Dec 2025).",
+  "Coverage: keywords were run as grouped OR web searches (English + Arabic) and grouped TES keyword searches plus full-board reads (Taaleem ID scan + homepage, Akhtaboot board). Not every keyword x country pair was a separate query; LinkedIn not used."
+ ],
+ "leads": [
+  {
+   "org": "MENA Consultant (Greenhouse board, client school in Amman)",
+   "title": "Learning Resources Department Supervisor (IEPs, guides teachers and student support assistants)",
+   "country": "Jordan",
+   "url": "https://job-boards.eu.greenhouse.io/menaconsultant/jobs/5030500101",
+   "status": "UNVERIFIED - snippet only, host blocked; snippet says 15+ years experience required",
+   "fit": "low (experience requirement)"
+  },
+  {
+   "org": "Qatar Academy Al Khor (Qatar Foundation)",
+   "title": "Learning Support Teacher - Middle School",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-teacher-middle-school-qatar-2364761",
+   "status": "carried: posted 2026-11-30 (>14 days); closes 2027-02-27",
+   "fit": "medium"
+  },
+  {
+   "org": "Unnamed employer (via Qureos)",
+   "title": "Shadow Teacher (male), Doha",
+   "country": "Qatar",
+   "url": "https://app.qureos.com/jobs/shadow-teacher-1757585910235",
+   "status": "carried, UNVERIFIED - snippet only, no date",
+   "fit": "medium"
+  },
+  {
+   "org": "UNICEF Oman",
+   "title": "Consultant - home visiting programme and Portage training (remote)",
+   "country": "Oman",
+   "url": "https://jobs.unicef.org/en-us/job/595223/",
+   "status": "carried, UNVERIFIED - host blocked",
+   "fit": "possible"
+  },
+  {
+   "org": "University of Bahrain - Bahrain Teachers College",
+   "title": "Academic posts incl. Special Education",
+   "country": "Bahrain",
+   "url": "https://recruitment.uob.edu.bh/?p=253",
+   "status": "carried, UNVERIFIED - host blocked",
+   "fit": "medium if Instructor rank"
+  },
+  {
+   "org": "Special Minds (via jobxdubai.com, LinkedIn mirror)",
+   "title": "Learning Support Assistant / Shadow Teacher",
+   "country": "Kuwait",
+   "url": "https://jobxdubai.com/jobs/li-4483019423-learning-support-assistant-shadow-teacher",
+   "status": "UNVERIFIED - snippet only ('Posted 6 days ago', relative date); host blocked by proxy; original is a LinkedIn post",
+   "fit": "medium"
+  }
+ ],
+ "blocked_sites": [
+  "www.gulftalent.com",
+  "qa.indeed.com (all Indeed)",
+  "careers.qf.org.qa",
+  "recruitment.uob.edu.bh",
+  "jobs.unicef.org",
+  "job-boards.eu.greenhouse.io",
+  "www.mncjobsgulf.com",
+  "jobxdubai.com"
+ ]
+}
