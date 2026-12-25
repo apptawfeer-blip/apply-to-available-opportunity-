@@ -1,0 +1,108 @@
+{
+ "agent": 1,
+ "date": "2026-12-25",
+ "summary": "0 verified new jobs. Tes.com is down today ('Tes web site disruption' page for curl, HTTP 503 for WebFetch, retried 3 times), so the main source of verifiable Gulf SEN ads was unavailable. Teach Away page 1 for all 7 countries plus the special-education and 'inclusion' filters: the only SEN ad is Al Shomoukh SEN Teacher (Oman, already known). WebSearch snippets gave no SEN ad posted in the last 14 days that I could open and confirm. No email-apply jobs found.",
+ "method": "Teach Away WebFetch: UAE (page 1 x2), Qatar, Saudi, Kuwait, Oman, Bahrain, Jordan, ?subject=special-education, ?search=inclusion. Tes curl (no UA) + WebFetch: learning-support browse pages for UAE/Qatar/Saudi/Kuwait/Oman/Bahrain/Jordan, all down. ~30 WebSearch queries combining every titles_en, titles_ar, skills and ready_searches term with the 7 countries (incl. site:bayt.com, site:gulftalent.com, naukrigulf, Nord Anglia, Aldar, Arabic queries). No LinkedIn.",
+ "blocked": [
+  "tes.com (site disruption page / HTTP 503 all day so far)",
+  "eteach.com (proxy 403)",
+  "wdeftksa.com (proxy 403)",
+  "naukrigulf.com (WebFetch 503)",
+  "job-boards.eu.greenhouse.io (DNS not allowed)",
+  "bayt, indeed, gulftalent, sabbar, qureos, jobleads, topschooljobs, jooble: snippets only per lessons"
+ ],
+ "leads": [
+  {
+   "title": "ABA Therapist",
+   "org": "United for Manpower Solutions (staffing agency)",
+   "country": "Qatar",
+   "city": "Doha",
+   "url": "https://www.naukrigulf.com/aba-therapist-jobs-in-doha-qatar-in-united-for-manpower-solutions-2-to-3-years-n-cd-91249-jid-211226000233",
+   "why_unverified": "Naukrigulf blocked (503). Job id suggests 21 Dec 2026, but a search snippet said '30+ days ago'. 2-3 yrs experience. Agency, check no fees. Not opened, no apply email confirmed."
+  },
+  {
+   "title": "Director of Inclusion - Whole School (August 2027)",
+   "org": "GEMS Wellington Academy - Al Khail",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "(search snippet only, no URL opened)",
+   "why_unverified": "Seen only in a WebSearch summary; senior leadership role likely needing QTS/leadership experience - low fit."
+  },
+  {
+   "title": "Behavior Intervention Specialist",
+   "org": "HOPE Qatar",
+   "country": "Qatar",
+   "city": "Doha",
+   "url": "(search snippet only)",
+   "why_unverified": "No date seen; requires Master's in Behavior Analysis/Psychology or related, 2 yrs with persons with disabilities, Arabic+English. Could fit (MA Special Education, behaviour modification) - worth a check on HOPE Qatar's site."
+  },
+  {
+   "title": "Learning Resources Department Supervisor",
+   "org": "MENA Consultant (client school)",
+   "country": "Jordan",
+   "city": "Amman",
+   "url": "https://job-boards.eu.greenhouse.io/menaconsultant/jobs/5030500101",
+   "why_unverified": "Greenhouse not reachable; no posting date in snippet. Role = learning support/IEP supervision, very close to his resource-room work, but asks 15+ years experience (gap)."
+  },
+  {
+   "title": "Learning Support Coordinator",
+   "org": "Arab International Academy",
+   "country": "Qatar",
+   "city": "Doha",
+   "url": "(search snippet, GulfTalent)",
+   "why_unverified": "No date/closing date in snippet; GulfTalent blocked."
+  },
+  {
+   "title": "Special Educational Needs Teacher",
+   "org": "Al Karamah School (autism school)",
+   "country": "UAE",
+   "city": "Abu Dhabi",
+   "url": "(search snippet only)",
+   "why_unverified": "No date; not opened."
+  }
+ ],
+ "rejected": [
+  {
+   "title": "SENCO (August 2027)",
+   "org": "Downe House Riyadh",
+   "country": "Saudi",
+   "reason": "female-only post"
+  },
+  {
+   "title": "Learning Support Teacher",
+   "org": "Canadian School Bahrain",
+   "country": "Bahrain",
+   "reason": "already known (closes 30 Dec 2026)"
+  },
+  {
+   "title": "Special Educational Needs (SEN) Teacher",
+   "org": "Al Shomoukh International Private School",
+   "country": "Oman",
+   "reason": "already known"
+  },
+  {
+   "title": "Teacher of Inclusion",
+   "org": "Muscat International School (Amity)",
+   "country": "Oman",
+   "reason": "already known"
+  },
+  {
+   "title": "Head of Student Support Services (via Edvectus)",
+   "org": "school in Saudi Arabia",
+   "country": "Saudi",
+   "reason": "Naukrigulf id dated Jun 2026, older than 14 days; Edvectus already declined 26/11"
+  },
+  {
+   "title": "Primary SENCO",
+   "org": "Chk Education",
+   "country": "Saudi",
+   "reason": "id dated Oct 2025, old"
+  },
+  {
+   "title": "SEN Teacher",
+   "org": "Step 2 Recruitment (Doha)",
+   "country": "Qatar",
+   "reason": "id dated Dec 2025, old"
+  }
+ ]
+}
