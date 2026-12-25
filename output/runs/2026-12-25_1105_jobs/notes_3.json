@@ -1,0 +1,48 @@
+{
+ "agent": 3,
+ "date": "2026-12-25",
+ "result": "1 new vacancy: Khalifa University 'Senior Specialist, Cadet Wellbeing and Inclusive Support' Abu Dhabi (LinkedIn 4506351128, posted 25/12, fit medium). No apply-by-email ads found.",
+ "method": {
+  "LinkedIn": "Guest API seeMoreJobPostings/search, f_TPR=r172800, 13 s gap (25 s back-off on 429, none occurred); 144 queries all HTTP 200, 427 unique cards. Phase A: 5 SEN terms (special education, learning support, inclusion, SEN teacher, autism) x 7 country locations; Phase B: every titles_en/titles_ar/skills/ready_searches keyword rotating countries; Phase C: all titles again in a shifted country. Details fetched via jobs-guest/jobs/api/jobPosting for 4506351128 and 4506181072.",
+  "TES": "DOWN: every page (browse/<7 countries>?sort=date and /jobs/search for every keyword) returns HTTP 503 'Scheduled maintenance ... back on the 27th December' (Christmas shutdown). Nothing could be checked; re-check Tes IDs above ~2371104 on 27/12 or later.",
+  "UAE MoE": "careers.moe.gov.ae/en/uae/jobs/x-<id>/ 1100022881-1100022920 all 302 -> job-search-results (no job pages exposed); sitemap still lastmod 2026-12-04 with no job URLs. Next run: continue from 1100022921.",
+  "SEK Qatar": "teamtailor: only PYP Homeroom Teacher (2183349, seen before).",
+  "GEMS": "Search is JS; sitemap has no job URLs; WebSearch returned only known/older GEMS inclusion posts (Al Barsha National 5491082, Founders Al Mizhar, Metropole, Wellington Dubai Hills, MYP maternity cover) via aggregators - not new within 14 days or already known.",
+  "Naukrigulf": "Not fetched (blocked); WebSearch returned only jids dated 2025 / early 2026 (jid encodes DDMMYY), none from Dec 2026.",
+  "WebSearch": "6 queries (GEMS inclusion 2027; SEN teacher Qatar/Riyadh/Kuwait Dec 2026; naukrigulf special education x2; Arabic مطلوب معلم تربية خاصة ديسمبر 2026; LS/Inclusion Oman/Bahrain/Kuwait August 2027; Jordan تربية خاصة غرفة مصادر): nothing new verifiable within 14 days (known posts, expired, or undated sabbar/wdeftksa/opensooq pages)."
+ },
+ "rejected": [],
+ "not_fit": [
+  "LinkedIn 4506181072 Teach East 'Teaching & Leadership Vacancies Across Saudi Arabia' (24/12): generic agency pool, no SEN role named, requires PGCE/B.Ed + QTS or equivalent licence",
+  "LinkedIn 4497677639 Modern Montessori School Jordan 'School Counselor': counselling role",
+  "LinkedIn 4488318245 SISD / 4488313346 Nord Anglia Abu Dhabi recruitment events (Jan 2027): generic events, no SEN post",
+  "LinkedIn 4503892460 Speech Language Specialist Ajman, 4504690171/4496645740 Bupa physiotherapy: clinical roles",
+  "LinkedIn 4504661960 ALINCO 'Administrative Assistant (Special needs)', 4505949012 Al-Barrak Psychologist, 4504203076 Everhires Vice Principal Pastoral (seen 24/12, not fit)",
+  "Mainstream subject/homeroom teacher posts (Hayat Universal School Qatar, Compass Doha, Aldar, ADNOC Schools, British School of Bahrain, etc.)"
+ ],
+ "known_skipped": [
+  "LinkedIn 4506151261 Experts Plus SEN Teacher (Arabic Speaker) RAK (= known 4505627742)",
+  "LinkedIn 4506149385 Taqween/Tiger Group SENCO Dubai (known)",
+  "LinkedIn 4504902635 ISP/Star Mirdif Inclusion Teacher Dubai (known)",
+  "LinkedIn 4504225288 Aldar Yasmina British Academy Teacher - Inclusion AY 27/28 (known)",
+  "LinkedIn 4503828517 Aldar Al Shohub Head - Inclusion January 2027 (known)",
+  "Canadian School Bahrain Learning Support Teacher (closes 30/12/2026, known)"
+ ],
+ "leads_unverified": [],
+ "blocked_hosts": [
+  "naukrigulf.com",
+  "bayt.com",
+  "gulftalent.com",
+  "jobxdubai.com",
+  "eteach.com",
+  "wdeftksa.com",
+  "workable.com",
+  "impactpool.org",
+  "tes.com (503 maintenance until 27/12)"
+ ],
+ "for_chrome": [
+  "GEMS careers search 'inclusion' sorted by date",
+  "Naukrigulf special education last 7 days (Gulf)",
+  "Tes after 27/12: Gulf/Jordan SEN posts since 20/12"
+ ]
+}
