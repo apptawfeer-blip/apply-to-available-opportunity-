@@ -1,0 +1,89 @@
+{
+ "agent": 4,
+ "date": "2026-12-25",
+ "cutoff": "2026-12-11",
+ "result": "0 postings dated 2026-12-11 or later that fit Amer. 21 WebSearch queries (allowed_domains facebook/instagram/x/tiktok, standard+extended, Arabic+English) covering every keyword in coverage_4.json plus the 7 countries and hints_ar. The search index returns almost only older X posts (dates derived from status IDs) and undated Facebook/Instagram/TikTok pages.",
+ "x_dates_checked": [
+  {
+   "post": "Peninsula Qatar – Qatar inclusive education / specialised schools (news, not a vacancy)",
+   "url": "https://x.com/PeninsulaQatar/status/2125099036168380589",
+   "date": "2026-11-24",
+   "status": "out of window, not a job"
+  },
+  {
+   "post": "Al-Qabas – Kuwait MoE 'trainee teacher' post for Kuwaitis",
+   "url": "https://x.com/alqabas/status/2099071906750095439",
+   "date": "2026-09-13",
+   "status": "out of window; Kuwaitis only"
+  },
+  {
+   "post": "QatarAfedne – Civil Service Bureau/MoEHE government school teacher & specialist openings",
+   "url": "https://x.com/QatarAfedne/status/2097639766300795326",
+   "date": "2026-09-09",
+   "status": "out of window; general, via tawtheef portal"
+  },
+  {
+   "post": "NOUR (dllzi1)",
+   "url": "https://x.com/dllzi1/status/2091307027418984572",
+   "date": "2026-08-22",
+   "status": "out of window"
+  },
+  {
+   "post": "Rowad Al-Taheel Riyadh (female) – special education teacher",
+   "url": "https://x.com/iHR_80/status/2080030720701939936",
+   "date": "2026-07-22",
+   "status": "out of window; Saudi nationality required"
+  },
+  {
+   "post": "ISG schools 30 vacancies Khobar/Jubail",
+   "url": "https://x.com/isaudiiNews/status/2127798423290286232",
+   "date": "2026-12-01",
+   "status": "out of window; ISG in known_orgs"
+  },
+  {
+   "post": "acofps aggregator (Saudi 39 vacancies)",
+   "url": "https://x.com/acofps/status/2133560446535848152",
+   "date": "2026-12-17",
+   "status": "already logged lead; skipped per instructions"
+  }
+ ],
+ "undated_leads": [
+  {
+   "lead": "Dubai Shadow Teachers (Facebook group) – family seeking shadow teacher for 3-year-old with ADHD, Sustainable City nursery, 7:30–12:00, UAE visa + own transport",
+   "url": "https://www.facebook.com/p/Dubai-Shadow-Teachers-100057209060270/",
+   "why_not_listed": "no visible date; private family role; needs UAE visa"
+  },
+  {
+   "lead": "Shadow Teachers Abu Dhabi (Facebook) – shadow teacher for KG1 student, valid UAE residence visa",
+   "url": "https://www.facebook.com/ShadowTeachersAD/",
+   "why_not_listed": "no visible date; needs UAE residence visa"
+  },
+  {
+   "lead": "Certified teacher/Learning support assistance (Facebook) – school in Muweilah, Sharjah, Mon–Thu 7:30–12:30, prefers Indian candidates",
+   "url": "https://www.facebook.com/61556242659050",
+   "why_not_listed": "no date; nationality preference"
+  },
+  {
+   "lead": "وظائف قطر (Facebook) – 'مطلوب معلمين ومعلمات في مدرسة دولية بقطر 2027'",
+   "url": "https://www.facebook.com/jobsqa/",
+   "why_not_listed": "no date, school not named, no SEN title"
+  },
+  {
+   "lead": "وظائف تربية خاصة @SPEDTeachers (X account dedicated to SPED jobs, mostly Saudi)",
+   "url": "https://x.com/SPEDTeachers",
+   "why_not_listed": "account page; individual recent posts not indexed – worth checking from Chrome session"
+  },
+  {
+   "lead": "Teaching Around Dubai (Instagram) / Teaching Jobs in Dubai UAE (Facebook) / Teacher Jobs in Qatar (Facebook) aggregator pages",
+   "url": "https://www.instagram.com/teachingarounddubai/",
+   "why_not_listed": "aggregators without dated individual SEN posts in index"
+  }
+ ],
+ "login_needed": [
+  "facebook.com group posts and page timelines (dates hidden without login)",
+  "instagram.com post timelines",
+  "x.com account timelines/search (live search needs login; only indexed statuses checked)",
+  "tiktok.com video dates on discover pages"
+ ],
+ "suggestion": "Social-media coverage via search index is weak; the Chrome search session on the user's machine (logged in) should check facebook groups (Dubai Shadow Teachers, Shadow Teachers Abu Dhabi, Teacher Jobs in Qatar) and X @SPEDTeachers for posts from the last 14 days."
+}
