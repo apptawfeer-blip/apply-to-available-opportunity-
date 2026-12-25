@@ -1,0 +1,64 @@
+{
+ "agent": 2,
+ "date": "2026-12-25",
+ "next_taaleem_id": 1100022479,
+ "notes": [
+  "0 new jobs found today in the agent-2 site group.",
+  "Taaleem: scanned 1100022468-1100022530. Live: 469 Science Teacher (Al Azm School), 470 English Teacher (not SEN). 468 and 471-478 -> file-not-found; 479-530 -> redirect to job-search-results (not created). Next scan starts at 1100022479. Homepage list checked: only known inclusion posts 1100022405/454/455 plus non-SEN posts.",
+  "Akhtaboot Middle East board read in full (/en/jobs/search pages 1-4, page 5 empty; 80 jobs). Posts 2026-12-11..23: no SEN/inclusion/special education/shadow/autism posts (IMC, GIZ, Expertise France, Q2Impact, confidential Amman finance posts, Albaddad HVAC, Children's Museum Jordan visitor relations). Education posts are Ahliyyah & Mutran (02-03/12, older than 14 days, not SEN).",
+  "TES is DOWN: 'Tes web site disruption - scheduled maintenance ... back on the 27th December' (HTTP 503 on every URL). So the Qatar Foundation mirror on TES could not be searched today; resume TES + QF searches on 2026-12-27 or later.",
+  "Seek Teachers: unchanged placeholder page (old site closed, info@seekteachers.com).",
+  "Teach Away: 7 country pages (Qatar, UAE, Saudi, Kuwait, Oman, Bahrain, Jordan; ?page=N returns the same list, 61 unique jobs) -> only SEN post is Al Shomoukh SEN Teacher (Oman, known).",
+  "GulfTalent and Indeed: blocked; WebSearch snippets show no new GulfTalent SEN IDs (newest 662005/665434 already noted on 2026-12-20) and no dated Indeed results.",
+  "Saudi Cultural Attache Amman: Arabic searches found no current contracting announcement (only old news and Kuwait MoE contracting in Jordan).",
+  "Web searches (EN+AR, grouped OR queries over all keywords x 7 countries, lecturer/faculty, behaviour/early intervention, teacher trainer, autism/resource room, Arabic centre/rehab terms) returned only expired/known posts or undated snippets.",
+  "Coverage: keywords were run as grouped OR web searches plus full-board reads (Taaleem ID scan + homepage, Akhtaboot board, Teach Away country pages). Not every keyword x country pair was a separate query; LinkedIn not used; TES unavailable."
+ ],
+ "leads": [
+  {
+   "org": "Downe House Riyadh (Cognita)",
+   "title": "Special Educational Needs Coordinator (SENCO) - August 2027",
+   "country": "Saudi",
+   "url": "https://uk.jooble.org/jdp/-924416441502384355",
+   "alt_url": "https://spill.org/hi/job/special-educational-needs-coordinator-senco-downe-house-riyadh-ws-004713",
+   "status": "UNVERIFIED - aggregator snippet only (spill.org not reachable). Snippet says the post is FEMALE ONLY",
+   "fit": "rejected: female-only post"
+  },
+  {
+   "org": "Unnamed employer (Bayt, Amman)",
+   "title": "Learning Support Coordinator (ILPs for students with learning difficulties; BA special education, MA preferred, 3-5 yrs)",
+   "country": "Jordan",
+   "url": "https://www.bayt.com/en/jordan/jobs/learning-support-coordinator-71844761/",
+   "status": "UNVERIFIED - Bayt returns 403; no posting date visible",
+   "fit": "high if current"
+  },
+  {
+   "org": "Private family (Bayt, Amman)",
+   "title": "Specialist for a child with additional needs (autism) - live-in",
+   "country": "Jordan",
+   "url": "https://www.bayt.com/en/jordan/jobs/specialist-for-a-child-with-additional-needs-autism-live-in-71938131/",
+   "status": "UNVERIFIED - Bayt 403; ID older than recent Bayt IDs (~74M), probably not in 14-day window",
+   "fit": "low (live-in private role)"
+  },
+  {
+   "org": "Learning Disabilities Teacher (LDD) AY26-27 (Workable)",
+   "title": "Learning Disabilities Teacher (LDD)",
+   "country": "",
+   "url": "https://jobs.workable.com/jobs/1898883f-b72a-4fe4-a188-b0798433559e",
+   "status": "UNVERIFIED - host blocked; AY26-27 suggests old",
+   "fit": "unknown"
+  }
+ ],
+ "blocked_sites": [
+  "www.tes.com (maintenance until 2026-12-27)",
+  "www.gulftalent.com",
+  "qa.indeed.com (all Indeed)",
+  "careers.qf.org.qa",
+  "www.bayt.com (403)",
+  "spill.org",
+  "en-qa.whatjobs.com",
+  "www.impactpool.org",
+  "jobs.workable.com",
+  "www.wdeftksa.com"
+ ]
+}
