@@ -615,7 +615,11 @@
   "t2:inclusion teacher|uae|star": "2026-12-24",
   "t:star mirdif schools partnership|inclusion teacher|uae": "2026-12-24",
   "u:linkedin.com/jobs/view/4504902635": "2026-12-24",
-  "li:4504902635": "2026-12-24"
+  "li:4504902635": "2026-12-24",
+  "t2:senior specialist cadet wellbeing and inclusive support|uae|khalifa": "2026-12-25",
+  "t:khalifa university for zayed military university in partnership with a government entity|senior specialist cadet wellbeing and inclusive support|uae": "2026-12-25",
+  "li:4506351128": "2026-12-25",
+  "u:linkedin.com/jobs/view/4506351128": "2026-12-25"
  },
  "jobs": [
   {
@@ -2216,6 +2220,14 @@
    "org": "Star International School Mirdif (International Schools Partnership)",
    "country": "UAE",
    "url": "https://www.linkedin.com/jobs/view/4504902635",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Senior Specialist, Cadet Wellbeing and Inclusive Support",
+   "org": "Khalifa University (for Zayed Military University, in partnership with a government entity)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4506351128",
    "method": "linkedin"
   }
  ]
