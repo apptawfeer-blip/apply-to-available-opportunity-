@@ -1,0 +1,48 @@
+{
+ "agent": 2,
+ "date": "2026-12-26",
+ "next_taaleem_id": 1100022485,
+ "notes": [
+  "0 new jobs found today in the agent-2 site group.",
+  "Taaleem: scanned 1100022479-1100022560. 1100022479-484 -> file-not-found (deleted); 1100022485-560 -> redirect to job-search-results (not created yet). No live new post. Next scan starts at 1100022485. Homepage list checked: only known inclusion posts 1100022405/454/455.",
+  "Akhtaboot Middle East board read in full (/en/jobs/search pages 1-4, page 5 empty; 80 jobs, newest 23-12-2026). No SEN/inclusion/special education/shadow/autism posts in the last 14 days (IMC, GIZ, Expertise France, Q2Impact, DRC, Oxfam, Albaddad, confidential finance posts, Scene School of Cinema sales/secretary). Ahliyyah & Mutran education posts are 02-03/12 (older than 14 days; Speech & Language Therapist/Counselor, not SEN).",
+  "TES still DOWN: plain curl (no browser UA) -> HTTP 503 'Tes web site disruption ... back on the 27th December'. TES + Qatar Foundation mirror not searchable today; retry on 2026-12-27.",
+  "Seek Teachers: unchanged placeholder page (old site closed, new site 'on its way').",
+  "Teach Away: 7 country pages (61+ unique jobs). SEN-related: QAD Learning Support Coordinator, QAK Learning Support Teacher, ACAD Learning Support (all Qatar Foundation, all marked Closed/no longer accepting, 2026 start); Al Shomoukh SEN Teacher (Oman, known); Participate Learning Special Education Teacher (USA, out of scope).",
+  "GulfTalent, Indeed, careers.qf.org.qa, bayt, workable, expat.com, talentmate, irex.applytojob: blocked. naukrigulf returned 503. WebSearch snippets showed no new GulfTalent SEN IDs beyond those already known (665434 newest).",
+  "Saudi Cultural Attache Amman: Arabic search found no current contracting announcement for special education.",
+  "Web searches (EN+AR grouped OR queries over all keywords x 7 countries: SEN/learning support/inclusion/SENCO, behaviour/early intervention/diagnostician, autism/shadow/LSA, lecturer/assistant lecturer, teacher trainer/instructional coach, Arabic Jordan/Qatar centre terms) returned only expired or already-known posts, plus the lead below.",
+  "Coverage: keywords run as grouped OR web searches plus full-board reads (Taaleem ID scan + homepage, Akhtaboot board, Teach Away country pages). Not every keyword x country pair was a separate query; LinkedIn not used; TES unavailable."
+ ],
+ "leads": [
+  {
+   "org": "United for Manpower Solutions (recruitment agency, Doha)",
+   "title": "ABA Therapist",
+   "country": "Qatar",
+   "url": "https://www.naukrigulf.com/aba-therapist-jobs-in-doha-qatar-in-united-for-manpower-solutions-2-to-3-years-n-cd-91249-jid-211226000233",
+   "status": "UNVERIFIED - naukrigulf returned 503; jid suggests posting 21-12-2026 (within 14 days) but one snippet said '30+ days'. 2-3 yrs experience. No description, email or licence info seen.",
+   "fit": "low-medium: ABA therapist roles usually want RBT/ABA certification which Amer does not hold; his behaviour-modification experience is relevant. Check page when naukrigulf is reachable."
+  },
+  {
+   "org": "Beech Hall School Riyadh",
+   "title": "KG-Primary Inclusion/SEND Coordinator",
+   "country": "Saudi",
+   "url": "https://jobleads.com/sa/job/kg-primary-inclusion-send-coordinator--riyadh--e3bd727156e4b553f90875874f77e2db1",
+   "status": "UNVERIFIED (carried from 2026-12-24 notes_1) - jobleads blocked; posting date unknown",
+   "fit": "high if current"
+  }
+ ],
+ "blocked_sites": [
+  "www.tes.com (503 maintenance until 2026-12-27)",
+  "www.gulftalent.com",
+  "Indeed (all)",
+  "careers.qf.org.qa",
+  "www.bayt.com (403)",
+  "jobs.workable.com",
+  "www.expat.com (403)",
+  "www.talentmate.com (403)",
+  "irex.applytojob.com (403)",
+  "www.naukrigulf.com (503 today)",
+  "jobleads.com"
+ ]
+}
