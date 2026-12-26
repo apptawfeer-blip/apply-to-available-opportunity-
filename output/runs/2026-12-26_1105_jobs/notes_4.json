@@ -1,0 +1,90 @@
+{
+ "agent": 4,
+ "date": "2026-12-26",
+ "cutoff": "2026-12-12",
+ "result": "0 postings dated 2026-12-12 or later that fit Amer. 15 WebSearch queries (allowed_domains facebook/instagram/x/tiktok, standard+extended, Arabic+English); keywords were combined several per query with the 7 countries and hints_ar. Index returns mostly old X posts (dates derived from status IDs; newest relevant ID seen is 2026-09-29, cutoff ID 2131539527070646272) and undated FB/IG/TikTok pages.",
+ "x_dates_checked": [
+  {
+   "post": "iHR_80 – Rowad Al-Taheel Riyadh special ed teacher (Saudis only)",
+   "url": "https://x.com/iHR_80/status/2080030720701939936",
+   "date": "2026-07-22",
+   "status": "out of window; Saudi nationality required"
+  },
+  {
+   "post": "ewdifh – jobs",
+   "url": "https://x.com/ewdifh/status/2082417065118294023",
+   "date": "2026-07-29",
+   "status": "out of window"
+  },
+  {
+   "post": "Doha College NPQ (training, not job)",
+   "url": "https://x.com/DohaCollege/status/2104768155725799761",
+   "date": "2026-09-29",
+   "status": "out of window; not a vacancy"
+  },
+  {
+   "post": "Oman MoE teacher vacancies 2026/2027 (Omanis)",
+   "url": "https://x.com/EduGovOman/status/2025446106172387548",
+   "date": "2026-02-22",
+   "status": "out of window"
+  },
+  {
+   "post": "Sudaniaat – Kuwait teacher documents",
+   "url": "https://x.com/sudaniaat/status/2036017785634005446",
+   "date": "2026-03-23",
+   "status": "out of window"
+  }
+ ],
+ "leads_undated": [
+  {
+   "name": "وظائف مدرسين بقطر (Facebook)",
+   "url": "https://www.facebook.com/Teaching.jobs.qatar/",
+   "why": "Qatar teaching jobs aggregator page; posts not dated in index"
+  },
+  {
+   "name": "إعلانات مدرسين وطلاب قطر (Instagram)",
+   "url": "https://www.instagram.com/qatar_teaching_advertisements/",
+   "why": "Qatar teaching ads"
+  },
+  {
+   "name": "وظائف تعليمية بقطر (X @qa_teaching_job)",
+   "url": "https://x.com/qa_teaching_job",
+   "why": "Qatar education jobs account"
+  },
+  {
+   "name": "Dubai Shadow Teachers (Facebook)",
+   "url": "https://www.facebook.com/p/Dubai-Shadow-Teachers-100057209060270/",
+   "why": "shadow teacher posts in UAE"
+  },
+  {
+   "name": "Applied Behavior Center Kuwait (Instagram)",
+   "url": "https://www.instagram.com/abcofkuwait/",
+   "why": "ABA centre in Salmiya; possible direct employer"
+  },
+  {
+   "name": "Teachers/Specialist Organization In Kuwait (Facebook)",
+   "url": "https://www.facebook.com/TSOKuwait/",
+   "why": "Kuwait teacher/specialist jobs page"
+  },
+  {
+   "name": "وظائف تربية خاصة (X @SPEDTeachers)",
+   "url": "https://x.com/SPEDTeachers",
+   "why": "special-ed jobs account (mostly Saudi)"
+  },
+  {
+   "name": "Emirates Autism Center (Facebook)",
+   "url": "https://www.facebook.com/emiratesautismcenter/",
+   "why": "Abu Dhabi autism centre; no vacancy seen"
+  }
+ ],
+ "login_needed": [
+  "facebook.com (post pages/groups need login for full content and dates)",
+  "instagram.com (profiles/posts need login)",
+  "x.com (WebFetch blocked: host not resolvable in this cloud session; profile timelines need login)",
+  "tiktok.com discover pages (undated)"
+ ],
+ "skipped": [
+  "acofps aggregator post (already logged)",
+  "known_orgs.txt entries"
+ ]
+}
