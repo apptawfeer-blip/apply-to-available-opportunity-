@@ -1,0 +1,40 @@
+{
+ "agent": 3,
+ "date": "2026-12-26",
+ "result": "0 new vacancies. No apply-by-email ads. Only one new SEN-related LinkedIn post in the 2-day window (Rakeen Autism, Yanbu) and it is an unpaid volunteer role.",
+ "method": {
+  "LinkedIn": "Guest API seeMoreJobPostings/search, f_TPR=r172800, 13 s gap, 25 s back-off on 429 (none in search). 108 queries all HTTP 200, 271 unique cards. Phase A: special education / learning support / inclusion teacher / SEN teacher / autism / special needs x 7 country locations; Phase B: every titles_en/titles_ar/skills/ready_searches keyword rotating countries. Detail pages fetched via jobs-guest/jobs/api/jobPosting for 4504283745 and 4504285771 (jobs/view returned 429/301).",
+  "TES": "Still DOWN: browse/qatar?sort=date returns HTTP 503 scheduled maintenance (back 27/12). Re-check Tes IDs above ~2371104 tomorrow.",
+  "UAE MoE": "careers.moe.gov.ae/en/uae/jobs/x-<id>/ 1100022921-1100022960 all 302 -> job-search-results. Next run: continue from 1100022961.",
+  "SEK Qatar": "teamtailor: only PYP Homeroom Teacher (2183349, seen before).",
+  "GEMS": "Search is JS; WebSearch returned only older GEMS inclusion posts (5481468 immediate start expired 07/11, Al Barsha National, Founders Al Mizhar, Wellington Dubai Hills) - not new within 14 days or already known.",
+  "Naukrigulf": "Not fetched (blocked); WebSearch returned only old jids (2025/early 2026).",
+  "WebSearch": "5 queries (SEN teacher Qatar Dec 2026 apply email; GEMS inclusion Dec 2026; Arabic مطلوب معلم تربية خاصة ديسمبر 2026 الكويت/قطر/الإمارات; learning support/inclusion Oman/Bahrain/Kuwait Jan/Aug 2027; وظيفة أخصائي تربية خاصة الأردن ديسمبر 2026): only expired or known posts (Muscat International School Teacher of Inclusion, Canadian School Bahrain closes 30/12 - both known)."
+ },
+ "rejected": [],
+ "not_fit": [
+  "LinkedIn 4504283745 ركين للتوحد 'اخصائي توحد' (Saudi, Yanbu or remote, posted 26/12): employment type Volunteer (عمل تطوعي, unpaid; benefit = volunteer-hours certificate). Requirements (special education/autism degree + autism experience) match him well, so mention to user only if he wants volunteer work. https://www.linkedin.com/jobs/view/4504283745",
+  "LinkedIn 4504285771 The University of Jordan, title just 'Jordan' (26/12): generic auto-generated admin/academic support description with no defined role or department; poster Doukhi Alhunaiti. Not a SEN/lecturer post.",
+  "LinkedIn 4504285783 Qatar Academy Doha 'Middle School Principal': leadership role, not SEN",
+  "LinkedIn 4506181072 Teach East Saudi pool (known, requires PGCE/QTS)",
+  "LinkedIn 4504211094 / 4503891928 Aldar Bateen HLTA / Classroom Assistant (UAE Nationals only)",
+  "LinkedIn 4504215290 Osraty Occupational Therapist Dubai, 4457194292 ADU Assistant Professor of Psychology: clinical / PhD psychology roles",
+  "Mainstream subject teacher, L&D/corporate trainer, and many spam 'remote data entry' posts"
+ ],
+ "known_skipped": [
+  "LinkedIn 4504225288 Aldar Yasmina British Academy Teacher - Inclusion (known)",
+  "LinkedIn 4506351128 Khalifa University cadet wellbeing (known)",
+  "LinkedIn 4506181072 Teach East (known)"
+ ],
+ "leads_unverified": [],
+ "blocked_hosts": [
+  "naukrigulf.com",
+  "sa.linkedin.com (WebFetch)",
+  "tes.com (503 maintenance until 27/12)"
+ ],
+ "for_chrome": [
+  "Tes after 27/12: Gulf/Jordan SEN posts since 20/12",
+  "GEMS careers search 'inclusion' sorted by date",
+  "Naukrigulf special education last 7 days (Gulf)"
+ ]
+}
