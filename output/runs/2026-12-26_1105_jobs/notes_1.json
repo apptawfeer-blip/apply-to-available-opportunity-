@@ -1,0 +1,100 @@
+{
+ "agent": 1,
+ "date": "2026-12-26",
+ "summary": "0 verified new jobs. Tes.com still down (curl without UA: HTTP 503 'Tes web site disruption'). Teach Away page 1 for all 7 countries + special-education filter: only SEN ad is Al Shomoukh SEN Teacher, Oman (already known). New reachable source found: UAE MoE careers (careers.moe.gov.ae) and GEMS careers (careers.gemseducation.com) both expose the Bayt-platform JSON endpoint /app/control/byt_job_search_manager (action=1, query=page=N); full listings scanned by date. MoE UAE: 50 open jobs, none SEN-related posted in the last 14 days. GEMS: 70 jobs posted 12-26 Dec; only SEN one is 'Assistant Headteacher - Whole School SENCO Lead (August 2027)' (GEMS Winchester, already known). WebSearch snippets gave nothing new posted in the last 14 days that could be opened. No email-apply jobs.",
+ "method": "curl Tes (no UA) once; curl Teach Away country pages (UAE, Qatar, Saudi, Kuwait, Oman, Bahrain, Jordan) + any-country special-education filter + 2 Teach Away job pages (both closed); careers.moe.gov.ae JSON pages 1-5 (all 50 jobs); careers.gemseducation.com JSON pages until posts older than 12 Dec; ~28 WebSearch queries combining every titles_en, titles_ar, skills and ready_searches term with the 7 countries (incl. site:bayt.com, site:teachaway.com, Arabic queries for Saudi/Jordan/Kuwait/Bahrain/Oman/Qatar/UAE). No LinkedIn. HOPE Qatar lead checked: hopeqatar.org blocked by proxy (403) and WebFetch DNS-blocked.",
+ "blocked": [
+  "tes.com (503 site disruption, 26 Dec)",
+  "hopeqatar.org / hopeqatar.com (proxy 403)",
+  "jobs.unicef.org (DNS not allowed)",
+  "muom.odoo.com (Muscat University jobs), careers-page.com, jobs.asq-international.com, expat.com, mncjobsgulf.com, whatjobs, timeshighereducation, wdeftksa, ewdifh, applyjobs.spac.gov.jo (proxy 403)",
+  "bayt, indeed, gulftalent, naukrigulf, sabbar, qureos, jobleads, jooble, tanqeeb, Nord Anglia careers: snippets only per lessons"
+ ],
+ "leads": [
+  {
+   "title": "Behavior Intervention Specialist",
+   "org": "HOPE Qatar",
+   "country": "Qatar",
+   "city": "Doha",
+   "url": "https://app.qureos.com/jobs/behavior-intervention-specialist-1758133238934",
+   "why_unverified": "Qureos snippet only, undated (id suggests Sept 2025). Requires master's in behaviour analysis/psychology or related + 2 yrs behavioural intervention with persons with disabilities, Arabic+English. Employer site hopeqatar.org blocked here. Worth Chrome check on the user's machine."
+  },
+  {
+   "title": "SEN Teacher",
+   "org": "Apple School",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "https://www.bayt.com/en/uae/jobs/sen-teacher-75255042/",
+   "why_unverified": "Bayt blocked. Snippet: closes 2027/01/29, 'Application closes in 66 days' at crawl time, so likely posted late Nov (older than 14 days). Not in known_orgs. JobLeads mirror says Bachelors/Masters in Special Education or Psychology, AED 60k-120k/yr. Worth a Chrome check: deadline still open."
+  },
+  {
+   "title": "Special Education Teacher (Dubai & Northern Emirates)",
+   "org": "Ministry of Education UAE",
+   "country": "UAE",
+   "city": "Dubai & Northern Emirates",
+   "url": "https://careers.moe.gov.ae/en/uae/jobs/special-education-teacher-dubai-northern-emirates-1100008865/",
+   "why_unverified": "Opened: still listed as open on the MoE portal, but posted 2026-01-29 (older than 14 days), so not added to found. Evergreen pool posting; the sister post 'Assistant Teacher for Special Classes' is already known. Apply via portal only."
+  },
+  {
+   "title": "Learning Support Assistant (Shadow Teacher)",
+   "org": "Special Minds",
+   "country": "Kuwait",
+   "city": "Kuwait City",
+   "url": "",
+   "why_unverified": "Title only in a search summary, no URL or date."
+  },
+  {
+   "title": "Teaching Assistant - Special Education",
+   "org": "AlMaali Medical Complex",
+   "country": "Bahrain",
+   "city": "",
+   "url": "https://bahrain.tanqeeb.com/jobs-in-bahrain/all/jobs/020736260.html",
+   "why_unverified": "Tanqeeb snippet, undated. Autism support (TEACCH, PECS, PBS)."
+  }
+ ],
+ "rejected": [
+  {
+   "title": "Director of SEN",
+   "org": "Compass International School Doha (Nord Anglia)",
+   "country": "Qatar",
+   "reason": "Posted 17 Dec 2025, older than 14 days."
+  },
+  {
+   "title": "SENCO",
+   "org": "The Royal Grammar School Guildford Qatar",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/special-educational-needs-coordinator-senco-doha-qatar-2339405",
+   "reason": "Deadline 22 Aug 2026 passed."
+  },
+  {
+   "title": "Support for Learning Teacher (Senior School) - Al Waha",
+   "org": "British International School Riyadh",
+   "country": "Saudi",
+   "reason": "Closing date 10 Dec 2026 passed (and BISR already known)."
+  },
+  {
+   "title": "Early Intervention Specialist / Special Education Specialist",
+   "org": "Ministry of Education UAE (Ajman)",
+   "country": "UAE",
+   "reason": "Opened on careers.moe.gov.ae: both closed/expired (mid-2026)."
+  },
+  {
+   "title": "Elementary Learning Support Specialist / QAD Learning Support Coordinator",
+   "org": "Al-Bayan Bilingual School / Qatar Academy Doha",
+   "country": "Kuwait/Qatar",
+   "reason": "Opened on Teach Away: both closed."
+  },
+  {
+   "title": "Assistant/Associate Professor in Special Education",
+   "org": "Al Ain University",
+   "country": "UAE",
+   "reason": "Posted 16 Dec 2025 and requires PhD."
+  },
+  {
+   "title": "Teacher of Learning Difficulties",
+   "org": "Riyadh Specialist Rehabilitation Center (sabbar)",
+   "country": "Saudi",
+   "reason": "Saudi nationals only; undated snippet."
+  }
+ ]
+}
