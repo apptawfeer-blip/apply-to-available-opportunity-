@@ -1,0 +1,24 @@
+أنت تعمل على جهازي في مجلد Documents\amer-new-targets، ومعك Chrome. ساعدني في إكمال 5 مهام، واحدة واحدة وبهذا الترتيب.
+
+القواعد:
+- قبل كل مهمة: ابحث في Gmail المفتوح في Chrome وفي output/applications_log.xlsx عن طلب سابق عبر الموقع لنفس الوظيفة. إن وجدته فتخطّها وأخبرني. إرسال السيرة بالإيميل سابقاً لا يمنع المهام 1 إلى 4، لأن الجهة نفسها طلبت التقديم عبر موقعها.
+- لا تنشئ حساباً ولا تكتب كلمة مرور أو رمز تحقق أو CAPTCHA. افتح الصفحة وانتظر حتى أفعل ذلك بنفسي.
+- اسألني عن الراتب، ورقم الجواز أو الهوية، والصورة، وتاريخ الميلاد، ورخصة التدريس، وأي سؤال لا تجيب عنه سيرتي. لا تخمّن.
+- لا تضغط زر الإرسال النهائي إلا بعد أن تعرض عليّ الحقول المعبأة وأكتب "أرسل".
+- السيرة: cv/Amer_AlSaaideh_CV_English_S.pdf، وللجامعة cv/Amer_AlSaaideh_CV_Arabic_S.pdf. ارفع نسخة منها باسم بلا "_S". لا تذكر الدكتوراه في أي حقل.
+- الهاتف: +962 78 018 9766. العنوان: عمّان، الأردن.
+- لا ترسل أي إيميل، ولا تدفع أي رسوم، ولا تعدّل applications_log.xlsx.
+
+المهام:
+1) ASCS Nad Al Sheba (دبي): https://careers.beam.co.ae/en/register-j/
+   الإيميل: amer.abdeljalil77@gmail.com. بعد التسجيل ابحث عن وظائف Special Education / SEN / Inclusion / Learning Support، واعرضها عليّ قبل التقديم.
+2) Taaleem Al Barsha، SEN Teacher، المرجع 1100022336: https://careers.taaleem.ae/en/uae/jobs/sen-teacher-august-2027-1100022336/
+   الإيميل: amer.abdeljalil77@gmail.com. لا تقدّم على 1100022337 ولا على مراجع Taaleem الأخرى، فقد قدّمت عليها.
+3) جامعة الشرقية (عُمان): https://jobs.asu.edu.om/?t=ASU%20Vacancies
+   الإيميل: amer.abdeljalil77@gmail.com. ابحث عن وظيفة محاضر في التربية الخاصة أو التربية. إن لم توجد فلا تقدّم على غيرها، وأخبرني.
+4) Gulf Recruit: https://www.gulf-recruit.com/
+   الإيميل: alsaydhamr77@gmail.com. أكمل Application Form في Job Seeker Dashboard.
+5) Teachers Hub: https://teachershub.net
+   الإيميل: alsaydhamr77@gmail.com. أكمل الملف وارفع السيرة، ثم اعرض عليّ وظائف التربية الخاصة في الخليج قبل التقديم.
+
+في النهاية أعطني جدولاً: الجهة | الوظيفة | الرابط | الإيميل المستخدم | النتيجة (أُرسل / لا توجد وظيفة / ينتظر مني) | السبب.
