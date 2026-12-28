@@ -1,0 +1,117 @@
+{
+ "agent": 4,
+ "date": "2026-12-28",
+ "cutoff": "2026-12-14",
+ "result": "0 postings with a visible/derivable date on or after 2026-12-14 that fit Amer. 29 extended WebSearch queries, keywords combined several per query. X cutoff status ID 2132264302801846272; newest X post returned is 2026-12-01.",
+ "queries": [
+  "مطلوب معلم تربية خاصة قطر ديسمبر 2026 وظائف قطر أخصائي تربية خاصة",
+  "وظائف السعودية تربية خاصة معلم صعوبات تعلم معلم توحد أخصائي توحد مركز تأهيل ديسمبر 2026",
+  "وظائف الإمارات معلمين منسق تعليم دامج منسق الدمج معلم ظل مطلوب معلمة ظل يناير 2027",
+  "وظائف الكويت معلمين تربية خاصة أخصائي تعديل سلوك أخصائي تقييم وتشخيص ديسمبر 2026",
+  "وظائف الأردن تربية خاصة معلم غرفة مصادر مركز تأهيل مطلوب ديسمبر 2026",
+  "وظائف عمان معلمين وظائف البحرين تربية خاصة 2027 مطلوب",
+  "محاضر تربية خاصة عضو هيئة تدريس مدرب تربوي وظائف جامعة 2026/2027 الخليج الأردن",
+  "hiring Special Education Teacher SEN Teacher SEND Teacher Qatar Doha December 2026",
+  "hiring Learning Support Teacher Inclusion Teacher Dubai Abu Dhabi January 2027",
+  "Shadow Teacher Learning Support Assistant (LSA) vacancy UAE December 2026 Shadow Teaching",
+  "SENCO Inclusion Coordinator Inclusion Lead Head of Inclusion Head of Learning Support vacancy Gulf January 2027",
+  "Autism Teacher ASD Teacher Behavior Specialist Behavior Interventionist job Kuwait Riyadh Bahrain December 2026",
+  "Resource Room Teacher Learning Disabilities Specialist Special Education Specialist Educational Diagnostician job Saudi Jordan Oman 2027",
+  "Lecturer in Special Education Assistant Lecturer Teacher Trainer Educational Trainer Instructional Coach vacancy Gulf university December 2026",
+  "Early Intervention Specialist Assessment Specialist Student Support Services Coordinator job Qatar UAE Kuwait 2027",
+  "\"Special Education\" OR SEN OR SEND teacher vacancy apply CV Gulf school this week",
+  "\"Inclusion Coordinator\" OR SENCO",
+  "\"Learning Support\" AND (Dubai OR Qatar OR Riyadh)",
+  "Lecturer \"Special Education\"",
+  "we are hiring IEP Individualized Education Plan Inclusive Education SEN SEND Resource Room teacher Gulf Dec 2026",
+  "job Learning Disabilities Autism Spectrum Disorder ADHD Intellectual Disability Behavior Modification center hiring Doha Dubai Kuwait Muscat",
+  "teacher job Differentiated Instruction Assessment and Diagnosis Progress Monitoring Multidisciplinary Team Parent Communication special needs UAE Qatar vacancy",
+  "Teacher Training Early Intervention Shadow Teaching jobs Bahrain Oman Jordan Amman hiring December 2026",
+  "وظائف تعليمية قطر مدرسة خاصة مطلوب معلمين دعم تعلم الفصل الثاني 2027",
+  "يعلن مركز ذوي الإعاقة عن حاجته أخصائي تربية خاصة معلم تربية خاصة رجال إرسال السيرة الذاتية ديسمبر",
+  "شواغر معلمين أبوظبي أكاديمية الفلاح 2026-2027 تربية خاصة دمج بني ياس العين",
+  "مطلوب أخصائي تربية خاصة للعمل في الخليج من الأردن مقابلات عمان مكتب توظيف معلمين",
+  "مطلوب معلمين و معلمات في مدرسة دولية بقطر 2027 وظائف قطر jobsqa",
+  "Dubai Shadow Teachers looking for shadow teacher ADHD Sustainable City male Arabic speaking contact"
+ ],
+ "x_dates_checked": [
+  {
+   "post": "ISG schools, Khobar/Jubail: 30 vacancies (teachers, coordinators, counsellors)",
+   "url": "https://x.com/isaudiiNews/status/2127798423290286232",
+   "date": "2026-12-01",
+   "status": "13 days before cutoff; SEN not mentioned; ISG Dhahran schools already in known_orgs. ISG careers page is worth a check"
+  },
+  {
+   "post": "Kuwait: call for private schools to hire teachers released by the ministry",
+   "url": "https://x.com/saraaldrees/status/2127032098061946962",
+   "date": "2026-11-29",
+   "status": "out of window; not a vacancy"
+  },
+  {
+   "post": "Qatar CSB/MoEHE public school jobs (teachers and specialists)",
+   "url": "https://x.com/QatarAfedne/status/2097639766300795326",
+   "date": "2026-09-09",
+   "status": "out of window"
+  },
+  {
+   "post": "Gulf Colleges (Saudi) faculty, remote",
+   "url": "https://x.com/YourJobs_KSA/status/2083475586714861904",
+   "date": "2026-08-01",
+   "status": "out of window"
+  },
+  {
+   "post": "Rowad Al-Taheel Riyadh special ed teacher",
+   "url": "https://x.com/iHR_80/status/2080030720701939936",
+   "date": "2026-07-22",
+   "status": "out of window; Saudi women only"
+  }
+ ],
+ "leads_undated": [
+  {
+   "name": "وظائف قطر (Facebook)",
+   "url": "https://www.facebook.com/jobsqa/",
+   "why": "Post title: teachers wanted at an international school in Qatar for 2027. No school name, subjects, contact or date in the index. Best lead to open by hand"
+  },
+  {
+   "name": "Falah Academy Abu Dhabi, Baniyas and Al Ain (TikTok discover)",
+   "url": "https://www.tiktok.com/discover/%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%A7%D8%AD-%D8%A7%D8%A8%D9%88-%D8%B8%D8%A8%D9%8A-%D8%A8%D9%86%D9%8A-%D9%8A%D8%A7%D8%B3",
+   "why": "Third-party account says teacher vacancies 2026-2027; search summary says page updated Dec 2026; no SEN role or contact shown, not confirmed by the school"
+  },
+  {
+   "name": "Dubai Shadow Teachers (Facebook)",
+   "url": "https://www.facebook.com/p/Dubai-Shadow-Teachers-100057209060270/",
+   "why": "Family seeks shadow teacher (ADHD, age 3, Sustainable City); asks for a woman with own UAE visa, so poor fit"
+  },
+  {
+   "name": "Shadow Teacher For Schools, Abu Dhabi (Facebook)",
+   "url": "https://www.facebook.com/p/Shadow-Teacher-For-Schools-100078864280019/",
+   "why": "KG1 shadow teacher; valid UAE residence visa required"
+  },
+  {
+   "name": "Teaching job vacancy in UAE (TikTok discover)",
+   "url": "https://www.tiktok.com/discover/teaching-job-vacancy-in-uae",
+   "why": "One of the teaching pages returned; search summaries mention an undated recruiter post for Dubai/Abu Dhabi educators incl. SEN, exact post URL not identified"
+  },
+  {
+   "name": "وظائف مدرسين بقطر (Facebook)",
+   "url": "https://www.facebook.com/Teaching.jobs.qatar/",
+   "why": "Qatar teaching jobs aggregator; undated"
+  },
+  {
+   "name": "Jobs in gulf - Jordan (Facebook)",
+   "url": "https://www.facebook.com/Futurejordanrecruitment/",
+   "why": "Amman recruiter for Gulf schools; no SEN post seen"
+  }
+ ],
+ "login_needed": [
+  "facebook.com",
+  "instagram.com",
+  "x.com",
+  "tiktok.com"
+ ],
+ "access_note": "WebFetch to all four sites fails in this cloud session (ENOTFOUND, host not allowed by network settings), so only search-index titles/summaries were read; no post was opened.",
+ "skipped": [
+  "acofps aggregator post (already logged)",
+  "known_orgs.txt entries"
+ ]
+}
