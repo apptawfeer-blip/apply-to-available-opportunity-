@@ -619,7 +619,20 @@
   "t2:senior specialist cadet wellbeing and inclusive support|uae|khalifa": "2026-12-25",
   "t:khalifa university for zayed military university in partnership with a government entity|senior specialist cadet wellbeing and inclusive support|uae": "2026-12-25",
   "li:4506351128": "2026-12-25",
-  "u:linkedin.com/jobs/view/4506351128": "2026-12-25"
+  "u:linkedin.com/jobs/view/4506351128": "2026-12-25",
+  "u:tes.com/jobs/vacancy/inclusion-teacher-united-arab-emirates-2371153": "2026-12-28",
+  "t2:inclusion teacher|uae|abc": "2026-12-28",
+  "t:abc private abc british academy|inclusion teacher|uae": "2026-12-28",
+  "u:tes.com/jobs/vacancy/viss-khorfakkan-inclusion-teacher-kalba-sharjah-2304445": "2026-12-28",
+  "t2:viss khorfakkan inclusion teacher|uae|victoria": "2026-12-28",
+  "t:victoria of sharjah viss khorfakkan campus|viss khorfakkan inclusion teacher|uae": "2026-12-28",
+  "u:tes.com/jobs/vacancy/teacher-inclusion-upper-prep-maternity-cover-dubai-2371235": "2026-12-28",
+  "t:brighton college dubai|teacher inclusion upper prep maternity cover|uae": "2026-12-28",
+  "t2:teacher inclusion upper prep maternity cover|uae|brighton": "2026-12-28",
+  "u:linkedin.com/jobs/view/4505522283": "2026-12-28",
+  "t2:special education specialist|saudi|confidentiel": "2026-12-28",
+  "li:4505522283": "2026-12-28",
+  "t:confidentiel confidential employer home visit service name not shown|special education specialist|saudi": "2026-12-28"
  },
  "jobs": [
   {
@@ -2228,6 +2241,38 @@
    "org": "Khalifa University (for Zayed Military University, in partnership with a government entity)",
    "country": "UAE",
    "url": "https://www.linkedin.com/jobs/view/4506351128",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Inclusion Teacher",
+   "org": "ABC Private School (ABC British Academy)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-united-arab-emirates-2371153",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "VISS Khorfakkan Inclusion Teacher",
+   "org": "Victoria International School of Sharjah (VISS) - Khorfakkan campus",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/viss-khorfakkan-inclusion-teacher-kalba-sharjah-2304445",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Teacher - Inclusion (Upper Prep - Maternity Cover)",
+   "org": "Brighton College Dubai",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/teacher-inclusion-upper-prep-maternity-cover-dubai-2371235",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Special Education Specialist",
+   "org": "Confidentiel (confidential employer; home-visit service company, name not shown)",
+   "country": "Saudi",
+   "url": "https://www.linkedin.com/jobs/view/4505522283",
    "method": "linkedin"
   }
  ]
