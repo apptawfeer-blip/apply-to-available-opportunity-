@@ -1,0 +1,59 @@
+{
+ "agent": 2,
+ "date": "2026-12-28",
+ "next_taaleem_id": 1100022493,
+ "notes": [
+  "3 new jobs, all from TES (all UAE, posted 27-12-2026).",
+  "Taaleem: scanned 1100022479-1100022570. 479-484 and 486-492 -> file-not-found (deleted/not public); 485 and 493-570 -> job-search-results (not created yet). No live new post. Next scan starts at 1100022493; also recheck 1100022485 once. Homepage list: only known inclusion posts 1100022405/454/455.",
+  "TES is back: read its jobs sitemap (all active ads with ID >= 2368200, filtered by Gulf/Jordan place in the URL and SEN-type title), then ran 51 English keywords x 7 countries (first results page each) plus deeper paged searches. Apart from the 3 new jobs, SEN posts from the last 14 days are already known. Limit: an old ID republished recently is only caught if it surfaced in keyword search (2304445 was).",
+  "TES tip: /jobs/browse/<country> ignores page and keyword parameters; /jobs/search paginates with currentpage=N. https://www.tes.com/aws-sitemap-jobs-active.xml lists all active ads.",
+  "Qatar Foundation: no new SEN/learning support post on TES since 20 Dec (only PYP Assistant Principal, Qatar Academy Doha, 2371085). Teach Away country pages: no new SEN slugs.",
+  "Akhtaboot Middle East board read in full (pages 1-4, newest 28-12-2026): no special education/inclusion posts in the last 14 days.",
+  "Seek Teachers: still a placeholder page. Saudi Cultural Attache Amman: no current special education announcement found.",
+  "Coverage: English keywords run verbatim on TES per country; Arabic keywords run as grouped web searches only, not one query per keyword x country. GulfTalent and Indeed covered only by web search snippets."
+ ],
+ "rejected": [
+  {
+   "org": "Al Khor International School (AKIS)",
+   "title": "Learning Assistant - BC Primary (Family Sponsored)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/learning-assistant-bc-primary-family-sponsored-qatar-2369572",
+   "reason": "Family-sponsored candidates only; not a SEN post."
+  },
+  {
+   "org": "Jumeirah English Speaking School (JESS)",
+   "title": "Primary Teaching Assistant for March 2027",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/primary-teaching-assistant-for-march-2027-united-arab-emirates-2368452",
+   "reason": "Must already hold spouse sponsorship or golden visa; not a SEN post."
+  }
+ ],
+ "leads": [
+  {
+   "org": "United for Manpower Solutions (Doha)",
+   "title": "ABA Therapist",
+   "country": "Qatar",
+   "url": "https://www.naukrigulf.com/aba-therapist-jobs-in-doha-qatar-in-united-for-manpower-solutions-2-to-3-years-n-cd-91249-jid-211226000233",
+   "status": "UNVERIFIED, carried from 2026-12-26: page still did not load today"
+  },
+  {
+   "org": "Beech Hall School Riyadh",
+   "title": "KG-Primary Inclusion/SEND Coordinator",
+   "country": "Saudi",
+   "url": "https://jobleads.com/sa/job/kg-primary-inclusion-send-coordinator--riyadh--e3bd727156e4b553f90875874f77e2db1",
+   "status": "UNVERIFIED, carried from earlier runs; not rechecked today"
+  },
+  {
+   "org": "Al-Balqa Applied University",
+   "title": "Full-time lecturers (specialisations not seen)",
+   "country": "Jordan",
+   "url": "https://live.bau.edu.jo/BauLivePortal/attch/13074_1.pdf",
+   "status": "UNVERIFIED search snippet: host blocked, no date or specialisation seen"
+  }
+ ],
+ "blocked_sites": [
+  "live.bau.edu.jo",
+  "www.naukrigulf.com (no response today)",
+  "Not retried today, listed as blocked in the brief: www.gulftalent.com, Indeed (all), careers.qf.org.qa, recruitment.uob.edu.bh, jobs.unicef.org, greenhouse, mncjobsgulf, www.bayt.com (403), jobs.workable.com"
+ ]
+}
