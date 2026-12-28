@@ -1,0 +1,37 @@
+{
+ "agent": 3,
+ "date": "2026-12-28",
+ "result": "4 new: LinkedIn Special Education Specialist Riyadh (high fit); Tes ABC Private School (medium), VISS Khorfakkan (low), Brighton College Dubai maternity cover (low). No ad asks for application by email; three Tes ads carry a contact email in the ad data only.",
+ "method": {
+  "LinkedIn": "Guest search, f_TPR=r259200, 171 queries, all HTTP 200, 339 unique cards. 7 SEN keywords x 7 countries, then every title keyword in 2 rotating countries and every skill in 1 (not every keyword in every country).",
+  "TES": "Back up. Sorted-by-date search with displayLocation=<country> for inclusion / SEN / SENCO / learning support / special education, plus subject browse pages. Only the first 20 results per query are served (page parameter ignored); date sorting covers the 22-27 Dec gap. Highest ID seen 2371235.",
+  "GEMS": "All 490 live jobs listed through the public JSON search; every SEN post from the last 14 days is already known.",
+  "UAE MoE": "All 50 live jobs listed; none for special education in the last 14 days (the two special education posts are dated 2026-01-29).",
+  "SEK Qatar": "Only PYP Homeroom Teacher (known).",
+  "Naukrigulf": "Blocked; WebSearch gave only old listings.",
+  "WebSearch": "7 queries, English and Arabic; nothing new and dated."
+ },
+ "decide_email": [
+  "The contact emails careers@abcbritishacademy.ae, recruitkhf@viss.ae and hr@brightoncollegedubai.ae come from the Tes ad data, not from an instruction to apply by email. Recorded in contact, not apply_email, as in earlier runs."
+ ],
+ "rejected": [
+  "LinkedIn 4506642517 IDRAK 'Teachers in Qatar' for Qatar Foundation (27/12): only candidates already residing in Qatar; maths, science, homeroom, English",
+  "LinkedIn 4457973292 / 4462308150 / 4457194292 ADU psychology faculty: psychology, not special education",
+  "LinkedIn 4464839586 ADU Teaching Assistant/GTA: College of Business duties"
+ ],
+ "known_skipped": [
+  "LinkedIn 4457140382 ADU Assistant Professor of ABA",
+  "Tes 2371099, 2371087, 2371048, 2370818, 2370802, 2370522, 2370523 and other posts listed in known_orgs.txt"
+ ],
+ "leads_unverified": [
+  "LinkedIn 4506674986 DOT Jordan 'Experienced Part-Time Trainers' (28/12): asks for digital, AI and employability trainers, but says the form (https://forms.gle/dgYbboCLgbqzwjFq7) has more fields and invites other specialists. Not a special education post; form not opened."
+ ],
+ "blocked_hosts": [
+  "naukrigulf.com",
+  "sabbar.com"
+ ],
+ "next_run": [
+  "Tes: check IDs above 2371235",
+  "LinkedIn: 2-day window is enough if today's run is the last"
+ ]
+}
