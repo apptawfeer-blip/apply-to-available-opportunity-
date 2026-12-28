@@ -1,0 +1,106 @@
+{
+ "agent": 1,
+ "date": "2026-12-28",
+ "summary": "3 new verified jobs, all UAE, all from Tes and all posted 27 Dec: ABC British Academy (Abu Dhabi), VISS Khorfakkan, Brighton College Dubai (maternity cover). None prints an application email in the visible ad. All other SEN/inclusion posts on Tes, Teach Away, GEMS and Taaleem from the last 14 days are already in known_orgs.txt. Nothing new for Qatar, Saudi, Kuwait, Oman, Bahrain or Jordan.",
+ "tes": "Tes is back up. Every titles_en, skills and ready_searches term was run against each of the 7 countries, sorted by newest (357 searches, first 20 results each, 0 failures), plus an earlier pass with 31 general terms. Working URL pattern (no User-Agent): https://www.tes.com/jobs/search?keywords=K&displayLocation=Qatar&country=qa&sort=date ; job data is in __NEXT_DATA__. Codes: qa ae sa kw om bh jo. The browse/special-education-<country> pages miss many jobs and ignore ?page=.",
+ "method": "Tes as above. Teach Away by WebFetch using https://www.teachaway.com/teaching-jobs-abroad/<country>/all-positions/special-education/any-level, where the subject filter works (UAE 1, any country 15 of which 6 visible, Saudi 0, Kuwait 0), plus any-subject page 1 for all 7 countries. careers.gemseducation.com, careers.moe.gov.ae and careers.taaleem.ae via /app/control/byt_job_search_manager, all posts since 14 Dec. WebSearch in English and Arabic for Bayt, Indeed, GulfTalent, Naukrigulf, Nord Anglia, Aldar, the Qatar ministry and universities. No LinkedIn.",
+ "coverage_note": "English titles, skills and ready searches were run verbatim on Tes only. On the blocked sites they were covered by grouped WebSearch queries, not one by one. Arabic titles were covered by grouped WebSearch queries only (Tes has no Arabic ads).",
+ "email_note": "careers@abcbritishacademy.ae and recruitkhf@viss.ae come from the contact field in the Tes page source, not the visible ad, so apply_email is left empty and they are recorded under contact. Lead agent to decide whether they may be used for an email application. log_tool check: no earlier sending to either school. Brighton College Dubai: log row 120, applied via website 2026-11-30 for another post.",
+ "blocked": [
+  "Bayt, Indeed, GulfTalent, Naukrigulf, Sabbar, Qureos, Nord Anglia careers, Aldar Oracle portal, tawtheef.edu.gov.qa: not opened, search snippets only",
+  "jobs.uaeu.ac.ae, impactpool.org, careers-page.com: refused by this environment's network (403)"
+ ],
+ "leads": [
+  {
+   "title": "Learning Support Assistant",
+   "org": "International Schools Partnership (English page snippet names Smart Vision School instead)",
+   "country": "UAE",
+   "city": "",
+   "url": "https://www.bayt.com/en/uae/jobs/learning-support-assistant-75050615/",
+   "why_unverified": "Bayt blocked. Snippet dated 2026/12/25 says posted 15 days earlier and closing in 116 days, so slightly over 14 days old. Employer unclear."
+  },
+  {
+   "title": "Learning Difficulties Teacher",
+   "org": "Dar Al Fikr School",
+   "country": "Saudi",
+   "city": "Jeddah",
+   "url": "https://www.naukrigulf.com/learning-difficulties-teacher-jobs-in-jeddah-saudi-arabia-in-dar-al-fikr-school-5-years-n-cd-40004924-jid-040626500471",
+   "why_unverified": "Naukrigulf blocked. Job id suggests June 2026, so probably old. 5 years' experience."
+  },
+  {
+   "title": "Behavioral Specialist",
+   "org": "Foreground LLC (affiliate of an autism provider)",
+   "country": "Oman",
+   "city": "Muscat",
+   "url": "https://careers-page.com/foregroundllc/job/L7588X45",
+   "why_unverified": "Site refused by network; snippet has no date."
+  },
+  {
+   "title": "Special needs school principal",
+   "org": "(not shown)",
+   "country": "Kuwait",
+   "city": "",
+   "url": "https://www.bayt.com/en/kuwait/jobs/school-principal-74788700/",
+   "why_unverified": "Bayt blocked, undated. Master's in special education, but 3-5 years of leadership in a special needs school required."
+  },
+  {
+   "title": "Behavior Intervention Specialist",
+   "org": "HOPE Qatar",
+   "country": "Qatar",
+   "city": "Doha",
+   "url": "https://app.qureos.com/jobs/behavior-intervention-specialist-1758133238934",
+   "why_unverified": "Carried over from 26 Dec; not seen again today. Undated, employer site blocked."
+  }
+ ],
+ "rejected": [
+  {
+   "title": "School Counsellor",
+   "org": "Doha British School",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/school-counsellor-qatar-2371183",
+   "reason": "Posted 26 Dec. Counselling post, and the ad requires PGCE with QTS."
+  },
+  {
+   "title": "Middle School Counselor (Male)",
+   "org": "Qatar Academy Doha",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/middle-school-counselor-male-qatar-2371071",
+   "reason": "Posted 23 Dec. Requires 4 years as a school counselor and IB MYP familiarity."
+  },
+  {
+   "title": "Middle School (MYP) Gifted Teacher",
+   "org": "Qatar Academy Doha",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/middle-school-myp-gifted-teacher-qatar-2371104",
+   "reason": "Posted 23 Dec, closes 27 Feb. In the Learning Support department, but teaches STEM, AI, Math and Computing to gifted students and needs strong IB MYP knowledge."
+  },
+  {
+   "title": "School Counsellor",
+   "org": "Reigate Grammar School Sharjah",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/school-counsellor-united-arab-emirates-2371221",
+   "reason": "Posted 27 Dec. Needs clinical and school counselling expertise."
+  },
+  {
+   "title": "Learning Assistant - BC Primary (Family Sponsored)",
+   "org": "Al Khor International School (AKIS)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/learning-assistant-bc-primary-family-sponsored-qatar-2369572",
+   "reason": "Family-sponsored candidates already in Qatar; general assistant role; closes 3 Jan."
+  },
+  {
+   "title": "Primary Teaching Assistant (LSA) for March 2027",
+   "org": "Jumeirah English Speaking School (JESS)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/primary-teaching-assistant-for-march-2027-united-arab-emirates-2368452",
+   "reason": "No sponsorship: must have spouse sponsorship or golden visa."
+  },
+  {
+   "title": "Primary Learning Assistant - Immediate Start",
+   "org": "Greenfield International School",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/primary-learning-assistant-immediate-start-dubai-2359067",
+   "reason": "General classroom assistant, not SEN; closes 31 Dec."
+  }
+ ]
+}
