@@ -1,0 +1,37 @@
+{
+ "agent": 3,
+ "date": "2026-12-29",
+ "result": "2 new: GEMS New Millennium School Al Khail SENCO (high), private family Riyadh ABA therapists (medium). No ad gives an application email.",
+ "method": {
+  "LinkedIn": "Guest search, f_TPR=r172800, first page only (up to 10 cards) per query, 115 queries, all HTTP 200, 297 unique cards. 7 SEN keywords x 7 countries, then each remaining keyword in ONE rotating country, not all seven. 5 detail pages opened.",
+  "TES": "7 countries x 7 keywords plus a blank keyword, sorted by date, first results page only; highest ID seen 2371304. IDs above 2371235 contain no SEN post (titles only checked).",
+  "GEMS": "All 489 live jobs listed, filtered by title; SENCO 1100022504 is the only new SEN post.",
+  "UAE MoE": "All 50 live jobs listed; no special education title since 2026-12-15.",
+  "SEK Qatar": "Only PYP Homeroom Teacher (known).",
+  "Naukrigulf": "Blocked (connection failed on one request).",
+  "WebSearch": "4 queries, English and Arabic; only old or undated listings."
+ },
+ "decide_email": [],
+ "rejected": [
+  "LinkedIn 4504728753 Corporate Trainer, Doha: HR/L&D role, 8 years' L&D experience and a valid Qatar ID required",
+  "LinkedIn 4506820392 Child Health Specialist, Dubai: paediatric physician",
+  "LinkedIn 4504732558 مشرف العمليات الأكاديمية, Business Skills Center: academic operations and administration",
+  "GEMS 5492930 Educational Assistant: UAE nationals only"
+ ],
+ "known_skipped": [
+  "LinkedIn 4497450813 Yas American Academy Inclusion Teacher AY27/28",
+  "LinkedIn 4505522283, 4506642517, 4506674986",
+  "GEMS 1100022306 Winchester Whole School SENCO Lead",
+  "Tes 2371235, 2371153, 2371099, 2371087, 2304445 and earlier"
+ ],
+ "leads_unverified": [
+  "WebSearch snippets, no verified date, pages not opened: sabbar.com learning difficulties teacher ads (Riyadh, Abu Arish)"
+ ],
+ "blocked_hosts": [
+  "naukrigulf.com",
+  "sabbar.com (from earlier runs, not retried)"
+ ],
+ "next_run": [
+  "Tes: check IDs above 2371304"
+ ]
+}
