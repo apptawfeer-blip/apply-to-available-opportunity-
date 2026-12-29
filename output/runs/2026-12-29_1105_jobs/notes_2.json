@@ -1,0 +1,66 @@
+{
+ "agent": 2,
+ "date": "2026-12-29",
+ "next_taaleem_id": 1100022510,
+ "notes": [
+  "2 jobs (both also found by agent 1 today): 1 from Taaleem (homepage list, republished 28 Dec), 1 from TES (closes 30 Dec). Both UAE.",
+  "Taaleem: scanned 1100022493-1100022570. 494 = Music Teacher; 508 = Learning Assistant (rejected, already closed); 493, 495-507, 509 = file-not-found; 510-570 = not created yet. 1100022485 rechecked: still not created. Next scan starts at 1100022510.",
+  "TES: all 66 English and Arabic keywords plus 12 broad terms x 7 countries (546 searches, first results page each, none failed), and the active-jobs sitemap. No SEN/inclusion title for the Gulf or Jordan with an ID above 2371235 (highest in sitemap 2371298). Remaining SEN results from the last 14 days checked by title against known_orgs.",
+  "Qatar Foundation: no new SEN/learning support post on TES; web search found none for August 2027.",
+  "Akhtaboot Middle East board: pages 1-5 read, newest 29-12-2026; no special education/inclusion post in the last 14 days.",
+  "Seek Teachers: still a placeholder page. Saudi Cultural Attache Amman: no current announcement found.",
+  "GulfTalent and Indeed: covered only by grouped web searches (snippets), not one query per keyword x country. UAE University jobs site is not reachable from here."
+ ],
+ "rejected": [
+  {
+   "org": "Dubai British School - Jumeira (Taaleem)",
+   "title": "Learning Assistant - January 2027",
+   "country": "UAE",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/learning-assistant-january-2027-1100022508/",
+   "reason": "Posted 2026-12-29 but the page already says closed or expired; general class assistant, not a SEN post."
+  },
+  {
+   "org": "Sherborne School Doha",
+   "title": "Pupil Support Officer (Prep)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/2370792",
+   "reason": "Local hire only, pastoral/behaviour administration, not a SEN post; closes 2027-01-02."
+  }
+ ],
+ "leads": [
+  {
+   "org": "UAE University",
+   "title": "Instructor in Special & Gifted Education",
+   "country": "UAE",
+   "url": "https://jobs.uaeu.ac.ae/Postings/PostingDetails/4682",
+   "status": "UNVERIFIED snippet: master's in special education accepted; date and status not seen, host not reachable"
+  },
+  {
+   "org": "Not shown (Abu Dhabi)",
+   "title": "Instructor in Special Education, Fall 2027",
+   "country": "UAE",
+   "url": "https://www.talentmate.com/jobs/uae/abu-dhabi/Instructor/2611-4859-795",
+   "status": "UNVERIFIED snippet: 'open until filled'; host not reachable, posting date not seen"
+  },
+  {
+   "org": "Not shown (Dubai)",
+   "title": "Head of Inclusion",
+   "country": "UAE",
+   "url": "https://zerotaxjobs.com/jobs/head-of-inclusion-ibcvibbf",
+   "status": "UNVERIFIED snippet: dated 14 Dec 2026 (15 days old); host not reachable"
+  },
+  {
+   "org": "World Vision",
+   "title": "Inclusive Education Coordinator",
+   "country": "Jordan",
+   "url": "https://www.naukrigulf.com/inclusive-education-coordinator-jobs-in-jordan-in-world-vision-5-to-7-years-n-cd-10051751-jid-201125501276",
+   "status": "UNVERIFIED snippet: the job ID suggests Nov 2025, so probably old"
+  }
+ ],
+ "blocked_sites": [
+  "jobs.uaeu.ac.ae",
+  "zerotaxjobs.com",
+  "www.talentmate.com",
+  "Not retried today, listed as blocked in the brief: GulfTalent, Indeed, careers.qf.org.qa, recruitment.uob.edu.bh, jobs.unicef.org, greenhouse, mncjobsgulf, bayt, workable"
+ ]
+}
