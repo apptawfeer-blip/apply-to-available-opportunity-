@@ -1,0 +1,67 @@
+{
+ "agent": 1,
+ "date": "2026-12-29",
+ "summary": "3 new verified posts, all UAE, all website-apply: SENCO at GEMS New Millennium (high fit, posted today), Learning Assistant at Dubai Schools Nad Al Sheba (low), Inclusion Teacher at GEMS Wellington Dubai Hills (low, closes 30 Dec). No ad prints an application email. Nothing new for Qatar, Saudi, Kuwait, Oman, Bahrain or Jordan.",
+ "method": "Tes: 546 searches (every titles_en, titles_ar, skills and ready_searches term plus general terms x 7 countries, newest first, first 20 results each), 0 failures, 699 distinct jobs; all posts since 27 Dec reviewed by title, plus SEN-type titles since 15 Dec. GEMS, Taaleem and UAE MoE career boards by POST to /app/control/byt_job_search_manager (body action=1&query=page%3DN; a GET returns 400): pages read back to 14 Dec, listings filtered by title. Teach Away special-education filter for UAE, any country, Qatar, Saudi, Kuwait: only Al Danah Campus (UAE) and Al Shomoukh (Oman), both known. WebSearch for the blocked sites.",
+ "coverage_note": "All keywords were run verbatim on Tes only (Arabic terms too, though Tes has few or no Arabic ads). Blocked sites were covered by grouped WebSearch queries, not keyword by keyword.",
+ "blocked": [
+  "Bayt, Indeed, GulfTalent, Naukrigulf, Nord Anglia careers, Aldar portal, tawtheef.edu.gov.qa: not opened, search snippets only",
+  "www.wdeftksa.com: refused by this environment's network (403)"
+ ],
+ "leads": [
+  {
+   "title": "ELL Learning Support Assistant - immediate",
+   "org": "The Arbor School",
+   "country": "UAE",
+   "city": "Dubai",
+   "url": "https://www.bayt.com/en/uae/jobs/ell-learning-support-assistant-immediately-75109171/",
+   "why_unverified": "Bayt blocked. Snippet carries the date 2026/12/31 and 'closes in 119 days'; posting date unclear. English-language-learner support, not SEN."
+  },
+  {
+   "title": "Special education teachers and specialists, several cities",
+   "org": "مراكز شعاع الأمل",
+   "country": "Saudi",
+   "city": "",
+   "url": "https://www.wdeftksa.com/sa/jobs/19412.md",
+   "why_unverified": "Site refused by network; date unknown."
+  },
+  {
+   "title": "أخصائي تربية خاصة (مسار توحد)",
+   "org": "مراكز إسناد للرعاية والتأهيل - شرورة",
+   "country": "Saudi",
+   "city": "Sharurah",
+   "url": "https://www.wdeftksa.com/sa/jobs/18791",
+   "why_unverified": "Site refused by network; snippet suggests published 2025-12-25, so probably a year old."
+  }
+ ],
+ "rejected": [
+  {
+   "title": "Special Education Specialist",
+   "org": "UAE Ministry of Education",
+   "country": "UAE",
+   "url": "https://careers.moe.gov.ae/en/uae/jobs/special-education-specialist-1100018869/",
+   "reason": "Closed: posted 29 Apr 2026, expired 28 Jun 2026."
+  },
+  {
+   "title": "School Counsellor - January 2027",
+   "org": "GEMS Wellington School - Qatar",
+   "country": "Qatar",
+   "url": "https://careers.gemseducation.com/en/qatar/jobs/school-counsellor-january-2027-1100022232/",
+   "reason": "Counselling post, posted 15 Dec; rejected on title, ad not opened."
+  },
+  {
+   "title": "Social Counsellor - Whole School",
+   "org": "Abdul Rahman Kanoo School Diyar",
+   "country": "Bahrain",
+   "url": "https://www.tes.com/jobs/search?keywords=counsellor&displayLocation=Bahrain&country=bh&sort=date",
+   "reason": "Counselling post, posted 21 Dec; rejected on title, ad not opened (URL is the search page)."
+  },
+  {
+   "title": "Educational Assistant (Full-Time) - UAE Nationals",
+   "org": "GEMS Dubai American Academy",
+   "country": "UAE",
+   "url": "https://careers.gemseducation.com/en/uae/jobs/educational-assistant-full-time-uae-nationals-5492930/",
+   "reason": "UAE nationals only (stated in the title)."
+  }
+ ]
+}
