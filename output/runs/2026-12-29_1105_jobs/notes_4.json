@@ -1,0 +1,78 @@
+{
+ "agent": 4,
+ "date": "2026-12-29",
+ "cutoff": "2026-12-15",
+ "result": "0 postings with a visible/derivable date on or after 2026-12-15 that fit Amer. X cutoff status ID 2132626690667446272.",
+ "queries": [
+  "مطلوب معلم تربية خاصة أخصائي تربية خاصة وظائف قطر ديسمبر 2026",
+  "وظائف السعودية تربية خاصة معلم صعوبات تعلم معلم توحد أخصائي توحد مركز تأهيل ديسمبر 2026",
+  "وظائف الإمارات معلمين منسق تعليم دامج منسق الدمج معلم ظل مطلوب معلمة ظل يناير 2027",
+  "وظائف الكويت معلمين أخصائي تعديل سلوك أخصائي تقييم وتشخيص تربية خاصة يناير 2027",
+  "وظائف الأردن تربية خاصة معلم غرفة مصادر مركز تأهيل عمان مطلوب للفصل الثاني 2027",
+  "وظائف عمان معلمين وظائف البحرين تربية خاصة مطلوب معلم ديسمبر 2026",
+  "محاضر تربية خاصة عضو هيئة تدريس مدرب تربوي وظائف جامعة 2027",
+  "hiring Special Education Teacher SEN Teacher SEND Teacher Qatar Doha January 2027",
+  "hiring Learning Support Teacher Inclusion Teacher Shadow Teacher Learning Support Assistant (LSA) Dubai Abu Dhabi January 2027",
+  "SENCO Inclusion Coordinator Inclusion Lead Head of Inclusion Head of Learning Support Student Support Services Coordinator vacancy Gulf 2027",
+  "Autism Teacher ASD Teacher Behavior Specialist Behavior Interventionist Early Intervention Specialist job Kuwait Riyadh Bahrain December 2026",
+  "Resource Room Teacher Learning Disabilities Specialist Special Education Specialist Educational Diagnostician Assessment Specialist job Saudi Jordan Oman 2027",
+  "Lecturer in Special Education Assistant Lecturer Teacher Trainer Educational Trainer Instructional Coach vacancy Gulf December 2026",
+  "\"Special Education\" OR SEN OR SEND teacher",
+  "\"Inclusion Coordinator\" OR SENCO",
+  "\"Learning Support\" AND (Dubai OR Qatar OR Riyadh)",
+  "Lecturer \"Special Education\"",
+  "hiring IEP Individualized Education Plan Inclusive Education SEN SEND Resource Room Shadow Teaching Teacher Training Gulf school December 2026",
+  "job Learning Disabilities Autism Spectrum Disorder ADHD Intellectual Disability Behavior Modification Early Intervention center hiring Doha Dubai Kuwait Muscat",
+  "teacher job Differentiated Instruction Assessment and Diagnosis Progress Monitoring Multidisciplinary Team Parent Communication special needs UAE Qatar",
+  "x.com وظائف تعليمية مركز رعاية نهارية يعلن عن حاجته أخصائي تربية خاصة رجال الرياض جدة إرسال السيرة الذاتية",
+  "special education teacher vacancy Qatar UAE Kuwait send CV December 2026",
+  "\"We are currently recruiting qualified educators for teaching opportunities in\" Dubai Abu Dhabi Special Education / SEN bachelor's degree send CV",
+  "UAE schools 2027/2028 teaching vacancies already being published SEN inclusion teacher apply",
+  "مركز تأهيل حريملاء ذوي الاحتياجات الخاصة كوادر وظائف تربية خاصة",
+  "وظائف تربية خاصة SPEDTeachers معلم تربية خاصة شاغر الآن مدارس أهلية الفصل الدراسي الثاني 1448",
+  "Qatar school hiring January 2027 learning support inclusion teacher shadow teacher immediate joining Doha",
+  "ARC International Exchange \"UAE TEACHER APPLICATION\" Dubai Abu Dhabi teachers arcexchangeusa"
+ ],
+ "rejected": [
+  {
+   "post": "Al-Thaghr schools (مدارس الثغر), As Suwaidi Al Gharbi: maths teacher, intermediate/secondary",
+   "url": "https://x.com/cvcv0789/status/2133284506048332048",
+   "date": "2026-12-16",
+   "reason": "In window, but maths and women only (معلمة رياضيات)"
+  }
+ ],
+ "leads_undated": [
+  {
+   "name": "ARC International Exchange: UAE teachers (Dubai/Abu Dhabi) incl. Special Education / SEN",
+   "url": "https://www.tiktok.com/discover/teaching-job-vacancy-in-uae",
+   "why": "Probably the unidentified recruiter lead from 28/12. Search summary quotes CV to info@arcexchangeusa.com, subject 'UAE TEACHER APPLICATION – DUBAI/ABU DHABI', bachelor's in education. Exact post URL not identified (the discover URL is a returned teaching page, not confirmed as the source). Post date unknown; a TikTok page with the ARC tag was last updated 2026-09-28, so likely older than the window. No official site or independent confirmation of the company found. Do not send before checking"
+  },
+  {
+   "name": "Qatar Hiring (Facebook)",
+   "url": "https://www.facebook.com/qatarhirings/",
+   "why": "General Qatar vacancies page; undated, no SEN post seen"
+  },
+  {
+   "name": "Q Teacher Supply, Qatar (Facebook)",
+   "url": "https://www.facebook.com/QTeacherSupply/",
+   "why": "Substitute-teacher agency for international schools in Qatar; summary says it needs a teaching certificate or education degree plus 2+ years' experience. No dated vacancy; possible agency contact"
+  },
+  {
+   "name": "وظائف تربية خاصة @SPEDTeachers (X)",
+   "url": "https://x.com/SPEDTeachers",
+   "why": "Saudi account dedicated to special education jobs; index shows no recent dated post. Worth opening by hand"
+  }
+ ],
+ "login_needed": [
+  "facebook.com",
+  "instagram.com",
+  "x.com",
+  "tiktok.com"
+ ],
+ "access_note": "Pages not opened (known to be blocked from this cloud session); only search-index titles and summaries were read.",
+ "skipped": [
+  "acofps aggregator post (already logged)",
+  "known_orgs.txt entries",
+  "leads already in 2026-12-28 notes_4.json"
+ ]
+}
