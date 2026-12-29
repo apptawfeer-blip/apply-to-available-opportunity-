@@ -632,7 +632,20 @@
   "u:linkedin.com/jobs/view/4505522283": "2026-12-28",
   "t2:special education specialist|saudi|confidentiel": "2026-12-28",
   "li:4505522283": "2026-12-28",
-  "t:confidentiel confidential employer home visit service name not shown|special education specialist|saudi": "2026-12-28"
+  "t:confidentiel confidential employer home visit service name not shown|special education specialist|saudi": "2026-12-28",
+  "t2:senco|uae|gems": "2026-12-29",
+  "t:gems new millennium al khail|senco|uae": "2026-12-29",
+  "u:careers.gemseducation.com/en/uae/jobs/senco-1100022504": "2026-12-29",
+  "t:dubai schools nad al sheba taaleem|learning assistant|uae": "2026-12-29",
+  "u:careers.taaleem.ae/en/uae/jobs/learning-assistant-1100020965": "2026-12-29",
+  "t2:learning assistant|uae|dubai": "2026-12-29",
+  "t2:inclusion teacher prep april 2027|uae|gems": "2026-12-29",
+  "t:gems wellington dubai hills|inclusion teacher prep april 2027|uae": "2026-12-29",
+  "u:tes.com/jobs/vacancy/inclusion-teacher-prep-school-april-2027-2361814": "2026-12-29",
+  "u:linkedin.com/jobs/view/4505020995": "2026-12-29",
+  "t2:behavioral therapist aba therapists two posts|saudi|family": "2026-12-29",
+  "li:4505020995": "2026-12-29",
+  "t:private family name not shown|behavioral therapist aba therapists two posts|saudi": "2026-12-29"
  },
  "jobs": [
   {
@@ -2273,6 +2286,38 @@
    "org": "Confidentiel (confidential employer; home-visit service company, name not shown)",
    "country": "Saudi",
    "url": "https://www.linkedin.com/jobs/view/4505522283",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "SENCO",
+   "org": "GEMS New Millennium School - Al Khail",
+   "country": "UAE",
+   "url": "https://careers.gemseducation.com/en/uae/jobs/senco-1100022504/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Learning Assistant",
+   "org": "Dubai Schools Nad Al Sheba (Taaleem)",
+   "country": "UAE",
+   "url": "https://careers.taaleem.ae/en/uae/jobs/learning-assistant-1100020965/",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Inclusion Teacher - Prep School - April 2027",
+   "org": "GEMS Wellington - Dubai Hills",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/inclusion-teacher-prep-school-april-2027-2361814",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Behavioral Therapist (ABA Therapists, two posts)",
+   "org": "Private family (name not shown)",
+   "country": "Saudi",
+   "url": "https://www.linkedin.com/jobs/view/4505020995",
    "method": "linkedin"
   }
  ]
