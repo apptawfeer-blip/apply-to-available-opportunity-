@@ -645,7 +645,14 @@
   "u:linkedin.com/jobs/view/4505020995": "2026-12-29",
   "t2:behavioral therapist aba therapists two posts|saudi|family": "2026-12-29",
   "li:4505020995": "2026-12-29",
-  "t:private family name not shown|behavioral therapist aba therapists two posts|saudi": "2026-12-29"
+  "t:private family name not shown|behavioral therapist aba therapists two posts|saudi": "2026-12-29",
+  "t:horizon english cognita|learning support assistant|uae": "2026-12-30",
+  "t2:learning support assistant|uae|horizon": "2026-12-30",
+  "u:tes.com/jobs/vacancy/learning-support-assistant-dubai-2371303": "2026-12-30",
+  "t2:special educator|qatar|qatar": "2026-12-30",
+  "li:4506642402": "2026-12-30",
+  "t:qatar institute for speech and hearing qish qrc center for special needs and audiology services|special educator|qatar": "2026-12-30",
+  "u:linkedin.com/jobs/view/4506642402": "2026-12-30"
  },
  "jobs": [
   {
@@ -2318,6 +2325,22 @@
    "org": "Private family (name not shown)",
    "country": "Saudi",
    "url": "https://www.linkedin.com/jobs/view/4505020995",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Learning Support Assistant",
+   "org": "Horizon English School (Cognita)",
+   "country": "UAE",
+   "url": "https://www.tes.com/jobs/vacancy/learning-support-assistant-dubai-2371303",
+   "method": "website"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Special Educator",
+   "org": "Qatar Institute for Speech and Hearing (QISH – QRC Center for Special Needs and Audiology Services)",
+   "country": "Qatar",
+   "url": "https://www.linkedin.com/jobs/view/4506642402",
    "method": "linkedin"
   }
  ]
