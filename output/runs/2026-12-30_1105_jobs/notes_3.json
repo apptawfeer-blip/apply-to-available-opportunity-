@@ -1,0 +1,34 @@
+{
+ "agent": 3,
+ "date": "2026-12-30",
+ "result": "2 new: QISH Special Educator, Umm Salal (high); Horizon English School Dubai LSA (low). Neither ad gives an application email in its text.",
+ "method": {
+  "LinkedIn": "Guest search, f_TPR=r172800, first page only (up to 10 cards). 126 query/country pairs: 10 core SEN keywords x 7 countries, every other keyword in ONE rotating country. 124 pairs ended HTTP 200; 11 answered 429 after three tries and were retried once later; still failed: 2.",
+  "TES": "Search sorted by date, 9 SEN keywords x 10 country/city words, first page each, posts from 27 Dec; text location filter is loose and ?page= is ignored, so coverage is first results only.",
+  "GEMS": "All 488 live jobs listed, filtered by title: only the known SENCO 1100022504 is new-dated SEN.",
+  "UAE MoE": "All 51 live jobs listed: no special education title dated since 16 Dec.",
+  "SEK Qatar": "Only PYP Homeroom Teacher.",
+  "Naukrigulf": "Blocked, not tried.",
+  "WebSearch": "4 queries, English and Arabic; only old or closed listings."
+ },
+ "decide_email": [],
+ "rejected": [
+  "LinkedIn 4505337920 Personal Learning Support Assistant, UAE (https://www.linkedin.com/jobs/view/4505337920): unnamed 'Personal hiring'; ad says the student is Pakistan based yet the role is on-site in the UAE",
+  "LinkedIn 4507042908 and 4507056179 University of Khorfakkan Lecturer: public relations / media, not special education",
+  "LinkedIn 4505343640 Al-Asriyya School, Amman, teaching vacancies 2027/28 (apply careers2027@asriyya.edu.jo): the listed posts include no special education or learning support position",
+  "LinkedIn 4506242634, 4506248379 Nita Mukesh Ambani Junior School Special Educator: location tagged Saudi by LinkedIn; the school appears to be in India (ad pages not opened)",
+  "LinkedIn 4489024751 Noon mass recruiter, Riyadh: recruitment staff role"
+ ],
+ "known_skipped": [
+  "LinkedIn 4497450813 Yas American Academy Inclusion Teacher",
+  "LinkedIn 4505836810 / GEMS 1100022504 SENCO",
+  "LinkedIn 4506674986 DOT Jordan trainers",
+  "Tes 2371235, 2361814, 2367167, 2371048"
+ ],
+ "blocked_hosts": [
+  "naukrigulf.com"
+ ],
+ "next_run": [
+  "Tes: check IDs above 2371366"
+ ]
+}
