@@ -1,0 +1,52 @@
+{
+ "agent": 2,
+ "date": "2026-12-30",
+ "next_taaleem_id": 1100022517,
+ "notes": [
+  "1 new job (TES, UAE).",
+  "Taaleem: scanned 1100022508-1100022599. 508 = Learning Assistant Jan 2027 (rejected yesterday, closed); 512 = Administration Assistant; 509-511, 513-516, 518-520 file-not-found; 517 and 521-599 redirect to search results (not created). Homepage list: no new SEN/inclusion post.",
+  "TES: all 66 keywords plus 12 broad terms x 11 country/city words (858 searches, first results page each, none failed) and the active-jobs sitemap. The two Raha KCC inclusion teacher ads (2371087, 2371099) are already known.",
+  "Qatar Foundation (TES mirror): Qatar Academy Doha batch of 23 Dec has no SEN/learning support post.",
+  "Akhtaboot Middle East board: pages 1-4 read; no special education/inclusion post among the recent ones.",
+  "Seek Teachers: the site has listings again; only SEN post is ref 65146 (already known).",
+  "Saudi Cultural Attache Amman: no current announcement found by search.",
+  "GulfTalent and Indeed: grouped web searches only (snippets), not one query per keyword x country; no dated new ad."
+ ],
+ "rejected": [
+  {
+   "org": "Al Khor International School (AKIS)",
+   "title": "Learning Assistant - BC Primary (Family Sponsored)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/2369572",
+   "reason": "Family-sponsored local hire only (needs existing family visa in Qatar); general class assistant, not a SEN post; closes 2027-01-03."
+  }
+ ],
+ "leads": [
+  {
+   "org": "Arabian Gulf University",
+   "title": "Lecturer in Intellectual Disability",
+   "country": "Bahrain",
+   "url": "https://arabacademicjobs.com/job/intellectual-disability-lecturer-arabian-gulf-university-bahrain/",
+   "status": "UNVERIFIED snippet: deadline 2026-12-31 (tomorrow), Master's in special education (subfield). Posting date not seen; already covered by the AGU entry in known_orgs."
+  },
+  {
+   "org": "British international school in Qatar (recruiter Teaching Abroad Direct)",
+   "title": "SENCo Lead",
+   "country": "Qatar",
+   "url": "https://www.teachingabroaddirect.co.uk/teaching-jobs/qatar/senco-lead-5446",
+   "status": "UNVERIFIED snippet: apply by 2026-12-31; host not reachable; may be the Doha British School post already known."
+  },
+  {
+   "org": "Rouh Al-Israr rehabilitation centre (Abha)",
+   "title": "معلم تربية خاصة (30 وظيفة)",
+   "country": "Saudi",
+   "url": "https://www.saudijobs24.com/t193864-30-%D9%88%D8%B8%D9%8A%D9%81%D8%A9-%D8%A8%D8%B5%D9%81%D8%A9-%D9%85%D8%B9%D9%84%D9%85-%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%81%D9%8A-%D9%85%D8%B1%D9%83%D8%B2-%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%A7%D8%B5%D8%B1%D8%A7%D8%B1-%D9%84%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%A8%D8%B1%D8%A7%D8%AA%D8%A8-%D9%8A%D8%B5%D9%84-%D8%A5%D9%84%D9%89-5000-%D8%B1%D9%8A%D8%A7%D9%84-%D8%B4%D9%87%D8%B1%D9%8A%D8%A7",
+   "status": "UNVERIFIED search summary: dated 2026-12-19, SAR 4,000-5,000; ad page not opened; nationality rule unknown."
+  }
+ ],
+ "blocked_sites": [
+  "www.teachingabroaddirect.co.uk",
+  "arabacademicjobs.com",
+  "Not retried, listed as blocked in the brief: GulfTalent, Indeed, careers.qf.org.qa, recruitment.uob.edu.bh, jobs.unicef.org, greenhouse, mncjobsgulf, bayt, workable"
+ ]
+}
