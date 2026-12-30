@@ -1,0 +1,46 @@
+{
+ "agent": 4,
+ "date": "2026-12-30",
+ "cutoff": "2026-12-16",
+ "result": "0 postings with a visible/derivable date on or after 2026-12-16 that fit Amer. 27 extended WebSearch queries, several keywords per query. X cutoff status ID 2132989078533046272; no X job post returned by the searches was newer.",
+ "rejected": [
+  {
+   "post": "Dubai-area 'Certified teacher/Learning support assistance' page: school in Muweilah, Sharjah",
+   "url": "https://www.facebook.com/61556242659050",
+   "reason": "Undated; search summary says preference for Indian candidates"
+  }
+ ],
+ "leads_undated": [
+  {
+   "name": "SABIS Network Schools (Teaching Around Dubai, Instagram): UAE, Qatar, Oman, Bahrain",
+   "url": "https://www.instagram.com/teachingarounddubai/",
+   "why": "Search summary says hiring for positions starting August 2026; no SEN role named; exact post not identified; likely old"
+  },
+  {
+   "name": "Sanad Center for people with disabilities, Doha (Facebook)",
+   "url": "https://www.facebook.com/Sanadcenter.qa/",
+   "why": "Disability centre page; no vacancy shown. Possible open-application target"
+  },
+  {
+   "name": "Noor Center for People with Disabilities, Doha (Facebook)",
+   "url": "https://www.facebook.com/noorspecialcenter/",
+   "why": "Disability centre page; no vacancy shown. Possible open-application target"
+  },
+  {
+   "name": "Mind Institute, Qatar (Facebook)",
+   "url": "https://www.facebook.com/MindInstituteQa/",
+   "why": "Special needs/autism centre; no vacancy shown. Possible open-application target"
+  }
+ ],
+ "login_needed": [
+  "facebook.com",
+  "instagram.com",
+  "x.com",
+  "tiktok.com"
+ ],
+ "access_note": "Pages cannot be opened from this cloud session; only search-index titles and summaries were read.",
+ "skipped": [
+  "known_orgs.txt entries",
+  "leads already in 2026-12-28 and 2026-12-29 notes_4.json"
+ ]
+}
