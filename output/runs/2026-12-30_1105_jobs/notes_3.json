@@ -3,7 +3,7 @@
  "date": "2026-12-30",
  "result": "2 new: QISH Special Educator, Umm Salal (high); Horizon English School Dubai LSA (low). Neither ad gives an application email in its text.",
  "method": {
-  "LinkedIn": "Guest search, f_TPR=r172800, first page only (up to 10 cards). 126 query/country pairs: 10 core SEN keywords x 7 countries, every other keyword in ONE rotating country. 124 pairs ended HTTP 200; 11 answered 429 after three tries and were retried once later; still failed: 2.",
+  "LinkedIn": "Guest search, f_TPR=r172800, first page only (up to 10 cards). 126 query/country pairs: 10 core SEN keywords x 7 countries, every other keyword in ONE rotating country. 126 pairs ended HTTP 200; 11 answered 429 after three tries and were retried once later; still failed: 0.",
   "TES": "Search sorted by date, 9 SEN keywords x 10 country/city words, first page each, posts from 27 Dec; text location filter is loose and ?page= is ignored, so coverage is first results only.",
   "GEMS": "All 488 live jobs listed, filtered by title: only the known SENCO 1100022504 is new-dated SEN.",
   "UAE MoE": "All 51 live jobs listed: no special education title dated since 16 Dec.",
