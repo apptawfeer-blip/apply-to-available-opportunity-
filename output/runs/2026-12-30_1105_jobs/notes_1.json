@@ -1,0 +1,31 @@
+{
+ "agent": 1,
+ "date": "2026-12-30",
+ "summary": "1 new verified post (UAE, low fit, website apply). No new ad with an application email. Nothing new for Qatar, Saudi, Kuwait, Oman, Bahrain or Jordan.",
+ "method": "Tes: 525 searches (75 terms incl. every titles_en, titles_ar, skills and ready_searches term x 7 countries, newest first, first 20 results each), 0 failures, 705 distinct jobs; recent posts (since 27 Dec or ID 2371300+) and SEN-type titles since 16 Dec reviewed. GEMS, Taaleem and UAE MoE career boards read back to at least 16 Dec: only the two known posts (GEMS New Millennium SENCO, Taaleem Nad Al Sheba Learning Assistant). Teach Away special-education filter: no openings shown for UAE, Qatar, Saudi, Kuwait. WebSearch for blocked sites.",
+ "coverage_note": "All keywords were run verbatim on Tes only. Blocked sites were covered by grouped WebSearch queries, not keyword by keyword.",
+ "blocked": [
+  "Bayt, Indeed, GulfTalent, Naukrigulf, Nord Anglia careers, Aldar portal, tawtheef.edu.gov.qa: not opened, search snippets only",
+  "jobs.uaeu.ac.ae, aau.ac.ae, recruitment.uob.edu.bh: refused by this environment's network (403)"
+ ],
+ "leads": [
+  {
+   "title": "Academic posts, several ranks incl. lecturer (special education not mentioned)",
+   "org": "University of Bahrain, College for Teachers",
+   "country": "Bahrain",
+   "city": "",
+   "url": "https://recruitment.uob.edu.bh/?p=253",
+   "why_unverified": "Host refused by network; date and specialisation unknown."
+  }
+ ],
+ "rejected": [
+  {
+   "title": "Learning Assistant - BC Primary (Family Sponsored)",
+   "org": "Al Khor International School (AKIS)",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/learning-assistant-bc-primary-family-sponsored-qatar-2369572",
+   "reason": "Advertised as Family Sponsored hire (needs family-sponsored residence in Qatar, which he is not known to have); general primary assistant role. Closes 3 Jan 2027."
+  }
+ ],
+ "reminder": "Already-known Canadian School Bahrain Learning Support Teacher shows deadline 30 Dec 2026 (today) in search snippet; not reopened."
+}
