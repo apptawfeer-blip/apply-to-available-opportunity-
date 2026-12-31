@@ -652,7 +652,15 @@
   "t2:special educator|qatar|qatar": "2026-12-30",
   "li:4506642402": "2026-12-30",
   "t:qatar institute for speech and hearing qish qrc center for special needs and audiology services|special educator|qatar": "2026-12-30",
-  "u:linkedin.com/jobs/view/4506642402": "2026-12-30"
+  "u:linkedin.com/jobs/view/4506642402": "2026-12-30",
+  "t:modern montessori jordan inspired education|learning support teacher maternity cover|jordan": "2026-12-31",
+  "u:linkedin.com/jobs/view/4507358657": "2026-12-31",
+  "li:4507358657": "2026-12-31",
+  "t2:learning support teacher maternity cover|jordan|modern": "2026-12-31",
+  "t:schools partnership isp dubai name not stated|secondary learning support assistant|uae": "2026-12-31",
+  "li:4506524284": "2026-12-31",
+  "u:linkedin.com/jobs/view/4506524284": "2026-12-31",
+  "t2:secondary learning support assistant|uae|partnership": "2026-12-31"
  },
  "jobs": [
   {
@@ -2341,6 +2349,22 @@
    "org": "Qatar Institute for Speech and Hearing (QISH – QRC Center for Special Needs and Audiology Services)",
    "country": "Qatar",
    "url": "https://www.linkedin.com/jobs/view/4506642402",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Learning Support Teacher (Maternity Cover)",
+   "org": "Modern Montessori School - Jordan (Inspired Education)",
+   "country": "Jordan",
+   "url": "https://www.linkedin.com/jobs/view/4507358657",
+   "method": "linkedin"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Secondary Learning Support Assistant",
+   "org": "International Schools Partnership (ISP) - Dubai school (name not stated)",
+   "country": "UAE",
+   "url": "https://www.linkedin.com/jobs/view/4506524284",
    "method": "linkedin"
   }
  ]
