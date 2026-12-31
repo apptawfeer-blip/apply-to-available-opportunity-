@@ -1,0 +1,74 @@
+{
+ "agent": 3,
+ "date": "2026-12-31",
+ "result": "2 new: Modern Montessori Amman Learning Support Teacher maternity cover (high), ISP Dubai Secondary LSA (low). No application email in either ad.",
+ "method": {
+  "LinkedIn": "BLOCKED IN PART (HTTP 429). Guest search, f_TPR=r172800, first page only, at least 13 s apart with longer back-off after 429. Most requests were refused; only 23 keyword/country pairs returned 200 out of 100+ planned. Stopped. Most keywords and countries were NOT searched on LinkedIn today.",
+  "LinkedIn_pairs_searched": {
+   "Kuwait": [
+    "Behavior Specialist",
+    "Learning Support Teacher",
+    "SEN Teacher",
+    "Special Education Specialist"
+   ],
+   "Qatar": [
+    "Behavior Specialist",
+    "SENCO",
+    "Special Education Specialist",
+    "Special Education Teacher"
+   ],
+   "Bahrain": [
+    "Inclusion Teacher",
+    "Learning Support Teacher",
+    "SEN Teacher"
+   ],
+   "Oman": [
+    "Inclusion Teacher",
+    "Special Education Specialist",
+    "Special Education Teacher"
+   ],
+   "Saudi Arabia": [
+    "Inclusion Teacher",
+    "SEN Teacher",
+    "SENCO",
+    "Special Education Teacher"
+   ],
+   "United Arab Emirates": [
+    "Inclusion Teacher",
+    "Learning Support Teacher"
+   ],
+   "Amman, Jordan": [
+    "Learning Support Teacher",
+    "SEN Teacher",
+    "Special Education Teacher"
+   ]
+  },
+  "TES": "9+ SEN keywords x 8 country/no-country variants plus every keyword from sites_3.json once without country, sorted by date, first page only. No new Gulf/Jordan SEN post with ID above 2371366.",
+  "GEMS": "490 live jobs listed, filtered by title: no new SEN post since the known SENCO 1100022504 (29 Dec).",
+  "UAE_MoE": "51 live jobs listed: no special education title dated since 17 Dec.",
+  "SEK_Qatar": "Only PYP Homeroom Teacher.",
+  "Naukrigulf": "Blocked, not tried.",
+  "WebSearch": "5 queries, English and Arabic: only old or undated listings, none added."
+ },
+ "unverified": [
+  "LinkedIn 4498688273 Graduate Teaching Assistant, Abu Dhabi University (29 Dec): ad page refused (429); department unknown, not added"
+ ],
+ "rejected": [
+  "LinkedIn 4506526215 ISP Dubai 'Secondary LST' (https://www.linkedin.com/jobs/view/4506526215): generic subject teaching duties, not a learning support post",
+  "LinkedIn 4506531089 ISP Dubai ELL LSA: English language support, not SEN (ad page not opened)",
+  "LinkedIn 4506242634, 4506248379 Nita Mukesh Ambani Junior School: appears to be in India"
+ ],
+ "known_skipped": [
+  "LinkedIn 4506642402 QISH Special Educator",
+  "LinkedIn 4506181072 Teach East",
+  "GEMS 1100022504 SENCO"
+ ],
+ "blocked_hosts": [
+  "linkedin.com (429 on most guest requests)",
+  "naukrigulf.com"
+ ],
+ "next_run": [
+  "Tes: check IDs above 2371429",
+  "LinkedIn: re-run SEN keywords for all countries"
+ ]
+}
