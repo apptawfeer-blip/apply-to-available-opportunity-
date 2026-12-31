@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-30 12:29",
+ "generated": "2026-12-31 10:59",
  "quota": {
   "email": {
    "allowed": 50,
-   "week": 5,
+   "week": 6,
    "used": 0
   },
   "whatsapp": {
    "allowed": 20,
-   "week": 5,
+   "week": 6,
    "used": 0
   }
  },
@@ -25,8 +25,8 @@
  "totals": {
   "drafted": 0,
   "queued": 0,
-  "sent": 78,
-  "replied": 12,
+  "sent": 77,
+  "replied": 13,
   "bounced": 0
  },
  "remaining": {
@@ -385,6 +385,26 @@
     "sent_date": "2026-12-03",
     "reply_date": "Mon, 07 De",
     "reply_subject": "Re: CV – Special Education Specialist | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-12-21",
+    "run": "2026-12-18-0850-offices",
+    "channel": "email",
+    "status": "replied",
+    "country": "Oman",
+    "row": null,
+    "name": "British School Muscat",
+    "email": "recruitment@britishschoolmuscat.com",
+    "phone": "",
+    "subject": "Application – SEN Teacher / Inclusion | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "NoPhD",
+    "type": "مدرسة",
+    "send_day": 0,
+    "sent_date": "2026-12-21",
+    "reply_date": "Wed, 30 De",
+    "reply_subject": "Re: Application – SEN Teacher / Inclusion | Amer AlSaaideh"
    }
   ]
  },

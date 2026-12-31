@@ -1269,7 +1269,7 @@
   "date": "2026-12-21",
   "run": "2026-12-18-0850-offices",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "Oman",
   "row": null,
   "name": "British School Muscat",
@@ -1281,7 +1281,9 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 0,
-  "sent_date": "2026-12-21"
+  "sent_date": "2026-12-21",
+  "reply_date": "Wed, 30 De",
+  "reply_subject": "Re: Application – SEN Teacher / Inclusion | Amer AlSaaideh"
  },
  {
   "date": "2026-12-21",
