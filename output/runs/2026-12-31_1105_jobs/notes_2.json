@@ -1,0 +1,28 @@
+{
+ "agent": 2,
+ "date": "2026-12-31",
+ "next_taaleem_id": 1100022552,
+ "notes": [
+  "No new SEN/inclusion post found on the sites that could be read.",
+  "Coverage method: all 66 keywords x 7 countries searched on TES (first results page each; the few failed queries are not all re-run, the keywords themselves ran). Other sites were read as full listings or by grouped snippet searches, not one query per keyword.",
+  "TES: also scanned the active-jobs sitemap for SEN-type slugs with a Gulf/Jordan place name and ID > 2369000; every one opened or matched was already in known_orgs. TES country browse pages only return page 1 to curl.",
+  "Qatar Foundation (TES mirror): no new SEN/learning support post seen.",
+  "Taaleem: scanned 1100022517-1100022640. Live: 22523 School Counsellor, 22548 Head of Safeguarding (not SEN). 22517, 22521, 22535, 22536, 22538 redirect to search results (worth a recheck); 552 onwards not created. Homepage list: only inclusion post is 22455 Raha KCC Secondary Inclusion Teacher (already known).",
+  "Akhtaboot Middle East board: all 4 pages (87 jobs); no special education/inclusion post.",
+  "Seek Teachers: highest listed ref 65149; only SEN post is 65146 (already known).",
+  "Saudi Cultural Attache Amman: no current announcement found by search.",
+  "GulfTalent and Indeed: snippet searches only; no dated post from the last 14 days."
+ ],
+ "leads": [
+  {
+   "org": "Unknown (not shown in snippet)",
+   "title": "Inclusion Teacher",
+   "country": "UAE",
+   "url": "https://www.gulftalent.com/uae/jobs/inclusion-teacher-643600",
+   "status": "UNVERIFIED snippet: no date, no employer seen; site blocked."
+  }
+ ],
+ "blocked_sites": [
+  "Not retried, listed as blocked in the brief: GulfTalent, Indeed, careers.qf.org.qa, recruitment.uob.edu.bh, jobs.unicef.org, greenhouse, mncjobsgulf, bayt, workable, arabacademicjobs.com, teachingabroaddirect.co.uk"
+ ]
+}
