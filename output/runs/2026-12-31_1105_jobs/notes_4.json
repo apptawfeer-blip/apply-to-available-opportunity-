@@ -1,0 +1,45 @@
+{
+ "agent": 4,
+ "date": "2026-12-31",
+ "cutoff": "2026-12-17",
+ "result": "0 postings with a visible/derivable date on or after 2026-12-17. 27 extended WebSearch queries, several keywords per query. X cutoff status ID about 2133351466398646272; no X post returned was newer.",
+ "rejected": [],
+ "leads_undated": [
+  {
+   "name": "Qatar Center for Autism and Disabilities (Facebook)",
+   "url": "https://www.facebook.com/qatarautismcenter/",
+   "why": "Autism/disability centre; no vacancy shown. Possible open-application target"
+  },
+  {
+   "name": "Child Development Center, Qatar (Facebook)",
+   "url": "https://www.facebook.com/childdevelopmentcenterqatar/",
+   "why": "Multidisciplinary autism/developmental therapy centre; no vacancy shown. Possible open-application target"
+  },
+  {
+   "name": "Kuwait Center for Autism (Facebook)",
+   "url": "https://www.facebook.com/KuwaitCentreForAutism/",
+   "why": "Autism centre with educational programme; no vacancy shown. Possible open-application target"
+  },
+  {
+   "name": "Applied Behavior Center Kuwait (Instagram)",
+   "url": "https://www.instagram.com/abcofkuwait/",
+   "why": "ABA centre in Salmiya; no vacancy shown. Possible open-application target"
+  },
+  {
+   "name": "Gifted Mind, Dubai (Facebook)",
+   "url": "https://www.facebook.com/GiftedMindUAE/",
+   "why": "Multidisciplinary children's centre (ABA, speech, OT); no vacancy shown. Possible open-application target"
+  }
+ ],
+ "login_needed": [
+  "facebook.com",
+  "instagram.com",
+  "x.com",
+  "tiktok.com"
+ ],
+ "access_note": "Pages cannot be opened from this cloud session; only search-index titles and summaries were read.",
+ "skipped": [
+  "known_orgs.txt entries",
+  "leads already in 2026-12-29 and 2026-12-30 notes_4.json"
+ ]
+}
