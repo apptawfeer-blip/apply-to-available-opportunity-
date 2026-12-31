@@ -1,0 +1,46 @@
+{
+ "agent": 1,
+ "date": "2026-12-31",
+ "summary": "No new post found. Every recent special education / inclusion ad seen is already in known_orgs.txt / jobs_seen.json. No ad with an application email.",
+ "method": "Tes: 525 searches (all titles_en, titles_ar, skills, ready_searches + 9 extra terms x 7 countries, newest first, first 20 results each), 0 failures, 641 distinct jobs; all IDs 2371300+ / start 28 Dec+ and SEN-type titles since 17 Dec reviewed. Career boards read in full: GEMS (490), Taaleem (313), UAE MoE (51): no unknown SEN post created since 17 Dec. Teach Away special-education pages: UAE, Qatar, Saudi, Kuwait, Bahrain, Jordan none; Oman 1 (Al Shomoukh SEN Teacher, already known; needs QTS). WebSearch for blocked sites (Bayt, Indeed, GulfTalent, Naukrigulf, universities, Arabic queries).",
+ "coverage_note": "All keywords were run verbatim on Tes only. Blocked sites were covered by grouped WebSearch queries, not keyword by keyword.",
+ "blocked": [
+  "Bayt, Indeed, GulfTalent, Naukrigulf, Nord Anglia careers, Aldar portal, tawtheef.edu.gov.qa: not opened, search snippets only",
+  "www.talentmate.com and ontario-center.com: host not resolvable from this session (likely outside allowed network domains); no further new hosts tried after that"
+ ],
+ "leads": [
+  {
+   "title": "Instructor, Special Education Laboratory (start Fall 2027)",
+   "org": "not shown in snippet",
+   "country": "UAE",
+   "city": "Abu Dhabi",
+   "url": "https://www.talentmate.com/jobs/uae/abu-dhabi/Instructor/2611-4859-795",
+   "why_unverified": "Page not reachable; employer and post date unknown."
+  },
+  {
+   "title": "Careers page, speech / OT / behaviour support (no specific open role seen)",
+   "org": "Ontario Center",
+   "country": "Qatar",
+   "city": "Doha",
+   "url": "https://ontario-center.com/employment",
+   "why_unverified": "Page not reachable; general call, not a dated ad."
+  },
+  {
+   "title": "Assistant/Associate Professor in Special Education",
+   "org": "Al Ain University",
+   "country": "UAE",
+   "city": "Abu Dhabi",
+   "url": "https://www.naukrigulf.com/assistant-associate-professor-in-special-education-jobs-in-abu-dhabi-uae-in-al-ain-university-of-science-and-technology-2-to-5-years-n-cd-95579-jid-161225000091",
+   "why_unverified": "Snippet only. URL carries 161225, so the date may be Dec 2025 rather than 16 Dec 2026; professor rank expects a PhD."
+  }
+ ],
+ "rejected": [
+  {
+   "title": "Primary School Counselor (Male)",
+   "org": "Qatar Academy Doha",
+   "country": "Qatar",
+   "url": "https://www.tes.com/jobs/vacancy/primary-school-counselor-male-qatar-2371385",
+   "reason": "School counselling post, not special education."
+  }
+ ]
+}
