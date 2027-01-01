@@ -12,24 +12,9 @@
  ],
  "leads_undated": [
   {
-   "name": "Step by Step Centre for Persons with Disabilities, Doha (Facebook)",
-   "url": "https://www.facebook.com/stepbystepqatar/",
-   "why": "Private special education and therapy centre; no vacancy shown. Possible open-application target"
-  },
-  {
-   "name": "Autism Partnership Kuwait (Facebook)",
-   "url": "https://www.facebook.com/Autism.Kuwait/",
-   "why": "Services for children with ASD; no vacancy shown. Possible open-application target"
-  },
-  {
    "name": "Talal Nasser Behavior Consulting, Manama (Facebook)",
    "url": "https://www.facebook.com/talalnasseraba/",
    "why": "ABA services for autism; no vacancy shown. Possible open-application target"
-  },
-  {
-   "name": "Shadow Teacher For Schools, Abu Dhabi (Facebook)",
-   "url": "https://www.facebook.com/p/Shadow-Teacher-For-Schools-100078864280019/",
-   "why": "Shadow-teacher agency; search summary mentions a KG ADHD case requiring a UAE residence visa; post undated"
   }
  ],
  "login_needed": [
@@ -42,6 +27,7 @@
  "skipped": [
   "known_orgs.txt entries",
   "leads already in 2026-12-30 and 2026-12-31 notes_4.json",
-  "LinkedIn"
+  "LinkedIn",
+  "Step by Step Doha, Autism Partnership Kuwait, Shadow Teacher For Schools: already noted in older runs"
  ]
 }
