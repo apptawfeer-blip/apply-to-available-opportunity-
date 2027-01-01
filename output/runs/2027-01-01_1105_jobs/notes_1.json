@@ -1,0 +1,52 @@
+{
+ "agent": 1,
+ "date": "2027-01-01",
+ "summary": "No new verified post. No ad with an application email.",
+ "method": "Tes: 525 searches (all titles_en, titles_ar, skills, ready_searches + 9 extra terms x 7 countries, newest first, first 20 results each), 0 failures, 322 distinct jobs; no new SEN/inclusion post since 31 Dec. Career-board JSON: GEMS (first pages), Taaleem, UAE MoE: no unknown SEN post. Teach Away special-education pages for the 7 countries: only Al Shomoukh SEN Teacher, Oman (known). About 16 WebSearch queries for blocked sites.",
+ "coverage_note": "All keywords were run verbatim on Tes only. Blocked sites were covered by grouped WebSearch queries, not keyword by keyword.",
+ "blocked": [
+  "Bayt, Indeed, GulfTalent, Naukrigulf, Nord Anglia careers, Aldar portal, tawtheef.edu.gov.qa: not opened, search snippets only",
+  "jordanjobs.net: host did not resolve (would need to be allowed in the session network settings); page 'jordan-jobs-2026-12-30' not checked",
+  "uk.jooble.org: refused by the proxy (403)"
+ ],
+ "leads": [
+  {
+   "title": "SENCO",
+   "org": "Durham School for Girls",
+   "country": "Qatar",
+   "city": "Doha",
+   "url": "https://gamma.bayt.com/en/qatar/jobs/special-educational-needs-coordinator-senco-74508262/",
+   "why_unverified": "Snippet only, no post date; the job ID looks older than the current Bayt IDs."
+  },
+  {
+   "title": "Special Education Teacher (August 2027 start)",
+   "org": "Kuwait English School",
+   "country": "Kuwait",
+   "url": "",
+   "why_unverified": "Search summary only, no URL identified or date; may be the KES SEN posts already known."
+  },
+  {
+   "title": "Special needs support (Green Unit)",
+   "org": "SAMA Educational Company",
+   "country": "Kuwait",
+   "url": "",
+   "why_unverified": "Search summary only, no date, no ad URL identified."
+  }
+ ],
+ "rejected": [
+  {
+   "title": "Lecturer - Intellectual Disability",
+   "org": "Arabian Gulf University",
+   "country": "Bahrain",
+   "url": "https://arabacademicjobs.com/job/intellectual-disability-lecturer-arabian-gulf-university-bahrain/",
+   "reason": "Already known; listed deadline 31 Dec 2026 has passed (aggregator snippet)."
+  },
+  {
+   "title": "أخصائي أول تربية خاصة",
+   "org": "Ministry of Education UAE",
+   "country": "UAE",
+   "url": "https://careers.moe.gov.ae/en/uae/jobs/أخصائي-أول-تربية-خاصة-1100018875/",
+   "reason": "Closed or expired."
+  }
+ ]
+}
