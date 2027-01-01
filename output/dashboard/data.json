@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 12:38",
+ "generated": "2027-01-01 11:20",
  "quota": {
   "email": {
    "allowed": 50,
@@ -439,6 +439,12 @@
    "kind": "خطأ",
    "op": "Education 1st Recruitment: الإيميل info@education1st.co.uk ارتد (خادم البريد لا يقبل الاتصال)",
    "need": "إيميل أو واتساب للجهة، أو التقديم عبر نموذج JotForm الخاص بها إن رغبت"
+  },
+  {
+   "row": 14,
+   "kind": "خطأ",
+   "op": "إرسال رسالة Modern Montessori (job-2026-12-31-1140-mms-01)",
+   "need": "تشغيل الجهاز وتوصيله بالإنترنت، وفحص مهمة Amer SMTP Send"
   }
  ]
 }
