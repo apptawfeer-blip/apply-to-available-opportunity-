@@ -1,0 +1,28 @@
+{
+ "agent": 2,
+ "date": "2027-01-01",
+ "next_taaleem_id": 1100022575,
+ "notes": [
+  "No new SEN/inclusion post found on the sites that could be read.",
+  "TES: 66 keywords x 11 country/city words (726 searches, sort by date, first page each, none failed). Every recent Gulf/Jordan SEN result checked was already known.",
+  "Qatar Foundation (TES mirror): no new SEN/learning support post in the results. Teach Away: only Al Shomoukh SEN Teacher (Muscat, posted 29 Dec) checked, already known.",
+  "Taaleem: rechecked 22517/521/535/536/538 (redirect to search) and scanned 22552-22699; no live ID. 22554, 22558, 22570-22574 are file-not-found (deleted); the rest redirect (not created). Homepage list: only inclusion post is 22455 (known).",
+  "Akhtaboot Middle East board: 4 pages, 87 jobs; no special education/inclusion post.",
+  "Seek Teachers: highest ref 65149; only SEN post is 65146 (known).",
+  "Saudi Cultural Attache Amman: no announcement found by search.",
+  "GulfTalent and Indeed: grouped web searches only (snippets), no dated new ad."
+ ],
+ "leads": [
+  {
+   "org": "Downe House Riyadh",
+   "title": "Special Educational Needs Coordinator (August 2027)",
+   "country": "Saudi",
+   "url": "https://uk.jooble.org/jdp/-924416441502384355",
+   "status": "UNVERIFIED search snippet: posting date, deadline and apply method not seen; host blocked; aggregator says female-only, so likely not open to Amer."
+  }
+ ],
+ "blocked_sites": [
+  "uk.jooble.org (proxy 403)",
+  "Not retried, listed as blocked in the brief: GulfTalent, Indeed, careers.qf.org.qa, recruitment.uob.edu.bh, jobs.unicef.org, greenhouse, mncjobsgulf, bayt, workable, arabacademicjobs.com, teachingabroaddirect.co.uk"
+ ]
+}
