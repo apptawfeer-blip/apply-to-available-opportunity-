@@ -1,0 +1,52 @@
+{
+ "agent": 4,
+ "date": "2027-01-02",
+ "cutoff": "2026-12-19",
+ "result": "0 postings with a visible/derivable date on or after 2026-12-19. 22 extended WebSearch queries, several keywords per query. X cutoff status ID about 2134076242000000000; no vacancy post returned was newer.",
+ "rejected": [
+  {
+   "post": "Kuwait: appeal to private schools/nurseries to advertise vacancies to displaced expat teachers (X, saraaldrees)",
+   "url": "https://x.com/saraaldrees/status/2127032098061946962",
+   "reason": "Not a vacancy, and older than the cutoff by status ID"
+  }
+ ],
+ "leads_undated": [
+  {
+   "name": "Leo Kanner Center for Educational Therapy, Doha (Facebook)",
+   "url": "https://www.facebook.com/profile.php?id=100066950785548",
+   "why": "Early intervention centre; no vacancy shown. Possible open-application target"
+  },
+  {
+   "name": "Maan Center for Special Education, Bahrain (Facebook)",
+   "url": "https://www.facebook.com/maancenter.bh/",
+   "why": "Autism/Down syndrome/learning difficulties centre; no vacancy shown. Possible open-application target"
+  },
+  {
+   "name": "Rayan Special Education Center, Saar, Bahrain (Instagram)",
+   "url": "https://www.instagram.com/rayan_rehabitation/",
+   "why": "Special education centre; no vacancy shown. Possible open-application target"
+  },
+  {
+   "name": "SEED Special Education Centre, Dubai (Facebook)",
+   "url": "https://www.facebook.com/seedspecialeducationcenter/",
+   "why": "Special education centre; no vacancy shown. Possible open-application target"
+  },
+  {
+   "name": "Sunshine Learning Difficulties Center, Dubai (Facebook)",
+   "url": "https://www.facebook.com/sunshine4sen/",
+   "why": "SEN centre; no vacancy shown. Possible open-application target"
+  }
+ ],
+ "login_needed": [
+  "facebook.com",
+  "instagram.com",
+  "x.com",
+  "tiktok.com"
+ ],
+ "access_note": "Pages cannot be opened from this cloud session; only search-index titles and summaries were read.",
+ "skipped": [
+  "known_orgs.txt entries",
+  "leads already in older notes_4.json files",
+  "LinkedIn"
+ ]
+}
