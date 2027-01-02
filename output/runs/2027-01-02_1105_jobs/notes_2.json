@@ -1,0 +1,28 @@
+{
+ "agent": 2,
+ "date": "2027-01-02",
+ "next_taaleem_id": 1100022579,
+ "notes": [
+  "No new SEN/inclusion post found on the sites that could be read.",
+  "Coverage method: all 66 keywords were run on TES (Qatar Foundation mirror) x 11 country/city words (726 searches, first page by date, none failed). The other sites were read as full boards/listings or by a few grouped web searches, not keyword by keyword.",
+  "TES: no unseen Gulf/Jordan SEN/inclusion/learning support post; unseen Gulf items were counsellor, assistant-head or other-subject roles.",
+  "Taaleem: 22517/521/535/536/538 redirect; 22570-22576 and 22578 file-not-found (deleted); nothing else live up to 22720. 22539-22569: only 22548 live (head of safeguarding). Homepage: only inclusion post is 22455 (known).",
+  "Akhtaboot Middle East board pages 1-4 headings: no special education/inclusion post.",
+  "Seek Teachers: highest ref 65149; only SEN post is 65146 (known).",
+  "Saudi Cultural Attache Amman: no announcement found by search.",
+  "GulfTalent and Indeed: grouped web searches only (snippets), no verifiable new ad."
+ ],
+ "leads": [
+  {
+   "org": "University of Bahrain, Al-Ansari College for Teachers",
+   "title": "Academic posts 2026/2027 incl. Inclusive/Special Education",
+   "country": "Bahrain",
+   "url": "https://recruitment.uob.edu.bh/?p=253",
+   "status": "UNVERIFIED search snippet: posting date, deadline and rank requirements not seen; host blocked."
+  }
+ ],
+ "blocked_sites": [
+  "aau.ac.ae (host not resolvable / outside allowed domains)",
+  "Not retried, listed as blocked in the brief: GulfTalent, Indeed, careers.qf.org.qa, recruitment.uob.edu.bh, jobs.unicef.org, greenhouse, mncjobsgulf, bayt, workable, arabacademicjobs.com, teachingabroaddirect.co.uk"
+ ]
+}
