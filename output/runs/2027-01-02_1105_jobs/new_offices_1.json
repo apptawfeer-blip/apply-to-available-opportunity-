@@ -1,0 +1,77 @@
+[
+ {
+  "name": "chk Education",
+  "country": "Qatar",
+  "website": "https://www.chkeducation.com/",
+  "email": "info@chkeducation.com",
+  "source_url": "https://www.chkeducation.com/faqs/",
+  "evidence": "Search-result summary only; page NOT opened (not literal page text): for general enquiries the company's site says to write to info@chkeducation.com; it describes itself as a recruitment firm for international schools.",
+  "confidence": "unverified",
+  "note": "UK-style international school recruiter with an 'Education Recruitment in Doha' page; recent postings look UAE-focused. Exact page carrying the address is not certain (search returned FAQs/recruit/work-with-us pages). Fee policy not seen. Seen in the 2026-12-06 run with a personal address (emma@)."
+ },
+ {
+  "name": "Al-Waseet Recruitment Agency",
+  "country": "Jordan",
+  "website": "http://www.alwaset-rec.com/",
+  "email": "info@alwaset-rec.com",
+  "source_url": "http://www.alwaset-rec.com/",
+  "evidence": "Search-result summary only; page NOT opened (not literal page text): the agency's website lists info@alwaset-rec.com, Mecca Street, Amman, +962 79 923 9223; established 2019.",
+  "confidence": "unverified",
+  "note": "LOW priority: appears to be the Amman arm of Leaders Recruitment (leaders-rec.com), a healthcare recruiter; no teacher placement seen. Licence and fee policy not checked."
+ },
+ {
+  "name": "Doha Education",
+  "country": "Qatar",
+  "website": "https://dohaeducation.co.uk/",
+  "email": "",
+  "source_url": "https://dohaeducation.co.uk/",
+  "evidence": "Search-result summary only; page NOT opened (not literal page text): premium recruitment agency specialising in providing high-quality teachers to schools in Doha.",
+  "confidence": "unverified",
+  "note": "No email found; existence of an application form not verified (apply_url is the homepage). Also seen in the 2026-12-06 run. Fee policy not seen.",
+  "apply_url": "https://dohaeducation.co.uk/"
+ },
+ {
+  "name": "Step 2 Recruitment",
+  "country": "Qatar",
+  "website": "",
+  "email": "",
+  "source_url": "https://m.naukrigulf.com/sen-teacher-jobs-in-doha-qatar-in-step-2-recruitment-ltd-1-to-7-years-n-cd-20010252-jid-241225500714",
+  "evidence": "Search-result summary only; page NOT opened (not literal page text): SEN teacher vacancy in Doha, British international school; 1-7 years, Bachelor of Education.",
+  "confidence": "unverified",
+  "note": "Apply through the Naukrigulf listing, which may be expired (posting id suggests Dec 2025). Fee policy not seen.",
+  "apply_url": "https://m.naukrigulf.com/sen-teacher-jobs-in-doha-qatar-in-step-2-recruitment-ltd-1-to-7-years-n-cd-20010252-jid-241225500714"
+ },
+ {
+  "name": "Randstad Education (Qatar roles)",
+  "country": "Qatar",
+  "website": "https://randstad.co.uk/",
+  "email": "",
+  "source_url": "https://randstad.co.uk/jobs/q-consultant/s-education/mena/doha",
+  "evidence": "Search-result summary only; page NOT opened (not literal page text): Randstad posted SENCo / SEND Coordinator roles in Qatar (2024 and 2025 starts).",
+  "confidence": "unverified",
+  "note": "Apply via job pages; the listings seen are old. Likely expects Western teaching qualification.",
+  "apply_url": "https://randstad.co.uk/jobs/q-consultant/s-education/mena/doha"
+ },
+ {
+  "name": "Antal International - Amman office",
+  "country": "Jordan",
+  "website": "https://antal.com/",
+  "email": "",
+  "source_url": "https://antal.com/recruitment/jordanammanws",
+  "evidence": "Search-result summary only; page NOT opened (not literal page text): global recruitment company with an Amman office; listing covers classroom teachers across primary, secondary and higher education.",
+  "confidence": "unverified",
+  "note": "General recruiter; Gulf teacher placement not confirmed. Form not verified.",
+  "apply_url": "https://antal.com/recruitment/jordanammanws"
+ },
+ {
+  "name": "Jordan-Qatar employment platform (Jqpee) - official, not an agency",
+  "country": "Jordan",
+  "website": "http://jqpee.jo",
+  "email": "",
+  "source_url": "https://mol.gov.jo/Ar/NewsDetails/%E2%80%98%E2%80%98%D8%A7%D9%84%D8%B9%D9%85%D9%84%E2%80%98%E2%80%98_%D8%AA%D8%B7%D9%84%D9%82_%D9%85%D9%86%D8%B5%D8%A9_%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9_%D9%84%D8%B7%D9%84%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84_%D8%B9%D9%84%D9%89_%D9%88%D8%B8%D8%A7%D8%A6%D9%81_%D8%A8%D9%82%D8%B7%D8%B1",
+  "evidence": "Search-result summary only; page NOT opened (not literal page text): Jordanian MoL announced the Jordanian-Qatari platform Jqpee.jo for Jordanians (national number required) to apply for jobs in Qatar.",
+  "confidence": "unverified",
+  "note": "Old announcement; whether the platform is still live is unknown.",
+  "apply_url": "http://jqpee.jo"
+ }
+]

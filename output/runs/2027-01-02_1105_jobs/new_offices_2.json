@@ -1,0 +1,130 @@
+[
+ {
+  "name": "My School Recruit",
+  "country": "UAE",
+  "website": "https://myschoolrecruit.com/",
+  "email": "careers@myschoolrecruit.com",
+  "source_url": "https://myschoolrecruit.com/",
+  "evidence": "[search summary, not page text] Its site lists the email careers@myschoolrecruit.com ... asks candidates to upload their CV through the website form",
+  "confidence": "unverified",
+  "note": "Search snippet only; page not opened (host blocked or fetch stopped in cloud session). Confirm on the agency site and check candidate fees before use. British-curriculum schools, includes SEN. Agency prefers its web form.",
+  "apply_url": "https://myschoolrecruit.com/"
+ },
+ {
+  "name": "OrbitCare Recruitment",
+  "country": "UAE",
+  "website": "https://www.orbitcarerecruitment.com/",
+  "email": "admin@orbitcarerecruitment.com",
+  "source_url": "https://www.orbitcarerecruitment.com/",
+  "evidence": "[search summary, not page text] The OrbitCare site's structured data gives admin@orbitcarerecruitment.com",
+  "confidence": "unverified",
+  "note": "Search snippet only; page not opened (host blocked or fetch stopped in cloud session). Confirm on the agency site and check candidate fees before use. Education, childcare and SEN staffing; most SEN-relevant. Visible email obscured; sources disagree.",
+  "apply_url": "https://www.orbitcarerecruitment.com/"
+ },
+ {
+  "name": "Career Land Center (CLC Staffing)",
+  "country": "Saudi Arabia, UAE, Kuwait, Oman, Bahrain",
+  "website": "https://www.clc-staffing.com/",
+  "email": "hr@clc-staffing.com",
+  "source_url": "https://www.clc-staffing.com/international-education",
+  "evidence": "[search summary, not page text] lists hr@clc-staffing.com as the contact",
+  "confidence": "unverified",
+  "note": "Search snippet only; page not opened (host blocked or fetch stopped in cloud session). Confirm on the agency site and check candidate fees before use. US firm; K-12 and university faculty. Asks job seekers to upload CV.",
+  "apply_url": "https://www.clc-staffing.com/"
+ },
+ {
+  "name": "Insignia Gulf",
+  "country": "Saudi Arabia, UAE, Kuwait, Oman, Bahrain",
+  "website": "https://insigniagulf.com/",
+  "email": "contact@insigniagulf.com",
+  "source_url": "https://insigniagulf.com/",
+  "evidence": "[search summary, not page text] Insignia Gulf's own site lists contact@insigniagulf.com and an office in Gurugram, India",
+  "confidence": "unverified",
+  "note": "Search snippet only; page not opened (host blocked or fetch stopped in cloud session). Confirm on the agency site and check candidate fees before use. University academics (professors, lecturers, PhD); MA fit unclear.",
+  "apply_url": "https://insigniagulf.com/"
+ },
+ {
+  "name": "Elite Jobs International",
+  "country": "Kuwait",
+  "website": "https://elitejobs.org/",
+  "email": "hr@elitejobs.org",
+  "source_url": "https://elitejobs.org/jobs/english-elementary-homeroom-teachers/",
+  "evidence": "[search summary, not page text] The 2025 posting gave hr@elitejobs.org ... to send an English-language CV",
+  "confidence": "unverified",
+  "note": "Search snippet only; page not opened (host blocked or fetch stopped in cloud session). Confirm on the agency site and check candidate fees before use. Albania-based; Kuwait school hiring (English/homeroom, English CV). Email from a 2025 posting."
+ },
+ {
+  "name": "Teach East",
+  "country": "Saudi Arabia, UAE",
+  "website": "https://teacheast.com/",
+  "email": "cv@teacheast.com",
+  "source_url": "https://teacheast.com/",
+  "evidence": "[search summary, not page text] an email address, cv@teacheast.com, and lists offices in Dubai and Riyadh",
+  "confidence": "unverified",
+  "note": "Search snippet only; page not opened (host blocked or fetch stopped in cloud session). Confirm on the agency site and check candidate fees before use. Teacher recruiter. A later search did not surface this email again; fee not stated.",
+  "apply_url": "https://teacheast.com/"
+ },
+ {
+  "name": "Prime Resources",
+  "country": "Saudi Arabia",
+  "website": "https://prglobals.com/",
+  "email": "info@prglobals.com",
+  "source_url": "https://prglobals.com/industries/education-recruitment-agency-in-saudi-arabia/",
+  "evidence": "[search summary, not page text] Its education recruitment page lists info@prglobals.com",
+  "confidence": "unverified",
+  "note": "Search snippet only; page not opened (host blocked or fetch stopped in cloud session). Confirm on the agency site and check candidate fees before use. General agency with education line incl. SEN teachers; Riyadh, Dammam, Jeddah."
+ },
+ {
+  "name": "Yaqoot Manpower Services",
+  "country": "Saudi Arabia",
+  "website": "https://yaqootmanpowerservices.com/",
+  "email": "info@yaqootmanpowerservices.com",
+  "source_url": "https://yaqootmanpowerservices.com/contact-us/",
+  "evidence": "[search summary, not page text] Its official contact page lists info@yaqootmanpowerservices.com",
+  "confidence": "unverified",
+  "note": "Search snippet only; page not opened (host blocked or fetch stopped in cloud session). Confirm on the agency site and check candidate fees before use. Manpower company with education page incl. special education; lower priority."
+ },
+ {
+  "name": "TRG Technical Services",
+  "country": "UAE",
+  "website": "https://trgtechnicalservice.com/",
+  "email": "info@trgtechnicalservice.com",
+  "source_url": "https://trgtechnicalservice.com/education-recruitment-agency-in-dubai/",
+  "evidence": "[search summary, not page text] It lists +971 54 449 5435 and info@trgtechnicalservice.com",
+  "confidence": "unverified",
+  "note": "Search snippet only; page not opened (host blocked or fetch stopped in cloud session). Confirm on the agency site and check candidate fees before use. General/technical manpower firm with education page incl. SEN; lower priority."
+ },
+ {
+  "name": "Talent Arabia",
+  "country": "UAE",
+  "website": "https://talentarabia.com/",
+  "email": "",
+  "source_url": "https://talentarabia.com/industries/education",
+  "evidence": "[search summary, not page text] Talent Arabia recruits ... SEN coordinators",
+  "confidence": "unverified",
+  "note": "Search snippet only; page not opened (host blocked or fetch stopped in cloud session). Confirm on the agency site and check candidate fees before use. No email for this domain (talent-arabia.com may be a different firm).",
+  "apply_url": "https://talentarabia.com/industries/education"
+ },
+ {
+  "name": "Special Minds Saudi Arabia",
+  "country": "Saudi Arabia",
+  "website": "https://www.specialmindsksa.com/",
+  "email": "",
+  "source_url": "https://www.specialmindsksa.com/careers",
+  "evidence": "[search summary, not page text] asks to send a specialist enquiry from our contact page",
+  "confidence": "unverified",
+  "note": "Search snippet only; page not opened (host blocked or fetch stopped in cloud session). Confirm on the agency site and check candidate fees before use. SEN shadow teachers/special educators, home and in-class support.",
+  "apply_url": "https://www.specialmindsksa.com/careers"
+ },
+ {
+  "name": "Teach Anywhere",
+  "country": "Saudi Arabia, UAE, Kuwait, Oman, Bahrain",
+  "website": "https://www.teachanywhere.com/",
+  "email": "",
+  "source_url": "https://www.teachanywhere.com/",
+  "evidence": "[search summary, not page text] Its site has a \"submit your cv\" button",
+  "confidence": "unverified",
+  "note": "Search snippet only; page not opened (host blocked or fetch stopped in cloud session). Confirm on the agency site and check candidate fees before use. International teacher recruiter; Gulf coverage per country not confirmed.",
+  "apply_url": "https://www.teachanywhere.com/"
+ }
+]

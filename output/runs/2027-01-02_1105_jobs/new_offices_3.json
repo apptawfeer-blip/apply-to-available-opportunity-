@@ -1,0 +1,100 @@
+[
+ {
+  "name": "شركة تيماء للتوظيف / Taimaa",
+  "country": "Jordan",
+  "website": "https://www.taimaa.co/",
+  "email": "Taimaa.cv2@gmail.com",
+  "source_url": "https://www.taimaa.co/%D9%88%D8%B8%D8%A7%D8%A6%D9%81-%D8%B4%D8%A7%D8%BA%D8%B1%D8%A9/%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AE%D9%84/",
+  "evidence": "من ملخص محرك البحث: «للترشح ارسال السيرة الذاتية على الإيميل : Taimaa.cv2@gmail.com»",
+  "confidence": "unverified",
+  "note": "لم تُفتح الصفحة (النطاق خارج المسموح في الجلسة). إعلان مدرسي تربية خاصة للخليج (ذكور، ماجستير، خبرة 3 سنوات)، مؤرخ 11/04/2022 فالشاغر غالباً مغلق. لم يظهر شرط جنسية أو QTS. الرسوم والترخيص غير معروفين. إيميل gmail: يلزم تأكيده."
+ },
+ {
+  "name": "Experts Plus Recruitment Services",
+  "country": "UAE",
+  "website": "https://xpertsplus.com",
+  "email": "",
+  "source_url": "https://apply.workable.com/experts-plus/llms.txt",
+  "evidence": "لا إيميل منشور في نتائج البحث",
+  "confidence": "unverified",
+  "note": "لم تُفتح الصفحة (النطاق خارج المسموح في الجلسة). وظائف معلم تربية خاصة ناطق بالعربية في دبي ورأس الخيمة (مراكز أصحاب الهمم). التقديم عبر Workable. لم يظهر شرط جنسية أو QTS. لا تخمّن إيميلاً.",
+  "apply_url": "https://apply.workable.com/experts-plus/"
+ },
+ {
+  "name": "My School Recruit",
+  "country": "UAE",
+  "website": "https://myschoolrecruit.com/",
+  "email": "",
+  "source_url": "https://myschoolrecruit.com/",
+  "evidence": "لا إيميل",
+  "confidence": "unverified",
+  "note": "لم تُفتح الصفحة (النطاق خارج المسموح في الجلسة). مدارس المنهاج البريطاني، تشمل SENCo/LSA. قد تشترط خبرة بريطانية أو QTS (غير مؤكد). وجود نموذج التقديم والرسوم غير مؤكدين.",
+  "apply_url": "https://myschoolrecruit.com/"
+ },
+ {
+  "name": "AYK Overseas Recruitment & HR Manpower Agency",
+  "country": "UAE (وكالة خارجية)",
+  "website": "https://ayk.global/",
+  "email": "",
+  "source_url": "https://ayk.global/hire-education-workers-for-dubai",
+  "evidence": "لا إيميل",
+  "confidence": "unverified",
+  "note": "لم تُفتح الصفحة (النطاق خارج المسموح في الجلسة). تذكر معلمي SEN ودعم التعلم لدبي. وكالة أيدٍ عاملة: الرسوم غير معروفة، تُفحص قبل التقديم. الصفحة موجهة لأصحاب العمل؛ وجود نموذج للمرشحين غير مؤكد.",
+  "apply_url": "https://ayk.global/hire-education-workers-for-dubai"
+ },
+ {
+  "name": "TRG Technical Services",
+  "country": "UAE",
+  "website": "https://trgtechnicalservice.com/",
+  "email": "",
+  "source_url": "https://trgtechnicalservice.com/education-recruitment-agency-in-dubai/",
+  "evidence": "لا إيميل",
+  "confidence": "unverified",
+  "note": "لم تُفتح الصفحة (النطاق خارج المسموح في الجلسة). تذكر أخصائيي SEN ومساعدي دعم التعلم وفق KHDA. الجنسية والرسوم والنموذج غير مؤكدة.",
+  "apply_url": "https://trgtechnicalservice.com/education-recruitment-agency-in-dubai/"
+ },
+ {
+  "name": "Talent Arabia",
+  "country": "UAE / GCC",
+  "website": "https://talentarabia.com/",
+  "email": "",
+  "source_url": "https://talentarabia.com/industries/education",
+  "evidence": "لا إيميل",
+  "confidence": "unverified",
+  "note": "لم تُفتح الصفحة (النطاق خارج المسموح في الجلسة). قسم توظيف التعليم. ملاءمة التربية الخاصة والجنسية والرسوم والنموذج غير مؤكدة.",
+  "apply_url": "https://talentarabia.com/industries/education"
+ },
+ {
+  "name": "Career Land Center (CLC Staffing)",
+  "country": "International",
+  "website": "https://www.clc-staffing.com/",
+  "email": "",
+  "source_url": "https://www.clc-staffing.com/international-education",
+  "evidence": "لا إيميل",
+  "confidence": "unverified",
+  "note": "لم تُفتح الصفحة (النطاق خارج المسموح في الجلسة). مدارس دولية في السعودية والإمارات وقطر والكويت. شروط الجنسية/QTS والرسوم والنموذج غير مؤكدة.",
+  "apply_url": "https://www.clc-staffing.com/international-education"
+ },
+ {
+  "name": "Maalina Recruitment Company",
+  "country": "Egypt (للسعودية)",
+  "website": "https://maalina.net/",
+  "email": "",
+  "source_url": "https://maalina.net/Latest%20Jobs/teachers-interviews-special-education-for-major-schools-in-tabuk-saudi-arabia/",
+  "evidence": "لا إيميل؛ أرقام هاتف ومقابلات في القاهرة بحسب ملخص البحث",
+  "confidence": "unverified",
+  "note": "لم تُفتح الصفحة (النطاق خارج المسموح في الجلسة). إعلان معلمي تربية خاصة لمدارس تبوك. قد يقتصر على المصريين، والرسوم غير معروفة. التقديم غالباً بالهاتف/الحضور.",
+  "apply_url": "https://maalina.net/Latest%20Jobs/teachers-interviews-special-education-for-major-schools-in-tabuk-saudi-arabia/"
+ },
+ {
+  "name": "Special Minds (KSA)",
+  "country": "Saudi Arabia",
+  "website": "https://specialmindsksa.com/",
+  "email": "",
+  "source_url": "https://www.specialmindsksa.com/careers",
+  "evidence": "من ملخص البحث: send a specialist enquiry from our contact page",
+  "confidence": "unverified",
+  "note": "لم تُفتح الصفحة (النطاق خارج المسموح في الجلسة). مزود خدمات دعم خاص (ليس وكالة بالمعنى الدقيق) يستقبل أخصائيي SEN بنموذج: اللغات والمدن. لم يظهر شرط جنسية أو QTS.",
+  "apply_url": "https://www.specialmindsksa.com/careers"
+ }
+]
