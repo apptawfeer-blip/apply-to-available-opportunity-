@@ -1,0 +1,59 @@
+{
+ "agent": 1,
+ "date": "2027-01-02",
+ "summary": "No new verified post. No ad with an application email that is verifiably recent.",
+ "method": "Tes: 525 searches (all titles_en, titles_ar, skills, ready_searches + 9 extra terms x 7 countries, newest first, first 20 results each), 0 failures, 629 distinct jobs; no new SEN/inclusion post since 31 Dec and no unknown SEN/inclusion title started since 19 Dec. Teach Away special-education pages for the 7 countries: only Al Shomoukh SEN Teacher, Oman (known). About a dozen WebSearch queries for other sites.",
+ "coverage_note": "All keywords were run verbatim on Tes only. Blocked sites were covered by grouped WebSearch queries, not keyword by keyword.",
+ "blocked": [
+  "Bayt, Indeed, GulfTalent, Naukrigulf, Nord Anglia careers, Aldar portal, tawtheef.edu.gov.qa: not opened, search snippets only",
+  "GEMS / Taaleem / UAE MoE career boards: page opens but the job list loads through a script host (dxbjs.b8cdn.com) refused by the proxy (403); not checked today",
+  "www.misqatar.com, jordanjobs.net: refused by the proxy (403)",
+  "www.abaoman.org, emprego.com, careersingulf.com, pravasinewsdaily.com: host not resolvable here (outside allowed domains)"
+ ],
+ "leads": [
+  {
+   "title": "SEN Coordinator (2027-28; Qatar residents only)",
+   "org": "MIS Qatar",
+   "country": "Qatar",
+   "url": "https://www.misqatar.com/working-at-mis/current-vacancies",
+   "why_unverified": "Snippet only (jobs@misqatar.com per snippet), page not opened, no post date. Amer is not currently resident in Qatar per profile."
+  },
+  {
+   "title": "Learning Support Teacher (August 2027)",
+   "org": "ABA Oman International School",
+   "country": "Oman",
+   "url": "https://www.abaoman.org/community/careers",
+   "why_unverified": "Snippet only, no post date."
+  },
+  {
+   "title": "معلم تربية خاصة (2027-28)",
+   "org": "مدرسة الإنجاز الدولية الخاصة",
+   "country": "Oman",
+   "url": "https://emprego.com/ar/jobs/job-04b8f0bd-2837-42be-bd80-156b9c3a257d",
+   "why_unverified": "Search summary only, no date; summary says 5+ years required."
+  },
+  {
+   "title": "Learning Support Assistant / Shadow Teacher",
+   "org": "Unnamed (aggregator)",
+   "country": "Kuwait",
+   "url": "https://www.gulfsalary.com/salary-shadow-teacher-jobs-in-gulf-gcc-mena",
+   "why_unverified": "Aggregator snippet, employer not named."
+  }
+ ],
+ "rejected": [
+  {
+   "title": "SENCO and Special Needs Teacher (Seek Teachers ids 58833, 58832)",
+   "org": "Unnamed American school (Seek Teachers)",
+   "country": "Saudi",
+   "url": "https://www.seekteachers.com/job-detail.asp?job_id=58833",
+   "reason": "Posted 27 January 2025; older than 14 days."
+  },
+  {
+   "title": "EAL Teacher with Inclusion responsibility",
+   "org": "Mamoura British Academy (Aldar)",
+   "country": "UAE",
+   "url": "https://jobxdubai.com/jobs/li-4459209720-teacher-english-eal-mamoura-british-academy-january-2027.md",
+   "reason": "Snippet dates it 21 October 2026; older than 14 days; primarily an EAL post."
+  }
+ ]
+}
